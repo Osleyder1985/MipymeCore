@@ -227,9 +227,9 @@ Las siguientes fronteras de contenido deberán respetarse durante la redacción 
 - **Art. 68:** rendición de cuentas y custodia de documentos; coordinar con los artículos 39 y 86 sin duplicar obligaciones.
 
 ### 6.5. Control y fiscalización (arts. 69–76)
-- Este capítulo debe desarrollar un órgano de control diferenciado funcionalmente de la Administración.
+- Este capítulo debe desarrollar el régimen de control y fiscalización diferenciado funcionalmente de la Administración, incluyendo la organización del órgano cuando corresponda legalmente. No debe interpretarse como imposición automática de un órgano separado en todos los supuestos de unipersonalidad.
 - En la sociedad unipersonal, aplicar estrictamente el artículo 48 del Decreto-Ley 88/2024, según texto concordado, y el artículo 90: el socio único ejerce las competencias de control y fiscalización solamente cuando no ejerce las correspondientes a la Administración; si ostenta la condición de administrador, no puede integrar el órgano de Control y Fiscalización.
-- La estructura debe contemplar el escenario inicial en que el socio único también sea administrador, sin atribuirle simultáneamente la fiscalización de su propia gestión. La solución concreta deberá validarse jurídicamente y reflejarse de forma coherente en los artículos 37 y 69–76 y en la disposición transitoria segunda.
+- La estructura debe contemplar el escenario inicial en que el socio único también sea administrador, sin atribuirle simultáneamente la fiscalización de su propia gestión. La normativa citada establece la incompatibilidad, pero la estructura no debe inventar por sí misma un fiscalizador externo ni atribuir a una persona que no reúna la condición legal de socio la integración del órgano. Antes de redactar esta solución se deberá determinar, con apoyo en el texto íntegro y vigente y en el criterio notarial/registral aplicable, si en ese supuesto procede órgano separado, un régimen de control específico o una configuración distinta admitida por la norma. La incertidumbre debe quedar registrada y no podrá darse por resuelta mediante una cláusula genérica. Reflejar el resultado en los artículos 37 y 69–76 y en la disposición transitoria segunda.
 - En pluralidad, la integración del órgano y la incompatibilidad de sus integrantes con el cargo de administrador se ajustarán al régimen legal.
 - **Arts. 72–75:** separar funciones, supervisión, acceso a información e informes.
 - **Art. 76:** responsabilidad de quienes ejercen la fiscalización, sin confundirla con la responsabilidad de los administradores.
@@ -328,6 +328,8 @@ La siguiente matriz es una herramienta de control de cobertura, no una declaraci
 | Ausencia reiterada de socios | 53 |
 | Restricciones de transmisión inter vivos y mortis causa y preferencia respecto de herederos | 25–29 |
 
+**Control normativo adicional (fuera del listado mínimo del artículo 33):** el artículo 34 del Decreto-Ley 88/2024 establece la obligación de llevar los libros de actas de la Junta General de Socios, del órgano de Administración y el libro de registro de socios, en soporte papel o electrónico y con las formalidades de inscripción que correspondan. Su desarrollo estatutario y documental se comprobará específicamente en el artículo 39, sin confundir esta obligación legal con un inciso del contenido mínimo del artículo 33.
+
 ## 11. Pruebas de coherencia obligatorias antes de aprobar cada artículo
 
 Cada artículo deberá probarse, cuando resulte pertinente, frente a estos escenarios:
@@ -368,7 +370,7 @@ No todos los escenarios tienen que resolverse en un solo artículo. La prueba de
 1. Delimitación entre arquitectura general de órganos y funcionamiento de la Junta.
 2. Separación de aportación originaria, aumento de capital y aportaciones posteriores.
 3. Coordinación de incorporación, transmisión, preferencia y sucesión.
-4. Precisión de las incompatibilidades del socio único administrador respecto del control y fiscalización.
+4. Precisión de las incompatibilidades del socio único administrador respecto del control y fiscalización, con registro expreso de la cuestión pendiente de interpretación sobre la configuración válida del control en ese supuesto.
 5. Separación de facultades, representación, deberes, diligencia, lealtad y responsabilidad administrativa.
 6. Delimitación de patrimonio, contabilidad, resultados, utilidades, pérdidas y aprobación de cuentas.
 7. Diferenciación entre ética, cumplimiento, conflictos de intereses, confidencialidad y responsabilidad.
