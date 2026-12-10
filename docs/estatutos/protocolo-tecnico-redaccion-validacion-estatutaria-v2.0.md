@@ -1,0 +1,633 @@
+# Protocolo Técnico de Redacción y Validación Estatutaria
+## Versión 2.0
+
+**Estado:** Aprobado como metodología de trabajo  
+**Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba  
+**Repositorio:** MipymeCore  
+**Versión:** 2.0
+
+---
+
+## I. Objeto y ámbito de aplicación
+
+### 1. Objeto
+
+El presente protocolo establece la metodología jurídica, técnica y documental para investigar, redactar, revisar, validar y consolidar los Estatutos Sociales de una Micro, Pequeña o Mediana Empresa privada en la República de Cuba.
+
+Su finalidad es procurar que el documento estatutario reúna las siguientes condiciones:
+
+- Legalidad y fundamento jurídico verificable.
+- Precisión, claridad y rigor en la redacción.
+- Coherencia entre todas sus disposiciones.
+- Seguridad jurídica para la sociedad y sus socios.
+- Delimitación de derechos, obligaciones y competencias.
+- Eficacia práctica y posibilidad de ejecución.
+- Adaptabilidad a los cambios legalmente admisibles en la composición societaria.
+- Protección de los intereses legítimos de la sociedad.
+
+### 2. Ámbito de aplicación
+
+El protocolo se aplicará a:
+
+a) La elaboración inicial de los Estatutos Sociales.  
+b) La revisión y corrección de artículos previamente redactados.  
+c) La incorporación de nuevas disposiciones.  
+d) La modificación de disposiciones existentes.  
+e) La armonización de los Estatutos con cambios legislativos.  
+f) La auditoría jurídica y documental integral del texto.
+
+### 3. Supremacía normativa
+
+Ninguna disposición estatutaria podrá contradecir la Constitución de la República de Cuba ni las normas jurídicas de superior jerarquía que resulten aplicables. Los Estatutos se interpretarán y aplicarán conforme al ordenamiento jurídico cubano vigente.
+
+El protocolo no sustituye la investigación de la normativa aplicable a cada artículo. La existencia y vigencia de cada fundamento jurídico deberán comprobarse antes de invocarlo como base de una disposición.
+
+---
+
+## II. Arquitectura del protocolo: doce módulos obligatorios
+
+Cada artículo deberá someterse a los doce módulos siguientes. La profundidad del análisis podrá variar según la complejidad de la materia, pero ningún módulo podrá omitirse sin dejar constancia justificada en la ficha técnica.
+
+### Módulo 1. Investigación jurídica y documental
+
+**Objetivo:** identificar las disposiciones jurídicas que regulan directamente o inciden en la materia del artículo.
+
+El trabajo comprenderá:
+
+1. Identificación de las normas jurídicas aplicables.
+2. Localización de sus publicaciones oficiales.
+3. Identificación de las disposiciones que las modifican, complementan o desarrollan.
+4. Revisión de normas especiales relacionadas con la materia.
+5. Consulta de procedimientos e instrucciones administrativas aplicables, cuando corresponda.
+6. Identificación de criterios interpretativos oficiales disponibles.
+
+**Fuentes prioritarias:** Gaceta Oficial de la República de Cuba; Asamblea Nacional del Poder Popular; Consejo de Estado; Consejo de Ministros; organismos de la Administración Central del Estado dentro de sus competencias; Registro Mercantil y autoridades competentes, cuando proceda.
+
+**Regla:** no se utilizará una referencia normativa como fundamento jurídico definitivo si no se ha podido comprobar su existencia, contenido y pertinencia.
+
+### Módulo 2. Control de vigencia normativa
+
+**Objetivo:** garantizar que el artículo se fundamente en disposiciones vigentes y aplicables al momento de su elaboración.
+
+Se comprobará:
+
+a) Fecha de publicación de la norma.  
+b) Fecha de entrada en vigor.  
+c) Existencia de modificaciones posteriores.  
+d) Existencia de derogaciones totales o parciales.  
+e) Existencia de disposiciones transitorias que afecten su aplicación.  
+f) Existencia de normas especiales posteriores.  
+g) Compatibilidad con el régimen jurídico vigente de las MiPymes privadas.
+
+Cada fundamento jurídico deberá identificarse, en la medida en que la fuente permita verificarlo, mediante:
+
+- Denominación oficial de la disposición.
+- Número y año.
+- Artículo, apartado o inciso aplicable.
+- Gaceta Oficial en que fue publicada.
+- Estado de vigencia comprobado.
+- Relación concreta con el artículo estatutario.
+
+**Regla:** no se utilizarán versiones históricas de normas como si fueran textos vigentes.
+
+### Módulo 3. Trazabilidad jurídica
+
+**Objetivo:** permitir identificar el origen de cada obligación, facultad, prohibición o condición incorporada al artículo.
+
+Cada disposición estatutaria deberá contar con una relación documentada entre:
+
+1. La norma jurídica de origen, si existe.
+2. El precepto legal aplicable.
+3. La regla jurídica que establece.
+4. La decisión estatutaria adoptada.
+5. La consecuencia jurídica de esa decisión.
+
+Se distinguirán cuatro categorías:
+
+| Categoría | Significado |
+|---|---|
+| Obligatorio | Exigencia impuesta por una norma jurídica. |
+| Facultativo | Materia que la legislación permite regular estatutariamente. |
+| Condicionado | Facultad cuya aplicación depende de determinados requisitos legales. |
+| Prohibido | Disposición incompatible con el ordenamiento jurídico. |
+
+**Regla:** nunca se presentará una recomendación de técnica jurídica como si fuera una obligación legal.
+
+### Módulo 4. Análisis de legalidad
+
+**Objetivo:** determinar si el contenido propuesto puede incorporarse válidamente a los Estatutos Sociales.
+
+Se examinarán:
+
+a) Compatibilidad constitucional.  
+b) Compatibilidad con la legislación societaria.  
+c) Compatibilidad con las normas especiales aplicables.  
+d) Competencia del órgano al que se atribuye cada facultad.  
+e) Legalidad de los derechos y obligaciones establecidos.  
+f) Respeto a los límites de la autonomía estatutaria.  
+g) Compatibilidad con los procedimientos legales de constitución, modificación, inscripción y extinción.  
+h) Ausencia de contradicciones con normas imperativas.
+
+**Resultado obligatorio:** el artículo deberá clasificarse como:
+
+- Conforme a Derecho.
+- Conforme a Derecho con ajustes.
+- Pendiente de verificación normativa.
+- No conforme a Derecho.
+
+Un artículo no conforme a Derecho no podrá aprobarse en su redacción actual. Si su fundamento permanece sin verificar, deberá identificarse expresamente esa limitación y no presentarse como jurídicamente validado.
+
+### Módulo 5. Análisis de riesgos societarios
+
+**Objetivo:** identificar los riesgos jurídicos, económicos, administrativos y organizativos que podría generar la disposición.
+
+Se evaluarán, entre otros:
+
+1. Riesgos de pérdida de control societario.
+2. Riesgos derivados de la incorporación de nuevos socios.
+3. Riesgos de conflictos entre socios.
+4. Riesgos de bloqueo en la toma de decisiones.
+5. Riesgos por concentración de facultades.
+6. Riesgos de abuso de poder.
+7. Riesgos patrimoniales.
+8. Riesgos de responsabilidad de los administradores.
+9. Riesgos de transmisión de participaciones.
+10. Riesgos de interpretación contradictoria.
+
+Cada riesgo deberá analizarse atendiendo a:
+
+- Probabilidad de ocurrencia.
+- Gravedad de sus consecuencias.
+- Personas u órganos afectados.
+- Medidas preventivas.
+- Mecanismos de solución.
+
+**Principio rector:** las disposiciones deberán proteger los intereses legítimos de la sociedad, sin establecer cláusulas contrarias a normas imperativas ni vulnerar derechos legalmente reconocidos.
+
+### Módulo 6. Diseño jurídico de la disposición
+
+**Objetivo:** definir exactamente qué debe regular el artículo antes de redactarlo.
+
+Se determinarán:
+
+a) La materia objeto de regulación.  
+b) La finalidad jurídica.  
+c) Los sujetos afectados.  
+d) Los derechos reconocidos.  
+e) Las obligaciones impuestas.  
+f) Las competencias atribuidas.  
+g) Los procedimientos aplicables.  
+h) Los límites legales.  
+i) Las consecuencias de su incumplimiento, cuando proceda.  
+j) Las relaciones con otros artículos.
+
+**Regla:** no se redactará un artículo hasta haber definido su contenido jurídico y su función dentro de los Estatutos.
+
+### Módulo 7. Redacción jurídica normativa
+
+**Objetivo:** transformar el diseño jurídico en una disposición estatutaria clara, precisa, coherente y ejecutable.
+
+#### 7.1. Lenguaje jurídico
+
+Se utilizará lenguaje formal, técnico, prescriptivo, objetivo, preciso e impersonal cuando corresponda.
+
+#### 7.2. Verbos y expresiones normativas
+
+| Expresión | Función |
+|---|---|
+| Corresponde | Atribución de competencia. |
+| Deberá | Obligación. |
+| Podrá | Facultad o posibilidad jurídicamente permitida. |
+| Tendrá derecho | Reconocimiento de un derecho. |
+| Se prohíbe | Establecimiento de una prohibición. |
+| Será responsable | Atribución de responsabilidad dentro de los límites legales. |
+| Se regirá | Determinación del régimen aplicable. |
+| Requerirá | Establecimiento de un requisito. |
+
+#### 7.3. Reglas de construcción
+
+Cada artículo deberá:
+
+1. Regular una materia claramente identificable.
+2. Contener una idea jurídica principal, sin perjuicio de sus apartados complementarios.
+3. Establecer quién ejerce cada derecho o competencia.
+4. Precisar los requisitos y condiciones de aplicación.
+5. Determinar los procedimientos necesarios.
+6. Evitar contradicciones y repeticiones.
+7. Utilizar conceptos jurídicos definidos.
+8. Contener remisiones internas correctas.
+9. Evitar expresiones indeterminadas.
+10. Respetar la terminología de la legislación cubana.
+
+#### 7.4. Expresiones que deben evitarse
+
+Salvo que estén jurídicamente justificadas, deberán evitarse fórmulas como:
+
+- «Según corresponda».
+- «Cuando resulte conveniente».
+- «En la medida de lo posible».
+- «De acuerdo con las circunstancias».
+- «Si las autoridades lo consideran pertinente».
+- «Conforme a las decisiones que se adopten».
+
+Estas expresiones no deberán sustituir la determinación concreta de derechos, competencias, requisitos y procedimientos.
+
+#### 7.5. Contenido del artículo
+
+La estructura interna podrá comprender encabezamiento o denominación, regla general, reglas específicas, requisitos y condiciones, excepciones legalmente admisibles y consecuencias jurídicas. No todos los artículos necesitarán todos estos elementos; su estructura dependerá de la materia regulada.
+
+### Módulo 8. Control de coherencia estatutaria
+
+**Objetivo:** garantizar que cada artículo sea compatible con el resto del documento.
+
+**A. Coherencia vertical**
+
+Se comprobará la compatibilidad entre la Constitución, la legislación societaria, las normas especiales, los Estatutos Sociales y los reglamentos o acuerdos internos subordinados, cuando procedan.
+
+**B. Coherencia horizontal**
+
+Se comprobará la compatibilidad entre los propios artículos de los Estatutos, con atención especial a:
+
+1. Denominación y forma societaria.
+2. Capital y participaciones.
+3. Derechos y obligaciones de los socios.
+4. Incorporación de nuevos socios.
+5. Transmisión de participaciones.
+6. Régimen del socio único.
+7. Junta General de Socios.
+8. Órgano de Administración.
+9. Órgano de Control y Fiscalización.
+10. Distribución de utilidades.
+11. Modificaciones estatutarias.
+12. Disolución y liquidación.
+
+**Regla:** ningún artículo podrá aprobarse si introduce una contradicción con otro artículo aprobado.
+
+### Módulo 9. Validación de efectos jurídicos
+
+**Objetivo:** determinar qué consecuencias jurídicas produce la disposición en la práctica.
+
+Se comprobará:
+
+a) Qué derechos reconoce.  
+b) Qué obligaciones establece.  
+c) Qué facultades atribuye.  
+d) Qué órgano debe ejecutarla.  
+e) Qué procedimiento requiere.  
+f) Qué efectos produce frente a la sociedad.  
+g) Qué efectos produce frente a los socios.  
+h) Qué efectos puede producir frente a terceros, cuando legalmente proceda.  
+i) Qué ocurre ante su incumplimiento.  
+j) Qué mecanismos permiten exigir su cumplimiento.
+
+**Regla:** una disposición no se considerará técnicamente terminada si no puede explicarse cómo se aplica y quién debe ejecutarla.
+
+### Módulo 10. Pruebas de funcionamiento societario
+
+**Objetivo:** comprobar que los Estatutos funcionen en los diferentes escenarios de existencia y evolución de la sociedad.
+
+#### Escenario A. Sociedad unipersonal (S.U.R.L.)
+
+Se comprobará:
+
+- Ejercicio de las competencias del socio único.
+- Adopción y documentación de decisiones.
+- Funcionamiento del órgano de administración.
+- Representación legal.
+- Ejercicio de los derechos societarios.
+- Aprobación de cuentas.
+- Distribución de utilidades.
+- Modificación de los Estatutos.
+
+#### Escenario B. Sociedad pluripersonal (S.R.L.)
+
+Se comprobará:
+
+- Incorporación de nuevos socios.
+- Distribución de participaciones.
+- Derechos de voto.
+- Funcionamiento de la Junta General.
+- Convocatorias.
+- Adopción de acuerdos.
+- Mayorías.
+- Representación de los socios.
+- Transmisión de participaciones.
+- Separación y exclusión.
+- Resolución de conflictos.
+- Prevención de bloqueos societarios.
+
+#### Escenario C. Situaciones especiales
+
+También se analizarán:
+
+- Fallecimiento de un socio.
+- Incapacidad o imposibilidad de actuación.
+- Renuncia o cese de administradores.
+- Vacantes en los órganos sociales.
+- Conflictos de intereses.
+- Pérdidas económicas.
+- Cambios en el capital social.
+- Disolución y liquidación.
+
+**Regla:** la adaptación futura a la pluralidad de socios deberá respetar los procedimientos legales de modificación, transformación, formalización e inscripción que resulten exigibles. La previsión estatutaria no sustituye esos trámites.
+
+### Módulo 11. Evaluación y aprobación
+
+**Objetivo:** establecer un sistema objetivo de evaluación de la calidad jurídica y técnica de cada artículo.
+
+Cada artículo será evaluado sobre 100 puntos.
+
+#### Matriz de evaluación
+
+| Criterio | Puntuación máxima |
+|---|---:|
+| Fundamento y trazabilidad normativa | 20 |
+| Legalidad y jerarquía normativa | 20 |
+| Precisión jurídica | 15 |
+| Técnica de redacción | 10 |
+| Coherencia estatutaria | 10 |
+| Seguridad jurídica y ejecutabilidad | 10 |
+| Protección de los intereses societarios | 10 |
+| Adaptabilidad S.U.R.L./S.R.L. | 5 |
+| **TOTAL** | **100** |
+
+#### Clasificación del resultado
+
+| Puntuación | Evaluación |
+|---|---|
+| 95–100 | Excelente |
+| 90–94 | Muy satisfactorio |
+| 80–89 | Satisfactorio con mejoras |
+| 70–79 | Requiere revisión |
+| Menos de 70 | No aprobable |
+
+#### Condición especial de aprobación
+
+La puntuación no sustituye el control de legalidad.
+
+- Un artículo con fundamento jurídico no verificado no podrá considerarse definitivamente validado.
+- Un artículo contrario a una norma imperativa no podrá aprobarse.
+- Un artículo con contradicciones jurídicas críticas deberá corregirse.
+- Un artículo con defectos que comprometan su aplicación deberá revisarse.
+
+**La aprobación técnica definitiva exige alcanzar al menos 95 puntos y no presentar defectos jurídicos críticos pendientes.**
+
+La evaluación técnica tampoco equivale a aprobación notarial, registral o administrativa.
+
+### Módulo 12. Auditoría documental integral
+
+**Objetivo:** mantener la integridad jurídica, documental y editorial de los Estatutos durante todo el proceso.
+
+Se controlarán:
+
+1. Numeración de capítulos.
+2. Numeración de artículos.
+3. Denominaciones de capítulos.
+4. Referencias internas.
+5. Concordancia terminológica.
+6. Correspondencia con la legislación vigente.
+7. Control de modificaciones.
+8. Historial de aprobaciones.
+9. Integridad del texto consolidado.
+10. Ausencia de artículos duplicados.
+11. Ausencia de contradicciones.
+12. Correspondencia entre la versión aprobada y la versión final.
+
+Cada modificación deberá quedar identificada mediante artículo afectado, texto anterior, texto nuevo, motivo de modificación, fundamento jurídico, fecha de revisión y estado de aprobación.
+
+---
+
+## III. Ficha técnica obligatoria para cada artículo
+
+Ningún artículo podrá pasar directamente a la redacción definitiva sin completar su ficha técnica.
+
+### Ficha de análisis y validación estatutaria
+
+**1. Identificación**
+- Capítulo:
+- Número de artículo:
+- Denominación:
+
+**2. Objeto de regulación**  
+Descripción precisa de la materia que se pretende regular.
+
+**3. Fundamento jurídico**
+- Norma:
+- Número y año:
+- Artículo o apartado:
+- Gaceta Oficial:
+- Vigencia comprobada:
+
+**4. Naturaleza de la disposición**  
+Obligatoria / Facultativa / Condicionada / Prohibida.
+
+**5. Análisis jurídico**  
+Interpretación de las normas aplicables y determinación de los límites legales.
+
+**6. Análisis de riesgos**  
+Riesgos identificados, consecuencias y medidas preventivas.
+
+**7. Diseño de la disposición**  
+Sujetos, derechos, obligaciones, competencias, requisitos y procedimientos.
+
+**8. Texto estatutario propuesto**  
+Redacción íntegra del artículo.
+
+**9. Control de coherencia**  
+Artículos relacionados y comprobación de compatibilidad.
+
+**10. Validación de efectos jurídicos**  
+Consecuencias y mecanismos de aplicación.
+
+**11. Pruebas societarias**  
+Evaluación S.U.R.L., S.R.L. y situaciones especiales.
+
+**12. Evaluación final**  
+Puntuación sobre 100, defectos detectados y resultado.
+
+**13. Estado**  
+Pendiente / En revisión / Corregido / Aprobado / Requiere nueva revisión.
+
+---
+
+## IV. Requisitos formales y editoriales del documento
+
+Es necesario distinguir entre los requisitos legales que establezca la normativa aplicable y las recomendaciones editoriales de presentación. Las siguientes son reglas de uniformidad documental, no requisitos legales universales impuestos por sí mismos.
+
+### 1. Estructura
+
+- Título general: **ESTATUTOS SOCIALES**.
+- Capítulos identificados mediante números romanos.
+- Artículos identificados mediante números arábigos correlativos.
+- Apartados mediante números arábigos.
+- Incisos mediante letras minúsculas.
+- Disposiciones transitorias y finales identificadas por su denominación.
+
+### 2. Presentación recomendada
+
+| Elemento | Criterio editorial |
+|---|---|
+| Tamaño de papel | A4 |
+| Fuente | Arial o Times New Roman |
+| Tamaño de fuente | 12 puntos |
+| Interlineado | 1,5 |
+| Alineación | Justificada |
+| Márgenes | 2,5 cm |
+| Numeración | Correlativa |
+| Títulos | Uniformes |
+| Texto | Formal y normativo |
+
+### 3. Reglas de integridad
+
+- No alterar la numeración aprobada sin autorización.
+- No eliminar disposiciones aprobadas sin justificarlo.
+- No cambiar términos jurídicos de manera aislada.
+- No introducir nuevas competencias sin revisar los órganos afectados.
+- No duplicar materias reguladas.
+- No modificar artículos aprobados sin explicar el motivo y sus consecuencias.
+
+---
+
+## V. Metodología de trabajo artículo por artículo
+
+El procedimiento de elaboración será secuencial:
+
+1. **Identificación del artículo:** determinar capítulo, número, denominación y materia.
+2. **Investigación normativa:** localizar y verificar las disposiciones jurídicas aplicables.
+3. **Análisis jurídico:** estudiar alcance, límites, derechos, obligaciones y competencias.
+4. **Análisis de riesgos:** identificar los problemas que la disposición podría generar.
+5. **Diseño de la regla estatutaria:** definir contenido y efectos jurídicos antes de redactar.
+6. **Redacción del artículo:** elaborar el texto estatutario completo, no un resumen ni una explicación informal.
+7. **Control de coherencia:** contrastar el artículo con los ya redactados y aprobados.
+8. **Pruebas de funcionamiento:** comprobar su aplicación en los escenarios unipersonal y pluripersonal.
+9. **Evaluación técnica:** aplicar la matriz de 100 puntos.
+10. **Presentación al usuario:** entregar análisis jurídico, texto propuesto, riesgos y evaluación.
+11. **Aprobación expresa:** el usuario decide si aprueba o solicita modificaciones.
+12. **Consolidación documental:** incorporar el texto aprobado a la versión maestra de los Estatutos.
+
+**Regla de continuidad:** no se comenzará el artículo siguiente hasta que el usuario haya aprobado expresamente el artículo en revisión.
+
+---
+
+## VI. Reglas especiales para la sociedad objeto del proyecto
+
+La metodología deberá considerar las decisiones estructurales establecidas para el proyecto:
+
+### 1. Constitución inicial unipersonal
+
+Los Estatutos deberán regular de forma coherente el funcionamiento de la sociedad cuando exista un único socio.
+
+### 2. Posible pluralidad futura
+
+Se preverá un régimen compatible con la futura incorporación de otros socios, respetando las formalidades legales correspondientes.
+
+### 3. Evolución de los órganos sociales
+
+Se diferenciarán las reglas aplicables durante la unipersonalidad y las correspondientes a la pluralidad de socios.
+
+### 4. Protección del socio fundador
+
+Se analizarán especialmente las disposiciones relativas a:
+
+- Incorporación de nuevos socios.
+- Transmisión de participaciones.
+- Derecho de adquisición preferente.
+- Fallecimiento de socios.
+- Separación y exclusión.
+- Distribución de competencias.
+- Adopción de acuerdos.
+- Prevención de bloqueos societarios.
+
+Las medidas de protección deberán ser compatibles con las normas imperativas y los derechos legalmente reconocidos.
+
+### 5. Autonomía y continuidad societaria
+
+Las disposiciones deberán favorecer la continuidad de la sociedad y evitar vacíos de funcionamiento ante cambios en su composición, administración o estructura patrimonial.
+
+---
+
+## VII. Control de versiones
+
+Se aplicará un sistema de control documental para evitar que se pierdan decisiones o se sustituyan artículos aprobados sin autorización.
+
+| Versión | Contenido |
+|---|---|
+| 1.0 | Protocolo inicial de redacción y revisión. |
+| 2.0 | Arquitectura de 12 módulos, ficha técnica, evaluación sobre 100 puntos y auditoría integral. |
+| 2.1 y siguientes | Mejoras futuras expresamente aprobadas. |
+
+Cada artículo tendrá su propio historial de revisión.
+
+La versión consolidada deberá contener exclusivamente los textos aprobados, manteniendo un registro separado de las propuestas rechazadas o pendientes.
+
+---
+
+## VIII. Criterios de calidad final de los Estatutos
+
+Una vez redactados todos los artículos, el documento completo será sometido a una auditoría final.
+
+La auditoría deberá comprobar:
+
+1. Que todas las disposiciones tengan fundamento jurídico suficiente.
+2. Que las referencias normativas estén verificadas.
+3. Que no existan disposiciones contrarias a normas imperativas.
+4. Que todos los órganos tengan competencias claramente delimitadas.
+5. Que los derechos y obligaciones de los socios estén definidos.
+6. Que el capital social y las participaciones estén correctamente regulados.
+7. Que el régimen de la sociedad unipersonal sea funcional.
+8. Que el régimen de pluralidad de socios sea coherente.
+9. Que los procedimientos de adopción de acuerdos sean ejecutables.
+10. Que no existan contradicciones entre artículos.
+11. Que las disposiciones transitorias y finales sean compatibles con el articulado.
+12. Que el documento mantenga integridad formal y editorial.
+
+**Criterio de aceptación final:** los Estatutos deberán alcanzar una evaluación técnica global de al menos 95/100, sin defectos jurídicos críticos pendientes. Este resultado no sustituye la calificación de las autoridades competentes ni garantiza por sí solo la inscripción.
+
+---
+
+## IX. Principios rectores del protocolo
+
+Todo el trabajo deberá respetar los siguientes principios:
+
+1. **Legalidad:** ninguna disposición puede contradecir el ordenamiento jurídico cubano.
+2. **Veracidad normativa:** ninguna norma, artículo o contenido legal puede inventarse.
+3. **Trazabilidad:** cada regla deberá tener identificado su fundamento o su carácter de decisión estatutaria facultativa.
+4. **Precisión:** cada disposición debe expresar claramente lo que regula.
+5. **Coherencia:** los artículos deben funcionar como un sistema único.
+6. **Seguridad jurídica:** los derechos, obligaciones y competencias deben ser determinables.
+7. **Ejecutabilidad:** las disposiciones deben poder aplicarse en la práctica.
+8. **Protección societaria:** las reglas deben proteger los intereses legítimos de la sociedad.
+9. **Adaptabilidad:** los Estatutos deben contemplar los escenarios societarios previstos.
+10. **Integridad documental:** ninguna modificación se incorporará sin control y aprobación.
+11. **Transparencia:** se distinguirá siempre entre obligación legal y recomendación técnica.
+12. **Rigor profesional:** no se aprobarán artículos por simple apariencia formal.
+
+---
+
+## X. Disposición de aplicación
+
+El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.0** será la metodología de referencia para la elaboración, revisión, aprobación y consolidación de los Estatutos Sociales de la MiPyme Privada objeto del proyecto.
+
+Su aplicación será obligatoria durante todo el proceso de trabajo.
+
+Toda propuesta de modificación del protocolo deberá justificarse, evaluarse y aprobarse expresamente antes de incorporarse a la metodología vigente.
+
+---
+
+## Control documental
+
+| Campo | Valor |
+|---|---|
+| Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
+| Versión | 2.0 |
+| Estado | Aprobado |
+| Módulos | 12 |
+| Instrumento de evaluación | Matriz de 100 puntos |
+| Método de trabajo | Artículo por artículo |
+| Revisión | Mediante aprobación expresa y control de versiones |
+
+**Regla fundamental:** ningún artículo se considerará definitivamente aprobado sin investigación normativa, análisis jurídico, control de coherencia, validación de sus efectos y aprobación expresa.
+
+---
+
+*Nota de alcance: este documento establece una metodología de trabajo. No constituye por sí mismo un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
