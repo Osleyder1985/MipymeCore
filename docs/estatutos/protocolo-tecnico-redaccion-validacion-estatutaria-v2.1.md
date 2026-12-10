@@ -1,7 +1,7 @@
 # Protocolo Técnico de Redacción y Validación Estatutaria
 ## Versión 2.1
 
-**Estado:** Propuesta de actualización en evaluación  
+**Estado:** Versión 2.2 propuesta de actualización; pendiente de revisión y aprobación expresa  
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba  
 **Repositorio:** MipymeCore  
 **Versión:** 2.1
@@ -89,6 +89,23 @@ Se dará prioridad al texto publicado en la Gaceta Oficial y a los repositorios 
 
 **Regla:** no se atribuirá carácter oficial a una copia por el solo hecho de estar alojada en un sitio institucional o en una plataforma de terceros; deberá comprobarse su procedencia y correspondencia con la publicación oficial.
 
+#### 1.3. Secuencia de investigación y comprobación normativa
+
+La investigación de cada materia se desarrollará mediante una secuencia documentada:
+
+1. Identificación de la cuestión jurídica que debe resolverse.
+2. Localización de las normas que regulan directamente la materia.
+3. Obtención de los textos oficiales correspondientes.
+4. Identificación de modificaciones, complementos, derogaciones y disposiciones transitorias.
+5. Reconstrucción del texto vigente aplicable, cuando existan modificaciones.
+6. Contraste entre las fuentes documentales disponibles.
+7. Identificación de las disposiciones imperativas y de los márgenes de autonomía estatutaria.
+8. Determinación del fundamento jurídico concreto de la disposición proyectada.
+9. Registro de interpretaciones alternativas e incertidumbres subsistentes.
+10. Conservación de la evidencia documental y fecha de comprobación.
+
+La investigación no se considerará concluida por la mera localización de una norma. Deberán comprobarse su contenido, vigencia, ámbito de aplicación y relación con la materia estatutaria. Las limitaciones no resueltas se registrarán y podrán impedir la validación del artículo.
+
 ### Módulo 2. Control de vigencia normativa
 
 **Objetivo:** garantizar que el artículo se fundamente en disposiciones vigentes y aplicables al momento de su elaboración.
@@ -135,6 +152,22 @@ Toda revisión normativa indicará la fecha hasta la cual se comprobó la inform
 Cuando concurran disposiciones potencialmente incompatibles, se documentarán: normas implicadas, jerarquía, especialidad, temporalidad, ámbito material y subjetivo, reglas transitorias y derogaciones. La conclusión deberá explicar por qué se considera aplicable una disposición y cuál es el alcance de la otra.
 
 No se declarará una derogación tácita ni se resolverá un conflicto únicamente por intuición. Si la solución no puede establecerse con suficiente certeza, se registrará como incertidumbre jurídica pendiente.
+
+#### 2.1. Revisión por cambios legislativos durante el proyecto
+
+Cuando se identifique una nueva norma, modificación, derogación, interpretación oficial relevante o cambio de criterio administrativo durante la elaboración:
+
+a) Se registrará la disposición y su fecha de publicación y entrada en vigor.
+
+b) Se identificarán los artículos estatutarios cuyo fundamento, contenido o eficacia puedan resultar afectados.
+
+c) Se suspenderá la validación de los artículos afectados cuando exista una duda jurídica relevante.
+
+d) Se revisarán los artículos dependientes y las decisiones previamente adoptadas.
+
+e) Se documentarán el análisis de impacto, las correcciones necesarias y la fecha de nueva comprobación.
+
+La aprobación anterior de un artículo no impedirá su revisión cuando cambie el marco jurídico aplicable.
 
 ### Módulo 3. Trazabilidad jurídica
 
@@ -217,6 +250,12 @@ Cada riesgo deberá analizarse atendiendo a:
 - Mecanismos de solución.
 
 **Principio rector:** las disposiciones deberán proteger los intereses legítimos de la sociedad, sin establecer cláusulas contrarias a normas imperativas ni vulnerar derechos legalmente reconocidos.
+
+#### 5.1. Riesgos acumulados y efectos combinados
+
+Además del riesgo propio de cada disposición, se evaluarán los efectos que puedan surgir de su aplicación conjunta con otros artículos. Se examinarán especialmente las combinaciones que puedan alterar derechos de socios, mayorías, transmisibilidad de participaciones, competencias orgánicas, responsabilidad, continuidad societaria o mecanismos de salida.
+
+La evaluación deberá identificar los artículos que generan conjuntamente el riesgo, sus consecuencias prácticas y las medidas de prevención. Una disposición aparentemente válida de forma aislada no se considerará suficientemente revisada si su combinación con otras puede producir un resultado contrario a la ley, contradictorio o materialmente perjudicial.
 
 ### Módulo 6. Diseño jurídico de la disposición
 
@@ -322,6 +361,22 @@ Se comprobará la compatibilidad entre los propios artículos de los Estatutos, 
 Toda cuestión no resuelta se incorporará a un registro con: identificador, artículo afectado, pregunta jurídica, normas y fuentes examinadas, motivo de incertidumbre, interpretaciones posibles, riesgo, información adicional necesaria, responsable de revisión y estado.
 
 Las incertidumbres esenciales que afecten la legalidad, competencia, derechos, obligaciones o ejecutabilidad impedirán la validación definitiva del artículo hasta su resolución o delimitación expresa.
+
+#### 8.2. Matriz de dependencias y revisión cruzada
+
+Cada artículo deberá identificar las disposiciones estatutarias que condicionen su interpretación, aplicación o eficacia. La matriz registrará:
+
+a) Artículo principal objeto de revisión.
+
+b) Artículos directamente relacionados.
+
+c) Disposiciones cuya validez o aplicación pueda verse afectada por una modificación.
+
+d) Derechos, obligaciones o competencias que dependan de otras disposiciones.
+
+e) Revisiones cruzadas necesarias antes de aprobar una modificación.
+
+Cuando se modifique un artículo, deberán revisarse las disposiciones dependientes para determinar si requieren ajustes. La aprobación individual no exime de comprobar la compatibilidad con el conjunto de los Estatutos.
 
 ### Módulo 9. Validación de efectos jurídicos
 
@@ -638,7 +693,7 @@ Se aplicará un sistema de control documental para evitar que se pierdan decisio
 | 1.0 | Protocolo inicial de redacción y revisión. |
 | 2.0 | Arquitectura de 12 módulos, ficha técnica, evaluación sobre 100 puntos y auditoría integral. |
 | 2.1 | Control reforzado de fuentes, vigencia, conflictos normativos, incertidumbres y auditoría independiente. |
-| 2.1 y siguientes | Mejoras futuras expresamente aprobadas. |
+| 2.2 (propuesta) | Investigación reproducible, control de cambios legislativos, dependencias entre artículos y riesgos acumulados. |
 
 Cada artículo tendrá su propio historial de revisión.
 
@@ -690,11 +745,11 @@ Todo el trabajo deberá respetar los siguientes principios:
 
 ## X. Disposición de aplicación
 
-El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.1** se presenta como propuesta de actualización de la versión 2.0.
+El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.2** se presenta como propuesta de actualización de la versión 2.1, aprobada y vigente como metodología de trabajo del proyecto.
 
-Hasta que esta propuesta sea aprobada expresamente y, en su caso, incorporada mediante el procedimiento de control de versiones, la versión 2.0 conservará su condición de metodología vigente del proyecto.
+La versión 2.1 conservará su condición de antecedente documental y continuará siendo la metodología vigente hasta que esta propuesta 2.2 sea aprobada expresamente y se incorpore mediante el procedimiento de control de versiones.
 
-Una vez aprobada, la versión 2.1 sustituirá metodológicamente a la versión anterior en los términos expresamente aceptados. Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse.
+Una vez aprobada, la versión 2.2 sustituirá metodológicamente a la versión 2.1. Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse. La aprobación del Protocolo no implica la aprobación anticipada de los artículos estatutarios elaborados mediante su aplicación.
 
 ---
 
@@ -703,8 +758,8 @@ Una vez aprobada, la versión 2.1 sustituirá metodológicamente a la versión a
 | Campo | Valor |
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
-| Versión | 2.1 |
-| Estado | Propuesta en evaluación |
+| Versión | 2.2 |
+| Estado | Propuesta de actualización pendiente de aprobación |
 | Módulos | 12 |
 | Instrumento de evaluación | Matriz de 100 puntos |
 | Método de trabajo | Artículo por artículo |
@@ -714,4 +769,4 @@ Una vez aprobada, la versión 2.1 sustituirá metodológicamente a la versión a
 
 ---
 
-*Nota de alcance: este documento, mientras permanezca en evaluación, constituye una propuesta metodológica y no sustituye la versión 2.0 vigente. Establece una metodología de trabajo. No constituye por sí mismo un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
+*Nota de alcance: esta versión 2.2 es una propuesta metodológica pendiente de aprobación y no sustituye la versión 2.1 vigente. Establece una metodología de trabajo; no constituye por sí misma un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
