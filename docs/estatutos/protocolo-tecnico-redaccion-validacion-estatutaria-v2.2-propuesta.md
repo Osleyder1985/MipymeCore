@@ -153,7 +153,7 @@ Cuando concurran disposiciones potencialmente incompatibles, se documentarán: n
 
 No se declarará una derogación tácita ni se resolverá un conflicto únicamente por intuición. Si la solución no puede establecerse con suficiente certeza, se registrará como incertidumbre jurídica pendiente.
 
-#### 2.1. Revisión por cambios legislativos durante el proyecto
+#### 2.4. Revisión por cambios legislativos durante el proyecto
 
 Cuando se identifique una nueva norma, modificación, derogación, interpretación oficial relevante o cambio de criterio administrativo durante la elaboración:
 
@@ -747,7 +747,7 @@ Todo el trabajo deberá respetar los siguientes principios:
 
 El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.2** se presenta como propuesta de actualización de la versión 2.1, aprobada y vigente como metodología de trabajo del proyecto.
 
-La versión 2.1 conservará su condición de antecedente documental y continuará siendo la metodología vigente hasta que esta propuesta 2.2 sea aprobada expresamente y se incorpore mediante el procedimiento de control de versiones.
+La versión 2.1 continuará siendo la metodología vigente hasta que esta propuesta 2.2 sea aprobada expresamente y se incorpore mediante el procedimiento de control de versiones. Una vez sustituida, la versión 2.1 conservará su condición de antecedente documental.
 
 Una vez aprobada, la versión 2.2 sustituirá metodológicamente a la versión 2.1. Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse. La aprobación del Protocolo no implica la aprobación anticipada de los artículos estatutarios elaborados mediante su aplicación.
 
