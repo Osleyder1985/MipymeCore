@@ -1,7 +1,7 @@
 # Protocolo Técnico de Redacción y Validación Estatutaria
 ## Versión 2.1
 
-**Estado:** Aprobado como metodología de trabajo  
+**Estado:** Propuesta de actualización en evaluación  
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba  
 **Repositorio:** MipymeCore  
 **Versión:** 2.1
