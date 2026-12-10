@@ -1,6 +1,6 @@
-# ESTRUCTURA MAESTRA DE LOS ESTATUTOS SOCIALES — VERSIÓN 2.2 (PROPUESTA DE ACTUALIZACIÓN)
+# ESTRUCTURA MAESTRA DE LOS ESTATUTOS SOCIALES — VERSIÓN 2.2 ARMONIZADA
 
-**Estado:** Propuesta de actualización pendiente de revisión y aprobación expresa. La versión 2.1 continúa siendo la estructura de trabajo vigente hasta la aprobación de esta versión.  
+**Estado:** Versión 2.2 aprobada e incorporada a `main` mediante el Pull Request #8; estructura maestra de trabajo vigente.  
 **Ámbito:** Sociedad privada constituida inicialmente como sociedad unipersonal de responsabilidad limitada, con previsión de pluralidad de socios cuando legalmente proceda.  
 **Estructura conservada:** 12 capítulos, 113 artículos, 4 disposiciones transitorias y 3 disposiciones finales.  
 **Base inmediata:** Estructura Maestra de los Estatutos Sociales, versión 2.1 armonizada, aprobada e incorporada a `main`. La Estructura Maestra original se conserva como antecedente histórico. La aprobación e incorporación de la versión 2.1 se refiere a su condición de estructura maestra de trabajo para orientar la elaboración; no equivale a la aprobación definitiva del texto de los Estatutos Sociales, de sus artículos ni de su conformidad jurídica, notarial, registral o administrativa.  
@@ -10,7 +10,7 @@
 
 Esta versión incorpora las observaciones aceptadas en la auditoría integral. Su finalidad es delimitar el contenido de cada materia, prevenir duplicidades y establecer reglas de coherencia para la futura redacción de los artículos.
 
-La propuesta:
+La versión 2.2:
 - conserva íntegramente la arquitectura de 12 capítulos y 113 artículos;
 - no añade ni elimina artículos;
 - no convierte recomendaciones técnicas en obligaciones legales;
@@ -419,9 +419,9 @@ La aprobación individual de los artículos no sustituye la auditoría conjunta 
 | Disposiciones finales | 3 |
 | Total de artículos y disposiciones numeradas | 120 |
 
-**Criterio de aprobación:** una vez aprobada expresamente por el usuario y completado el control de legalidad, vigencia, trazabilidad y coherencia previsto en el Protocolo Técnico, esta propuesta sustituirá a la Estructura Maestra v2.1 armonizada, que es la estructura de trabajo vigente. La Estructura Maestra original se conservará como antecedente histórico.
+**Estado de aprobación:** la versión 2.2 fue aprobada expresamente e incorporada a `main` mediante el Pull Request #8, tras el control documental correspondiente. Sustituye a la Estructura Maestra v2.1 armonizada como estructura maestra de trabajo vigente. La Estructura Maestra original y la versión 2.1 se conservan como antecedentes históricos.
 
-**Relación con el Protocolo:** la versión 2.1 del Protocolo fue aprobada y constituye la metodología vigente del proyecto hasta que se apruebe expresamente una actualización posterior. Esta propuesta de Estructura 2.2 no modifica por sí sola el estado del Protocolo. La Estructura Maestra v2.1 armonizada permanece como estructura de trabajo vigente hasta la aprobación expresa de esta propuesta.
+**Relación con el Protocolo:** la versión 2.2 del Protocolo Técnico fue aprobada e incorporada a `main` mediante el Pull Request #8 y constituye la metodología vigente del proyecto. La Estructura Maestra v2.2 armonizada fue aprobada e incorporada mediante el mismo Pull Request y constituye la estructura de trabajo vigente. Las versiones 2.1 se conservan como antecedentes documentales.
 
 ## 13. Registro de observaciones incorporadas
 
@@ -441,8 +441,8 @@ La aprobación individual de los artículos no sustituye la auditoría conjunta 
 **Fin del documento.**
 
 
-## 14. Control de versión de esta propuesta
+## 14. Control de versión
 
 Esta versión 2.2 propone mejoras de trazabilidad, transición societaria, resolución de la cuestión de Control y Fiscalización, seguimiento del cumplimiento legal y cierre de capítulos. No altera la distribución de los 12 capítulos, los 113 artículos, las 4 disposiciones transitorias ni las 3 disposiciones finales.
 
-La versión 2.1 permanece como estructura vigente hasta la aprobación expresa de esta propuesta y su incorporación mediante el procedimiento de control de versiones. La estructura original aprobada se conserva como antecedente documental independiente.
+La versión 2.2 fue aprobada e incorporada a `main` mediante el Pull Request #8 y constituye la estructura maestra de trabajo vigente. La versión 2.1 armonizada y la estructura original se conservan como antecedentes documentales independientes.
