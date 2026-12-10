@@ -747,6 +747,8 @@ Todo el trabajo deberá respetar los siguientes principios:
 
 El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.2** se presenta como propuesta de actualización de la versión 2.1, aprobada y vigente como metodología de trabajo del proyecto.
 
+La versión 2.1 fue aprobada e incorporada a `main` mediante el Pull Request #5. Las menciones a «propuesta» o «en evaluación» que permanecen en el encabezamiento y en la nota de alcance del archivo histórico v2.1 reflejan su estado de redacción anterior a dicha aprobación y no modifican su estado documental efectivo en el repositorio.
+
 La versión 2.1 continuará siendo la metodología vigente hasta que esta propuesta 2.2 sea aprobada expresamente y se incorpore mediante el procedimiento de control de versiones. Una vez sustituida, la versión 2.1 conservará su condición de antecedente documental.
 
 Una vez aprobada, la versión 2.2 sustituirá metodológicamente a la versión 2.1. Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse. La aprobación del Protocolo no implica la aprobación anticipada de los artículos estatutarios elaborados mediante su aplicación.
