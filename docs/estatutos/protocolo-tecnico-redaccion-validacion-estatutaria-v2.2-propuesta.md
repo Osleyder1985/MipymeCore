@@ -1,7 +1,7 @@
 # Protocolo Técnico de Redacción y Validación Estatutaria
 ## Versión 2.2
 
-**Estado:** Versión 2.2 propuesta de actualización; pendiente de revisión y aprobación expresa  
+**Estado:** Versión 2.2 aprobada e incorporada a `main` mediante el Pull Request #8; metodología vigente del proyecto.  
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba  
 **Repositorio:** MipymeCore  
 **Versión:** 2.2
@@ -693,7 +693,7 @@ Se aplicará un sistema de control documental para evitar que se pierdan decisio
 | 1.0 | Protocolo inicial de redacción y revisión. |
 | 2.0 | Arquitectura de 12 módulos, ficha técnica, evaluación sobre 100 puntos y auditoría integral. |
 | 2.1 | Control reforzado de fuentes, vigencia, conflictos normativos, incertidumbres y auditoría independiente. |
-| 2.2 (propuesta) | Investigación reproducible, control de cambios legislativos, dependencias entre artículos y riesgos acumulados. |
+| 2.2 (aprobada) | Investigación reproducible, control de cambios legislativos, dependencias entre artículos y riesgos acumulados. |
 
 Cada artículo tendrá su propio historial de revisión.
 
@@ -745,11 +745,11 @@ Todo el trabajo deberá respetar los siguientes principios:
 
 ## X. Disposición de aplicación
 
-El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.2** se presenta como propuesta de actualización de la versión 2.1, aprobada y vigente como metodología de trabajo del proyecto.
+El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.2** fue aprobado e incorporado a `main` mediante el Pull Request #8, y constituye la metodología vigente del proyecto. La versión 2.1 se conserva como antecedente documental.
 
 La versión 2.1 fue aprobada e incorporada a `main` mediante el Pull Request #5. Las menciones a «propuesta» o «en evaluación» que permanecen en el encabezamiento y en la nota de alcance del archivo histórico v2.1 reflejan su estado de redacción anterior a dicha aprobación y no modifican su estado documental efectivo en el repositorio.
 
-La versión 2.1 continuará siendo la metodología vigente hasta que esta propuesta 2.2 sea aprobada expresamente y se incorpore mediante el procedimiento de control de versiones. Una vez sustituida, la versión 2.1 conservará su condición de antecedente documental.
+La versión 2.2 sustituye a la versión 2.1 como metodología vigente del proyecto. La versión 2.1 conserva su condición de antecedente documental y no se modifica.
 
 Una vez aprobada, la versión 2.2 sustituirá metodológicamente a la versión 2.1. Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse. La aprobación del Protocolo no implica la aprobación anticipada de los artículos estatutarios elaborados mediante su aplicación.
 
@@ -761,7 +761,7 @@ Una vez aprobada, la versión 2.2 sustituirá metodológicamente a la versión 2
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
 | Versión | 2.2 |
-| Estado | Propuesta de actualización pendiente de aprobación |
+| Estado | Aprobado e incorporado a `main` mediante el Pull Request #8 |
 | Módulos | 12 |
 | Instrumento de evaluación | Matriz de 100 puntos |
 | Método de trabajo | Artículo por artículo |
@@ -771,4 +771,4 @@ Una vez aprobada, la versión 2.2 sustituirá metodológicamente a la versión 2
 
 ---
 
-*Nota de alcance: esta versión 2.2 es una propuesta metodológica pendiente de aprobación y no sustituye la versión 2.1 vigente. Establece una metodología de trabajo; no constituye por sí misma un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
+*Nota de alcance: esta versión 2.2 es la metodología de trabajo vigente del proyecto y sustituye a la versión 2.1, que se conserva como antecedente documental. Establece una metodología de trabajo; no constituye por sí misma un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
