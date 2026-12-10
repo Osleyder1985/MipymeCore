@@ -3,7 +3,7 @@
 **Estado:** Propuesta de actualización pendiente de revisión y aprobación expresa. La versión 2.1 continúa siendo la estructura de trabajo vigente hasta la aprobación de esta versión.  
 **Ámbito:** Sociedad privada constituida inicialmente como sociedad unipersonal de responsabilidad limitada, con previsión de pluralidad de socios cuando legalmente proceda.  
 **Estructura conservada:** 12 capítulos, 113 artículos, 4 disposiciones transitorias y 3 disposiciones finales.  
-**Documento de origen:** Estructura Maestra Actualizada, versión aprobada, incorporada a main.  
+**Base inmediata:** Estructura Maestra de los Estatutos Sociales, versión 2.1 armonizada, aprobada e incorporada a `main`. La Estructura Maestra original se conserva como antecedente histórico.  
 **Regla de conservación:** no se altera el orden, título ni numeración de capítulos, artículos o disposiciones. Esta propuesta no sustituye ni sobrescribe el documento original.
 
 ## 1. Objeto y alcance de la revisión
@@ -417,11 +417,11 @@ La aprobación individual de los artículos no sustituye la auditoría conjunta 
 | Artículos | 113 |
 | Disposiciones transitorias | 4 |
 | Disposiciones finales | 3 |
-| Total de unidades estructurales numeradas | 120 |
+| Total de artículos y disposiciones numeradas | 120 |
 
-**Criterio de aprobación:** esta propuesta solo podrá sustituir a la Estructura Maestra original cuando el usuario apruebe expresamente la versión final y se complete el control de legalidad, vigencia, trazabilidad y coherencia previsto en el Protocolo Técnico de Redacción y Validación Estatutaria.
+**Criterio de aprobación:** una vez aprobada expresamente por el usuario y completado el control de legalidad, vigencia, trazabilidad y coherencia previsto en el Protocolo Técnico, esta propuesta sustituirá a la Estructura Maestra v2.1 armonizada, que es la estructura de trabajo vigente. La Estructura Maestra original se conservará como antecedente histórico.
 
-**Relación con el Protocolo:** la versión 2.1 del Protocolo fue aprobada y constituye la metodología vigente del proyecto hasta que se apruebe expresamente una actualización posterior. Esta propuesta de Estructura 2.2 no modifica por sí sola el estado del Protocolo ni sustituye la estructura 2.1 vigente.
+**Relación con el Protocolo:** la versión 2.1 del Protocolo fue aprobada y constituye la metodología vigente del proyecto hasta que se apruebe expresamente una actualización posterior. Esta propuesta de Estructura 2.2 no modifica por sí sola el estado del Protocolo. La Estructura Maestra v2.1 armonizada permanece como estructura de trabajo vigente hasta la aprobación expresa de esta propuesta.
 
 ## 13. Registro de observaciones incorporadas
 
