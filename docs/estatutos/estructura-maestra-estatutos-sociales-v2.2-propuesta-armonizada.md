@@ -3,7 +3,7 @@
 **Estado:** Propuesta de actualización pendiente de revisión y aprobación expresa. La versión 2.1 continúa siendo la estructura de trabajo vigente hasta la aprobación de esta versión.  
 **Ámbito:** Sociedad privada constituida inicialmente como sociedad unipersonal de responsabilidad limitada, con previsión de pluralidad de socios cuando legalmente proceda.  
 **Estructura conservada:** 12 capítulos, 113 artículos, 4 disposiciones transitorias y 3 disposiciones finales.  
-**Base inmediata:** Estructura Maestra de los Estatutos Sociales, versión 2.1 armonizada, aprobada e incorporada a `main`. La Estructura Maestra original se conserva como antecedente histórico.  
+**Base inmediata:** Estructura Maestra de los Estatutos Sociales, versión 2.1 armonizada, aprobada e incorporada a `main`. La Estructura Maestra original se conserva como antecedente histórico. La aprobación e incorporación de la versión 2.1 se refiere a su condición de estructura maestra de trabajo para orientar la elaboración; no equivale a la aprobación definitiva del texto de los Estatutos Sociales, de sus artículos ni de su conformidad jurídica, notarial, registral o administrativa.  
 **Regla de conservación:** no se altera el orden, título ni numeración de capítulos, artículos o disposiciones. Esta propuesta no sustituye ni sobrescribe el documento original.
 
 ## 1. Objeto y alcance de la revisión
