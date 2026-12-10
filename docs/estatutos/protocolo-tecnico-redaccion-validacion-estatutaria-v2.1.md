@@ -690,11 +690,11 @@ Todo el trabajo deberá respetar los siguientes principios:
 
 ## X. Disposición de aplicación
 
-El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.1** será la metodología de referencia para la elaboración, revisión, aprobación y consolidación de los Estatutos Sociales de la MiPyme Privada objeto del proyecto.
+El presente **Protocolo Técnico de Redacción y Validación Estatutaria — Versión 2.1** se presenta como propuesta de actualización de la versión 2.0.
 
-Su aplicación será obligatoria durante todo el proceso de trabajo.
+Hasta que esta propuesta sea aprobada expresamente y, en su caso, incorporada mediante el procedimiento de control de versiones, la versión 2.0 conservará su condición de metodología vigente del proyecto.
 
-Toda propuesta de modificación del protocolo deberá justificarse, evaluarse y aprobarse expresamente antes de incorporarse a la metodología vigente.
+Una vez aprobada, la versión 2.1 sustituirá metodológicamente a la versión anterior en los términos expresamente aceptados. Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse.
 
 ---
 
@@ -704,7 +704,7 @@ Toda propuesta de modificación del protocolo deberá justificarse, evaluarse y 
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
 | Versión | 2.1 |
-| Estado | Aprobado |
+| Estado | Propuesta en evaluación |
 | Módulos | 12 |
 | Instrumento de evaluación | Matriz de 100 puntos |
 | Método de trabajo | Artículo por artículo |
@@ -714,4 +714,4 @@ Toda propuesta de modificación del protocolo deberá justificarse, evaluarse y 
 
 ---
 
-*Nota de alcance: este documento establece una metodología de trabajo. No constituye por sí mismo un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
+*Nota de alcance: este documento, mientras permanezca en evaluación, constituye una propuesta metodológica y no sustituye la versión 2.0 vigente. Establece una metodología de trabajo. No constituye por sí mismo un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
