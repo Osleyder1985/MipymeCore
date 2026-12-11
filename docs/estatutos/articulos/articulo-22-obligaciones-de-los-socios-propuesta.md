@@ -193,9 +193,9 @@ El apartado segundo aclara que las obligaciones son exigibles al socio único du
 
 - **Aprobación expresa del usuario:** pendiente.
 - **Issue:** [#54](https://github.com/Osleyder1985/MipymeCore/issues/54).
-- **Pull Request:** pendiente de creación.
+- **Pull Request:** [#54](https://github.com/Osleyder1985/MipymeCore/pull/54), abierto.
 - **Integración en `main`:** no realizada.
 - **Autorización de fusión:** no otorgada.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La aprobación del texto y la autorización para fusionar el Pull Request son decisiones separadas. No se realizará la fusión sin autorización expresa.
+La propuesta se encuentra sometida a consideración del usuario. La aprobación del texto y la autorización para fusionar el Pull Request son decisiones separadas. No se realizará la fusión sin autorización expresa.
