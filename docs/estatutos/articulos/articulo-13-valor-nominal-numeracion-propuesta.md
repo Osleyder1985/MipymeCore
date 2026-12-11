@@ -58,8 +58,8 @@ El capital de 100 000 CUP admite, entre otras, las siguientes divisiones aritmé
 | Cantidad de participaciones | Valor nominal unitario | Fracción del capital por participación |
 |---:|---:|---:|
 | 100 | 1 000 CUP | 1 % |
-| 100 | 1 000 CUP | 1 % |
-| 10 000 | 10 CUP | 0,1 % |
+| 1 000 | 100 CUP | 0,1 % |
+| 10 000 | 10 CUP | 0,01 % |
 
 ### Opción recomendada: 100 participaciones de 1 000 CUP
 
@@ -96,7 +96,7 @@ La totalidad de las participaciones representa exactamente el capital social apr
 
 1. El capital social se divide en cien (100) participaciones sociales, de igual valor nominal, fijado en mil pesos cubanos (1 000,00 CUP) cada una, numeradas correlativamente del uno (1) al cien (100).
 
-2. En el acto de constitución, el socio único suscribe y adquiere la totalidad de las mil (100) participaciones sociales, cuyo valor nominal conjunto asciende a cien mil pesos cubanos (100 000,00 CUP), contra la aportación al capital social.
+2. En el acto de constitución, el socio único suscribe y adquiere la totalidad de las cien (100) participaciones sociales, cuyo valor nominal conjunto asciende a cien mil pesos cubanos (100 000,00 CUP), contra la aportación al capital social.
 
 3. Cuando la sociedad funcione en régimen de pluralidad de socios, la titularidad y distribución de las participaciones se determinarán por el número y valor nominal de las que cada socio adquiera legítimamente, y se harán constar en la documentación societaria y en el Libro Registro de Socios, conforme a la legislación vigente.
 
