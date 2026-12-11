@@ -152,10 +152,10 @@ El artículo 14 regula la titularidad de las participaciones y el Libro Registro
 ## 12. Control de aprobación e integración
 
 - **Aprobación expresa del usuario:** aprobada.
+- **Autorización expresa de fusión:** otorgada por el usuario.
 - **Issue:** [#52](https://github.com/Osleyder1985/MipymeCore/issues/52).
-- **Pull Request:** [#52](https://github.com/Osleyder1985/MipymeCore/pull/52), abierto.
-- **Integración en `main`:** pendiente.
-- **Autorización de fusión:** no otorgada.
+- **Pull Request:** [#52](https://github.com/Osleyder1985/MipymeCore/pull/52).
+- **Integración en `main`:** autorizada y ejecutada mediante fusión *squash*.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-El usuario aprobó expresamente el texto estatutario. Esta aprobación no constituye autorización de fusión; el Pull Request permanece abierto hasta recibir esa autorización.
+El usuario aprobó expresamente el texto estatutario y autorizó su integración en `main`. La autorización se ejecutó mediante fusión *squash* del Pull Request #52.
