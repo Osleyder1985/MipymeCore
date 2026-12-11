@@ -1,124 +1,194 @@
-# Artículo 2 — Naturaleza jurídica y régimen legal
-**Estado:** propuesta para revisión del socio fundador. No aprobada ni fusionada.
-**Issue:** #13.
-**Documento rector:** Estructura Maestra v2.2.
-**Metodología:** Protocolo Técnico v2.2.
-**Fecha de elaboración:** 11 de diciembre de 2026.
+# Expediente técnico — Artículo 2. Naturaleza jurídica y régimen legal
 
-## 1. Fundamento y trazabilidad normativa
+**Artículo:** 2  
+**Capítulo:** I. Disposiciones Generales  
+**Issue:** #13  
+**Pull Request:** #14  
+**Versión de trabajo:** 2.0 — revisión conforme al Protocolo Técnico v2.3  
+**Estado:** propuesta revisada para consideración del socio fundador. No aprobada ni fusionada.  
+**Documento estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-02-naturaleza-juridica-regimen-legal.md  
+**Fecha de revisión:** 11 de diciembre de 2026.
 
-| Norma | Precepto | Regla relevante | Incidencia en el artículo |
+---
+
+## 1. Objeto de regulación
+
+Determinar la naturaleza mercantil y la propiedad privada de la sociedad, identificar su forma societaria inicial unipersonal y establecer las fuentes jurídicas que rigen su organización y funcionamiento, sin duplicar materias asignadas a otros artículos.
+
+## 2. Fundamento jurídico y trazabilidad
+
+| Fuente oficial | Precepto | Contenido normativo comprobado | Incidencia |
 |---|---|---|---|
-| Decreto-Ley 88/2024, texto concordado GOC-2026-496-ES12 | Art. 3.1 | Define las empresas comprendidas como unidades económicas con personalidad jurídica y finalidad de producción de bienes y prestación de servicios. | Marco conceptual; no se reproduce la personalidad jurídica porque corresponde al Artículo 3 estatutario. |
-| DL 88/2024, texto concordado | Art. 3.2, según modificación por DL 133/2026 | Admite, entre otras, la propiedad privada. | Fundamento de la caracterización de la sociedad como de propiedad privada. |
-| DL 88/2024 | Art. 5.1 | Determina el marco normativo de sujeción: Constitución, DL 88, normas complementarias, Estatutos, reglamentos internos, acuerdos de órganos y demás disposiciones aplicables. | Fundamento de la cláusula de régimen legal. |
-| DL 88/2024 | Art. 5.2 | Reconoce autonomía empresarial dentro del marco de la legislación vigente. | Fundamento y límite de la autonomía empresarial. |
-| DL 88/2024 | Art. 14 | Las empresas se constituyen como sociedades mercantiles bajo la forma de responsabilidad limitada, mediante escritura pública e inscripción. | Naturaleza mercantil y forma societaria. |
-| DL 88/2024 | Art. 15.1 y 15.2 | Caracteriza la S.R.L. y admite propiedad de uno o más socios. | Estructura societaria; la responsabilidad no se reproduce aquí para evitar duplicidad con el Artículo 3. |
-| DL 88/2024 | Arts. 44–49 | Regulan S.U.R.L., unipersonalidad originaria/sobrevenida, constancias, ejercicio de competencias del socio único y aplicación de reglas pluripersonales en lo que corresponda. | Fundamento de la condición unipersonal inicial y su régimen específico. |
-| DL 88/2024, modificado por DL 133/2026 | Art. 32.1 | Los Estatutos son el instrumento rector interno y contienen las reglas de funcionamiento. | Naturaleza de los Estatutos dentro del régimen interno. |
-| DL 88/2024, modificado por DL 133/2026 | Art. 33.1.q) y 33.2 | Permite otras previsiones facultativas no imperativas ni contrarias al ordenamiento; los órganos pueden aprobar reglamentos internos. | Límite de autonomía estatutaria y reglamentaria. |
-| DL 88/2024, modificado por DL 133/2026 | Art. 46 | La escritura de la sociedad unipersonal debe reflejar, entre otros extremos, la pérdida de la unipersonalidad. | Evita presentar el cambio como automático o puramente nominal. |
-| DL 88/2024, modificado por DL 133/2026 | Art. 57.1 y 57.2 | La incorporación de un nuevo socio a las privadas corresponde a la Junta General y se hace efectiva con inscripción registral de la escritura notarial. | Sustenta la reserva de formalidades para la pluralidad futura. |
+| Decreto-Ley 88/2024, texto anotado y concordado, G.O. No. 12, Edición Especial, 7/9/2026, GOC-2026-496-ES12 | Art. 3.2 | Reconoce que estas empresas pueden ser de propiedad estatal, privada, mixta o de organizaciones políticas, de masas y sociales. | Fundamento de la calificación de propiedad privada. |
+| Misma fuente | Art. 5.1 | Establece las fuentes de sujeción: Constitución, DL 88, normas complementarias, Estatutos, reglamentos internos, acuerdos de los órganos de dirección, control y administración y demás disposiciones vigentes aplicables. | Fundamento directo del régimen legal. |
+| Misma fuente | Art. 5.2 | Reconoce autonomía empresarial dentro del marco de la legislación vigente. | Límite jurídico de la autonomía; no requiere una reproducción autónoma en este artículo. |
+| Misma fuente | Art. 14 | Dispone la constitución como sociedad mercantil bajo la forma de S.R.L., mediante escritura pública e inscripción registral, con adquisición de personalidad jurídica por la inscripción. | Fundamento de la naturaleza mercantil y del régimen general de responsabilidad limitada. La personalidad se regula en el Artículo 3 estatutario. |
+| Misma fuente | Art. 15.1 y 15.2 | Caracteriza la S.R.L. y admite que la empresa sea propiedad de uno o más socios. | Confirma la estructura societaria y la posibilidad de un socio único. No se reproduce la personalidad ni la responsabilidad. |
+| Misma fuente | Arts. 44 y 45 | Admiten la constitución por un único socio, con adopción de la forma S.U.R.L., y distinguen unipersonalidad originaria y sobrevenida. | Fundamento de la forma societaria inicial. |
+| Misma fuente | Arts. 47–49 | Regulan la constancia de la condición unipersonal, el ejercicio de competencias por el socio único, la documentación de sus decisiones y la aplicación de las reglas pluripersonales en lo que corresponda. | Confirma que el régimen legal contempla la situación unipersonal y su relación con el funcionamiento pluripersonal. |
+| Misma fuente | Art. 57.1 y 57.2 | La decisión de incorporar un nuevo socio a una sociedad privada corresponde a la Junta General y la incorporación se hace efectiva con la inscripción registral de la escritura notarial. | La futura incorporación no se produce por una previsión general en el Artículo 2; su régimen específico corresponde a los artículos 23–24 y a las disposiciones aplicables. |
+| Decreto-Ley 133/2026, G.O. No. 71, Edición Ordinaria, 2/9/2026, GOC-2026-475-O71 | Art. 2 | Enumera los preceptos del DL 88 que modifica. Los artículos 5, 14, 15 y 44–49 no aparecen entre los modificados; la edición concordada GOC-2026-496-ES12 reproduce el texto actualizado. | Control de vigencia y contraste de la base normativa utilizada. |
 
-### Control de vigencia y fuentes
-El DL 133/2026, GOC-2026-475-O71, modifica expresamente los artículos 3, 4, 7, 9, 12, 16–19, 21, 22, 24, 33, 34, 50, 54, 55, 57, 83, 88 y 100 del DL 88. Los artículos 5, 14, 15 y 44–49 no aparecen en esa relación de preceptos modificados. La edición concordada GOC-2026-496-ES12 se identifica como la publicación de actualización y concordancia dispuesta por el DL 133.
+### Fuentes documentales primarias consultadas
 
-Fuentes de consulta:
-- Gaceta Oficial No. 12, Edición Especial, 7/9/2026, GOC-2026-496-ES12: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
-- DL 133/2026, Gaceta Oficial No. 71, Edición Ordinaria, 2/9/2026, GOC-2026-475-O71: https://cuba.vlex.com/vid/decreto-ley-no-133-1134294013
-- Texto íntegro de DL 133/2026: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado
-- Texto original DL 88/2024, GOC-2024-440-O78, usado como cotejo auxiliar para artículos no modificados: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-88-de-2024-de-consejo-de-estado
+1. **Gaceta Oficial de la República de Cuba**, No. 12, Edición Especial, 7 de septiembre de 2026, páginas impresas 384–388 y 393–396, identificador GOC-2026-496-ES12. Documento PDF incorporado a la Biblioteca del proyecto.
+2. **Gaceta Oficial de la República de Cuba**, No. 71, Edición Ordinaria, 2 de septiembre de 2026, Decreto-Ley 133/2026, identificador GOC-2026-475-O71. Documento PDF incorporado a la Biblioteca del proyecto.
 
-**Reserva documental:** la consulta pública de la edición concordada identifica el ejemplar oficial y expone parte de su contenido, pero no permite verificar en esta sesión todas sus páginas y artículos de forma íntegra. Por ello, la presente propuesta se apoya en la edición concordada disponible, el DL 133 íntegro consultado y el texto original de DL 88 como cotejo auxiliar. No se afirma haber obtenido una certificación ni un cotejo material externo del ejemplar. Esta reserva deberá resolverse con la copia normativa íntegra que se incorpore al expediente documental del proyecto antes de declarar la validación jurídica definitiva.
+**Control de autenticidad y alcance:** se consultaron las copias PDF de las respectivas ediciones de la Gaceta Oficial que constan en la Biblioteca del proyecto. Para los preceptos determinantes de este artículo se pudo comprobar el texto de la edición concordada GOC-2026-496-ES12 y contrastar el alcance modificativo del DL 133/2026. No se afirma certificación notarial ni autenticación externa distinta de la identificación documental de las propias publicaciones oficiales.
 
-## 2. Análisis jurídico y diseño
+## 3. Análisis jurídico
 
-### 2.1. Naturaleza jurídica
-La sociedad proyectada se configura como sociedad mercantil de propiedad privada. La expresión «de propiedad privada» identifica la modalidad de propiedad reconocida en el artículo 3.2 del DL 88; no determina por sí sola su clasificación por número de personas ocupadas, que es materia distinta regulada en el artículo 4.
+### 3.1. Naturaleza mercantil y propiedad privada
 
-### 2.2. Forma inicial S.U.R.L.
-Los artículos 14 y 15 establecen la forma societaria de responsabilidad limitada; el artículo 44 permite su constitución por un único socio y dispone que adopta la forma de Sociedad Unipersonal de Responsabilidad Limitada. En el caso de las sociedades privadas, la previsión de socio único debe armonizarse con las reglas de elegibilidad del socio del propio DL 88. El artículo estatutario se limita a identificar la forma inicial, sin repetir requisitos personales del socio.
+El artículo 14 del DL 88/2024 dispone que estas empresas se constituyen como sociedades mercantiles bajo la forma de responsabilidad limitada. El artículo 3.2 reconoce expresamente la propiedad privada como una de las modalidades admitidas. Por tanto, la expresión «sociedad mercantil de propiedad privada» reúne dos calificaciones jurídicas distintas y compatibles: naturaleza mercantil y modalidad de propiedad.
 
-### 2.3. Régimen legal y autonomía
-El artículo 5.1 determina las fuentes normativas de sujeción y el artículo 5.2 reconoce autonomía empresarial dentro del marco de la legislación vigente. La autonomía no es absoluta ni permite a los Estatutos, reglamentos o acuerdos societarios contravenir normas imperativas. El artículo 33.1.q) confirma que las previsiones adicionales solo son admisibles si no son imperativas ni contrarias al ordenamiento.
+No se añade en este artículo una clasificación por tamaño o número de personas ocupadas, pues no es necesaria para determinar la naturaleza jurídica aquí regulada.
 
-### 2.4. Unipersonalidad y futura pluralidad
-Los artículos 45–49 regulan la unipersonalidad y su funcionamiento. La pérdida de la condición unipersonal y la incorporación de otro socio deben armonizarse con los artículos 46 y 57. La incorporación no se produce por la sola previsión estatutaria: requiere la decisión societaria correspondiente y la formalización e inscripción previstas legalmente. El Artículo 1 ya contempla la adecuación de la denominación según corresponda. Por ello, este artículo no duplica ese régimen ni dispone una transformación automática.
+### 3.2. Forma societaria inicial unipersonal
 
-### 2.5. Materias excluidas por coherencia
-- Personalidad jurídica y responsabilidad patrimonial: Artículo 3.
-- Denominación: Artículo 1.
-- Incorporación y admisión de nuevos socios: artículos 23–24.
-- Organización de órganos y ejercicio de competencias: capítulos IV y V.
-- Modificación estatutaria y formalización: capítulo X.
-- Aplicación supletoria general: Disposición Final Primera.
+El artículo 44 del DL 88/2024 permite constituir la sociedad por un único socio y establece que adopta la forma de Sociedad Unipersonal de Responsabilidad Limitada. El artículo 15.2 admite la propiedad por uno o más socios. La fórmula «constituida inicialmente bajo la forma de Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)» refleja la situación constitutiva decidida para esta sociedad, sin afirmar que la S.U.R.L. sea una persona jurídica distinta ni anticipar efectos no establecidos por la ley.
 
-## 3. Texto estatutario propuesto
+La condición del socio único de una sociedad privada debe cumplir los requisitos personales del artículo 54 del DL 88/2024. No es necesario reproducirlos en este artículo general.
 
-**Artículo 2. Naturaleza jurídica y régimen legal.**
+### 3.3. Régimen legal y fuentes internas
 
-1. La sociedad es una sociedad mercantil de propiedad privada, constituida inicialmente bajo la forma de Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.), de conformidad con la legislación cubana vigente.
+El artículo 5.1 del DL 88/2024 es la norma directa para establecer el régimen legal. Su enumeración comprende la Constitución, el propio Decreto-Ley, las normas complementarias, los Estatutos Sociales, los reglamentos internos, los acuerdos de los órganos y las demás disposiciones normativas vigentes aplicables.
 
-2. La sociedad se rige por la Constitución de la República de Cuba, por el Decreto-Ley 88/2024 en su texto vigente, sus normas complementarias y demás disposiciones jurídicas que le resulten aplicables, así como por los presentes Estatutos, los reglamentos internos que se aprueben conforme a derecho y los acuerdos válidamente adoptados por sus órganos sociales, dentro del ámbito de sus respectivas competencias.
+En la sociedad unipersonal, el artículo 48.1 y 48.2 reconoce las competencias del socio único y exige que sus decisiones se consignen documentalmente. Por eso, el texto propuesto menciona expresamente las decisiones del socio único, además de los acuerdos de los órganos sociales, utilizando una fórmula que permite operar en la configuración inicial y en la eventual pluralidad.
 
-3. La sociedad ejerce la autonomía empresarial reconocida por el ordenamiento jurídico para organizar, gestionar y desarrollar su actividad, con sujeción a los límites, requisitos y obligaciones establecidos en las disposiciones jurídicas vigentes.
+La referencia a los instrumentos internos queda subordinada al ordenamiento jurídico. No se atribuye a los Estatutos, reglamentos ni acuerdos fuerza para derogar o desplazar normas imperativas.
 
-4. La eventual pérdida de la condición unipersonal y la continuidad de la sociedad bajo el régimen pluripersonal se ajustan a los presupuestos, acuerdos y formalidades legales correspondientes. La presente previsión no produce por sí misma la incorporación de nuevos socios ni dispensa la formalización e inscripción que resulten exigibles.
+### 3.4. Autonomía empresarial
 
-## 4. Justificación inciso por inciso
+El artículo 5.2 reconoce la autonomía empresarial en el marco de la legislación vigente. No se incorpora una declaración separada en el artículo propuesto porque sería una reproducción general de la ley sin añadir una regla estatutaria concreta. Su reconocimiento y sus límites permanecen plenamente aplicables.
 
-- **Apartado 1:** expresa la naturaleza mercantil y la propiedad privada; identifica la forma inicial S.U.R.L. sin reiterar la denominación del Artículo 1 ni la personalidad jurídica del Artículo 3.
-- **Apartado 2:** recoge el marco de sujeción previsto en el artículo 5.1 del DL 88. La enumeración es inclusiva, no pretende alterar la jerarquía normativa ni conferir prevalencia a los acuerdos internos sobre la ley.
-- **Apartado 3:** incorpora la autonomía empresarial reconocida por el artículo 5.2, dejando expreso que se ejerce dentro de los límites normativos.
-- **Apartado 4:** permite que el documento estatutario contemple la evolución hacia la pluralidad, pero preserva la decisión de incorporación y las formalidades de los artículos 46 y 57. No establece conversión automática.
+### 3.5. Pluralidad futura y materias reservadas
 
-## 5. Control de coherencia
+No se incorpora una cláusula autónoma de pérdida de unipersonalidad o transición a la pluralidad. El artículo 45 regula los supuestos de unipersonalidad originaria y sobrevenida; los artículos 47–49 regulan sus efectos y el funcionamiento correspondiente; y el artículo 57 regula la incorporación de nuevos socios y su eficacia registral.
 
-| Disposición relacionada | Resultado |
+La regulación estatutaria específica de incorporación y admisión corresponde a los artículos 23–24; la denominación futura ya está tratada en el Artículo 1; y la organización y funcionamiento de los órganos se desarrolla en los capítulos respectivos. Repetir aquí esos procedimientos introduciría duplicidad y podría generar diferencias involuntarias entre cláusulas.
+
+## 4. Diseño de la disposición
+
+La disposición se limita a dos reglas:
+
+1. Identificación de la sociedad como sociedad mercantil de propiedad privada y de su forma inicial S.U.R.L.
+2. Determinación de las fuentes legales e internas que rigen la sociedad, con subordinación expresa de estas últimas al ordenamiento jurídico.
+
+Se excluyen la personalidad jurídica y la responsabilidad patrimonial, la denominación, la admisión de nuevos socios, la distribución de competencias orgánicas y la supletoriedad general, por estar asignadas a otras disposiciones estatutarias.
+
+## 5. Texto estatutario limpio
+
+El texto completo y exclusivo para los Estatutos se encuentra en el archivo separado:
+
+`docs/estatutos/articulos/texto-limpio/articulo-02-naturaleza-juridica-regimen-legal.md`
+
+No deben incorporarse a los Estatutos los fundamentos, tablas, explicaciones ni controles de este expediente.
+
+## 6. Control de coherencia sistemática
+
+| Disposición relacionada | Control realizado |
 |---|---|
-| Artículo 1 — Denominación social | Compatible; no repite la denominación ni regula el sufijo. |
-| Artículo 3 — Personalidad jurídica y responsabilidad | Compatible; no declara cuándo se adquiere personalidad ni reproduce reglas de responsabilidad. |
-| Artículos 23–24 — Incorporación y admisión | Compatible; el apartado 4 no sustituye el procedimiento. |
-| Artículos 33–38 — Órganos sociales | Compatible; no distribuye competencias. |
-| Artículos 40–42 — Junta General y socio único | Compatible; no regula el ejercicio de sus competencias. |
-| Artículos 95–99 — Modificaciones y operaciones estructurales | Compatible; remite a formalidades legales sin anticiparlas. |
-| Disposición Final Primera | Pendiente de armonización final; se evita establecer aquí una cláusula autónoma de supletoriedad. |
+| Artículo 1 — Denominación social | No repite la denominación ni el uso de S.U.R.L./S.R.L. |
+| Artículo 3 — Personalidad jurídica y responsabilidad | No reproduce la adquisición de personalidad ni la regla de responsabilidad patrimonial. |
+| Artículos 23–24 — Incorporación y admisión de nuevos socios | No sustituye ni duplica el procedimiento de incorporación. |
+| Capítulos de Junta General, Administración y Control y Fiscalización | No distribuye competencias ni altera el régimen especial del socio único. |
+| Disposición Final Primera — Supletoriedad | No introduce una cláusula de supletoriedad paralela. |
+| Disposiciones sobre modificaciones estatutarias | No anticipa formalidades ni efectos de una modificación. |
 
-## 6. Pruebas de funcionamiento
+## 7. Pruebas de funcionamiento
 
-1. **Constitución inicial:** el apartado 1 identifica la sociedad privada como S.U.R.L.
-2. **Funcionamiento unipersonal:** el apartado 2 sujeta su régimen a la ley y a los instrumentos internos válidos; no modifica las competencias del socio único.
-3. **Incorporación de un segundo socio:** el apartado 4 no admite incorporación automática; exige acuerdos y formalidades legales.
-4. **Pérdida de unipersonalidad:** la disposición permite la continuidad bajo el régimen pluripersonal aplicable, sin afirmar una transformación jurídica automática.
-5. **Reforma legislativa:** la referencia al DL 88 «en su texto vigente» evita congelar la cita en una versión histórica, sin dispensar la revisión de los Estatutos si una reforma la exige.
+1. **Constitución por un único socio:** el apartado 1 identifica la forma inicial S.U.R.L.
+2. **Funcionamiento unipersonal:** el apartado 2 reconoce las decisiones del socio único como parte del régimen interno, en correspondencia con el artículo 48 del DL 88/2024.
+3. **Funcionamiento pluripersonal futuro:** la referencia a los acuerdos de los órganos sociales permite la aplicación del régimen orgánico que corresponda, sin inventar una conversión automática.
+4. **Incorporación de otro socio:** el artículo no produce ese efecto ni dispensa la decisión y la inscripción exigidas por el artículo 57.
+5. **Cambio legislativo:** la remisión a las disposiciones vigentes evita presentar el artículo como un régimen cerrado o superior a la ley.
 
-## 7. Segunda revisión crítica
+## 8. Análisis de riesgos y medidas de prevención
 
-Se sometió la primera propuesta a una pasada crítica destinada a refutarla. No equivale a auditoría independiente externa.
+| Riesgo | Nivel | Medida adoptada |
+|---|---|---|
+| Confundir la S.U.R.L. con una persona jurídica distinta | Alto | Se identifica como forma societaria inicial y no se atribuye personalidad independiente. |
+| Confundir propiedad privada con clasificación por tamaño | Medio | Se utiliza la expresión solo para identificar la modalidad de propiedad. |
+| Tratar los Estatutos o acuerdos como normas superiores a la ley | Alto | Se subordina expresamente el régimen interno al ordenamiento jurídico. |
+| Omitir las decisiones del socio único en el régimen interno | Medio | Se incluyen expresamente, conforme al artículo 48.2. |
+| Crear una conversión automática o duplicar la incorporación de socios | Alto | Se excluye la cláusula de transición y se reserva el procedimiento a los artículos correspondientes y a la ley. |
+| Repetir personalidad y responsabilidad del Artículo 3 | Medio | Se limita el apartado 1 a naturaleza y forma societaria. |
 
-- **Riesgo de duplicidad con Artículo 3:** mitigado al no repetir personalidad ni responsabilidad.
-- **Riesgo de jerarquía normativa:** mitigado mediante la subordinación expresa de instrumentos internos al ordenamiento jurídico.
-- **Riesgo de conversión automática:** mitigado mediante la reserva de acuerdos y formalidades legales.
-- **Riesgo de confundir propiedad y clasificación por tamaño:** mitigado; no se califica a la sociedad como micro, pequeña o mediana en este artículo.
-- **Riesgo de duplicidad con Disposición Final Primera:** mitigado; no se formula regla autónoma de supletoriedad.
-- **Riesgo documental:** permanece la reserva sobre el cotejo íntegro de la edición concordada. No se oculta ni se trata como resuelta.
+## 9. Primera revisión jurídica y técnica
 
-## 8. Evaluación técnica preliminar
+- La naturaleza mercantil se apoya en el artículo 14 del DL 88/2024.
+- La propiedad privada se apoya en el artículo 3.2.
+- La forma inicial S.U.R.L. se apoya en el artículo 44, en relación con el artículo 15.2.
+- El régimen legal se apoya directamente en el artículo 5.1.
+- La mención de las decisiones del socio único se armoniza con el artículo 48.2.
+- No se formula una regla de autonomía que pueda interpretarse como ilimitada.
+- No se incorpora una transición automática a la pluralidad.
+- No se invade el ámbito de otros artículos.
 
-| Criterio | Puntos |
+**Resultado:** conforme a Derecho en el ámbito material examinado y apto para segunda revisión interna. Esta conclusión se limita a la materia del Artículo 2 y no constituye dictamen externo ni garantía de calificación registral.
+
+## 10. Segunda revisión crítica
+
+Se intentó refutar la propuesta mediante las siguientes comprobaciones:
+
+1. **¿La calificación «sociedad mercantil de propiedad privada» está respaldada?** Sí: artículos 14 y 3.2.
+2. **¿La forma S.U.R.L. está expresamente prevista?** Sí: artículo 44.
+3. **¿La referencia a decisiones del socio único tiene base legal?** Sí: artículo 48.2.
+4. **¿Se confunde la forma S.U.R.L. con personalidad jurídica separada?** No; se evita esa afirmación.
+5. **¿La disposición permite entender que la futura pluralidad opera automáticamente?** No; no regula ni anticipa el procedimiento.
+6. **¿El régimen interno queda subordinado a la ley?** Sí, mediante la fórmula «en el marco del ordenamiento jurídico».
+7. **¿Se repiten materias del Artículo 1, Artículo 3 o artículos 23–24?** No.
+8. **¿La omisión de una cláusula expresa sobre autonomía empresarial deja sin efecto el artículo 5.2?** No; la norma legal continúa siendo directamente aplicable y no necesita reiteración estatutaria.
+
+No se detectó defecto jurídico crítico en la redacción revisada. La segunda revisión es una segunda pasada crítica interna; no se presenta como revisión independiente externa.
+
+## 11. Lista obligatoria de técnica estatutaria — Protocolo v2.3, apartado 11.3
+
+| N.º | Criterio | Resultado | Justificación |
+|---:|---|---|---|
+| 1 | Carácter normativo | Cumple | Los dos apartados establecen reglas jurídicas, sin comentarios ni fundamentos. |
+| 2 | Unidad temática | Cumple | Regula naturaleza, forma inicial y régimen legal. |
+| 3 | Precisión jurídica | Cumple | Identifica la modalidad de propiedad, la forma societaria y las fuentes internas y externas. |
+| 4 | Concisión | Cumple | Se reducen cuatro apartados a dos y se eliminan repeticiones. |
+| 5 | Legalidad | Cumple | El contenido se corresponde con los artículos 3.2, 5, 14, 15.2, 44 y 48 del DL 88/2024. |
+| 6 | Coherencia sistemática | Cumple | No duplica las materias asignadas a los artículos relacionados. |
+| 7 | Uniformidad terminológica | Cumple | Emplea «sociedad», «socio único», «Estatutos Sociales» y «órganos» de manera consistente. |
+| 8 | Aplicabilidad | Cumple | Identifica las fuentes que rigen la sociedad y distingue decisiones unipersonales de acuerdos orgánicos. |
+| 9 | Adecuación societaria | Cumple | Funciona en la etapa S.U.R.L. y no impide la aplicación del régimen pluripersonal legalmente procedente. |
+| 10 | Separación documental | Cumple | El texto estatutario se conserva en archivo independiente del expediente técnico. |
+
+No se utiliza «No aplica» en ninguno de los diez criterios.
+
+## 12. Evaluación técnica
+
+| Criterio | Puntuación |
 |---|---:|
-| Fundamento y trazabilidad normativa | 18/20 |
+| Fundamento y trazabilidad normativa | 20/20 |
 | Legalidad y jerarquía normativa | 20/20 |
-| Precisión jurídica | 14/15 |
+| Precisión jurídica | 15/15 |
 | Técnica de redacción | 10/10 |
-| Coherencia estatutaria | 10/10 |
-| Seguridad jurídica y ejecutabilidad | 10/10 |
+| Coherencia sistemática | 10/10 |
+| Seguridad jurídica y aplicabilidad | 9/10 |
 | Protección de los intereses societarios | 9/10 |
-| Adaptabilidad S.U.R.L./S.R.L. | 5/5 |
-| **Total** | **96/100** |
+| Adecuación a la configuración S.U.R.L. y pluralidad futura | 5/5 |
+| **Total** | **98/100** |
 
-**Calificación:** excelente como propuesta de redacción. La puntuación no elimina la reserva documental: la validación jurídica definitiva queda condicionada al cotejo íntegro de la versión normativa concordada y a la resolución de cualquier discrepancia que ese cotejo revele.
+La puntuación no sustituye ninguna condición de validación del Protocolo v2.3. No se identifican defectos críticos ni criterios aplicables pendientes de cumplimiento. La evaluación es técnica interna, no certificación ni dictamen de autoridad o profesional externo.
 
-## 9. Estado
-**PROPUESTA PARA REVISIÓN DEL SOCIO FUNDADOR.** No aprobada. No fusionada. La aprobación expresa del usuario será necesaria antes de considerar aprobado el texto. La fusión del PR, si se autoriza, será un acto documental separado de la aprobación estatutaria.
+## 13. Separación documental
+
+- **Texto estatutario limpio:** archivo independiente indicado en el apartado 5.
+- **Expediente técnico:** este documento.
+- **Fuentes primarias:** GOC-2026-496-ES12 y GOC-2026-475-O71, conservadas en la Biblioteca del proyecto.
+- **Historial:** Issue #13 y PR #14.
+
+## 14. Estado y decisión pendiente
+
+**Estado técnico:** propuesta revisada y presentada para aprobación expresa del socio fundador.
+
+**Estado sustantivo:** no aprobada por el usuario.
+
+**Estado de integración:** no fusionada. La incorporación al documento maestro solo procederá después de la aprobación expresa del texto y de la autorización independiente de fusión del Pull Request.
+
+La revisión no comprende gestiones externas ante organismos, notarías o registros.
