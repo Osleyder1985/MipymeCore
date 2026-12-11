@@ -62,7 +62,7 @@ La regla es limitada: no equivale a una autorización general de uso del inmuebl
 
 2. El domicilio social constituye la sede jurídica de la sociedad y no se confunde con los establecimientos mercantiles que integren su estructura organizativa, cuya apertura y funcionamiento se sujetan al régimen establecido en la legislación vigente.
 
-3. El traslado del domicilio social se acuerda por el socio único mientras la sociedad conserve su carácter unipersonal y, una vez constituida en régimen de pluralidad de socios, por la Junta General de Socios. La decisión se formaliza en escritura pública y se inscribe en el Registro Mercantil, de conformidad con la legislación vigente. El cambio de domicilio se solicita a través de la Plataforma de Actores Económicos y se certifica por la Dirección de Desarrollo Municipal, conforme al procedimiento legalmente establecido.
+3. El traslado del domicilio social se acuerda por el socio único mientras la sociedad conserve su carácter unipersonal y, una vez constituida en régimen de pluralidad de socios, por la Junta General de Socios. La decisión se formaliza en escritura pública y se inscribe en el Registro Mercantil, de conformidad con la legislación vigente. La modificación del domicilio social se solicita a través de la Plataforma de Actores Económicos y se certifica por la Dirección de Desarrollo Municipal, conforme al procedimiento legalmente establecido.
 
 ## 6. Análisis de legalidad
 
@@ -156,9 +156,9 @@ La puntuación refleja la calidad de la disposición y de su expediente a partir
 ## 14. Estado y aprobación
 
 - Texto: propuesta presentada al usuario.
-- Estado: pendiente de aprobación expresa.
-- Integración en `main`: no realizada.
-- Fusión del Pull Request: prohibida hasta que exista aprobación expresa del texto y autorización expresa de fusión.
+- Estado: texto aprobado expresamente por el usuario.
+- Integración en `main`: pendiente de fusión.
+- Fusión del Pull Request: pendiente de autorización expresa del usuario.
 - Actuaciones externas: pendientes del interesado y de las autoridades o terceros competentes, según corresponda.
 
 ## 15. Fuentes documentales
