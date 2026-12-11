@@ -1,0 +1,9 @@
+**Artículo 14. Titularidad de las participaciones.**
+
+1. La titularidad originaria de las participaciones sociales corresponde al socio único fundador que las suscribe y adquiere en el acto de constitución, en los términos consignados en la escritura pública y en los presentes Estatutos. En la etapa inicial, dicha titularidad comprende la totalidad de las cien (100) participaciones sociales en que se divide el capital social.
+
+2. En caso de pluralidad de socios, la titularidad de cada participación corresponderá a la persona que la haya adquirido legítimamente, de conformidad con la legislación vigente y estos Estatutos. La titularidad originaria y las sucesivas transmisiones se harán constar en el Libro Registro de Socios, con identificación de las participaciones y de sus titulares, así como de los datos y circunstancias exigidos por la legislación vigente.
+
+3. El órgano de Administración llevará, custodiará y mantendrá actualizado el Libro Registro de Socios. En él se harán constar, como mínimo, las circunstancias relativas a las participaciones sociales, la identidad del titular originario, el nombre y apellidos o la razón o denominación social del titular, según corresponda, su nacionalidad, las sucesivas transmisiones y, en cada anotación, la identidad y el domicilio del titular. La actualización de los datos personales de los socios corresponde al órgano de Administración.
+
+4. El Libro Registro de Socios tendrá la función informativa y probatoria que le reconoce la legislación vigente. Cualquier socio podrá examinarlo y obtener certificación acreditativa de las participaciones de su titularidad. Sus anotaciones no sustituirán la escritura pública, la inscripción en el Registro Mercantil ni las demás formalidades legalmente exigibles para la adquisición o transmisión de la condición de socio o de las participaciones sociales.
