@@ -30,6 +30,16 @@ La redacción de los Estatutos deberá tomar como referencia, como mínimo, las 
 
 **Advertencia de técnica jurídica:** el artículo 33 del Decreto-Ley 88/2024, según la redacción modificada por el Decreto-Ley 133/2026, establece el contenido mínimo estatutario. La presencia de un título en esta estructura no demuestra por sí sola que el futuro texto satisfaga ese requisito. Cada artículo deberá contar con fundamento y trazabilidad normativa propios.
 
+## 2.1. Delimitación operativa: trabajo propio y gestiones externas
+
+La elaboración de los Estatutos comprende el análisis jurídico-documental de la normativa aplicable, el diseño de las cláusulas, su redacción, revisión y control de coherencia. No comprende realizar por cuenta del proyecto las gestiones que correspondan al interesado, a entidades especializadas o a organismos públicos.
+
+Quedan fuera del trabajo propio, entre otras, las búsquedas operativas y solicitudes de antecedentes ante la OCPI, la solicitud o tramitación de marcas y nombres comerciales, la obtención de certificaciones de denominación ante el Registro Mercantil, las consultas particulares a autoridades, y la presentación o seguimiento de expedientes ante plataformas, direcciones municipales, notarías, registros, bancos u otras instituciones.
+
+Cuando la eficacia de una cláusula dependa de una actuación de esa naturaleza, la estructura y la ficha del artículo deberán identificarla como **gestión externa a cargo del interesado o del tercero competente**. El análisis estatutario podrá explicar su fundamento normativo, su finalidad y sus posibles efectos, pero no asumirá su ejecución ni afirmará que se ha cumplido sin evidencia aportada por quien la gestione.
+
+La intervención externa solo se señalará como condición pendiente cuando sea jurídicamente indispensable; no se convertirá en una tarea del equipo redactor ni en motivo automático para suspender el trabajo que pueda completarse con fuentes normativas documentales.
+
 ## 3. Estructura conservada
 
 ### CAPÍTULO I. DISPOSICIONES GENERALES
