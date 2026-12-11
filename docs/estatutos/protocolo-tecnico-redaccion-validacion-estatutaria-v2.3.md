@@ -581,7 +581,7 @@ Antes de presentar un artículo para aprobación, se comprobarán y documentará
 9. **Adecuación societaria:** funciona en la configuración societaria actual y contempla los escenarios futuros previstos cuando la materia lo requiera.
 10. **Separación documental:** mantiene los fundamentos, comentarios y controles fuera del texto estatutario.
 
-Cada criterio se marcará como **Cumple**, **No cumple** o **No aplica**, con justificación cuando se utilice «No aplica». Un «No cumple» en cualquiera de los criterios impedirá presentar el artículo como validado; deberá corregirse o justificarse expresamente la incidencia antes de continuar.
+Cada criterio se marcará como **Cumple**, **No cumple** o **No aplica**. La selección de «No aplica» deberá justificarse. Un «No cumple» en un criterio aplicable impedirá presentar el artículo como validado y deberá corregirse antes de continuar; no podrá mantenerse mediante una mera justificación narrativa.
 
 La lista es un instrumento de control y no sustituye el análisis jurídico ni la evaluación de los módulos anteriores.
 
