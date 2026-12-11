@@ -48,6 +48,7 @@ Fuente principal: Gaceta Oficial de la República de Cuba, Edición Especial No.
 - **Artículo 32.2:** exige formalizar en escritura pública e inscribir los acuerdos de los socios o decisiones del socio único, de conformidad con la legislación vigente.
 - **Artículo 33.1 g):** exige que los Estatutos identifiquen el capital, las participaciones, su valor nominal, numeración correlativa y los montos nominales adquiridos por cada socio contra aportación.
 - **Artículo 58.1 b):** reconoce a los socios el derecho a adquirir preferentemente las nuevas participaciones que se creen.
+- **Artículo 78 c):** contempla los aportes de los miembros entre las decisiones para las que los Estatutos deben prever la mayoría correspondiente; por ello, el artículo no establece una dispensa general de las obligaciones que puedan derivarse de un acuerdo válido.
 - **Artículo 83.2 i):** atribuye al órgano de Administración el registro en el Libro Registro de Socios de los titulares y los traspasos de participaciones, cuando proceda.
 
 ### 4.2. Decreto-Ley 133/2026
@@ -78,7 +79,7 @@ La mera entrega de dinero, bienes o derechos no debe producir por sí sola un ca
 
 ### 5.3. Aportaciones de socios y obligaciones adicionales
 
-El artículo 17 regula el aumento de capital. El artículo 19 aclara que el acuerdo de aumento no convierte automáticamente a cada socio en obligado a aportar fondos o bienes adicionales. Deben respetarse las obligaciones válidamente asumidas y las reglas legales de cada modalidad. Se mantiene expresamente la exigencia de consentimiento de todos los socios para el aumento mediante incremento del valor nominal de las participaciones existentes.
+El artículo 78 c) contempla los aportes de los miembros entre las decisiones para las que los Estatutos deben prever la mayoría correspondiente. Por ello, no procede incorporar una dispensa absoluta de toda obligación de aportar que pudiera contradecir un acuerdo válido adoptado conforme a la ley y a estos Estatutos. El texto remite la determinación de las aportaciones al acuerdo válidamente adoptado y a los compromisos de suscripción correspondientes. Se mantiene la exigencia de consentimiento de todos los socios para el aumento mediante incremento del valor nominal de las participaciones existentes, prevista en el artículo 28.2 y reproducida en el artículo 17.3.
 
 ### 5.4. Entregas que no constituyen aportaciones al capital
 
@@ -120,10 +121,10 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 1. **Aportación posterior destinada al capital:** se exige acuerdo de aumento conforme al artículo 17.
 2. **Entrega de fondos sin acuerdo de aumento:** no cambia automáticamente el capital ni atribuye participaciones.
-3. **Aumento mediante nuevas participaciones:** se identifican las participaciones creadas y se respetan los derechos preferentes.
+3. **Aumento mediante nuevas participaciones:** se identifican las participaciones creadas y se respetan los derechos preferentes y las mayorías aplicables a los aportes de los miembros.
 4. **Aumento por incremento del valor nominal:** se exige el consentimiento de todos los socios.
 5. **Aportación no dineraria:** se aplican las reglas de titularidad, disponibilidad, valoración y formalización del artículo 11 y la legislación vigente.
-6. **Socio que no participa en un aumento:** no se le impone una nueva aportación por el solo acuerdo de aumento, sin perjuicio de obligaciones válidamente asumidas y de los efectos que legalmente correspondan.
+6. **Aportes acordados por la sociedad:** la obligación de efectuar aportaciones se determina conforme al acuerdo válidamente adoptado, a las mayorías estatutarias y a los compromisos de suscripción; no se presume una obligación individual distinta de la que resulte de esas fuentes.
 7. **Entrega bajo título distinto del aporte al capital:** no genera por sí misma condición de socio ni participaciones.
 8. **Operación ejecutada:** se formaliza e inscribe y se actualizan los registros societarios.
 
@@ -134,7 +135,7 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 | Entrega informal interpretada como aumento de capital | Disputa sobre titularidad y porcentaje | Exigir acuerdo y formalización legal. |
 | Reconocer participaciones sin ejecutar el aumento | Inconsistencia societaria y registral | Vincular los efectos al cumplimiento de las formalidades. |
 | Confundir préstamo con aportación | Errores contables, patrimoniales y societarios | Atender al título jurídico y documentación de la operación. |
-| Imponer aportaciones adicionales sin base | Conflicto entre socios y obligación no acreditada | No presumir obligación; exigir compromiso válido o regla legal aplicable. |
+| Determinar obligaciones de aportación sin respetar el régimen de acuerdos | Conflicto entre socios y posible impugnación | Aplicar las mayorías y consentimientos legales y estatutarios y documentar los compromisos correspondientes. |
 | Omitir derecho preferente | Afectación de derechos de socios existentes | Remisión expresa a ley y Estatutos. |
 | Modificar valor nominal sin unanimidad cuando sea exigible | Acuerdo susceptible de impugnación | Preservar la regla del artículo 17.3. |
 | No actualizar Libro Registro de Socios | Discordancia documental | Actualización por el órgano de Administración después de la formalización e inscripción. |
@@ -160,8 +161,8 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 1. La calificación de una entrega concreta como aportación al capital, préstamo, anticipo u otra operación depende de sus documentos y circunstancias; el artículo no sustituye esa calificación.
 2. La modificación concreta del número, valor nominal o numeración de participaciones deberá armonizarse con la estructura resultante de los artículos 12 y 13, así como con la indivisibilidad del artículo 16.
-3. El derecho preferente y el procedimiento de admisión de nuevos socios se desarrollarán y armonizarán con los artículos 23–27.
-4. Las formalidades bancarias, notariales y registrales de cada operación deberán comprobarse al momento de ejecutarla. Este trabajo no realiza ni certifica esas gestiones externas.
+4. El derecho preferente y el procedimiento de admisión de nuevos socios se desarrollarán y armonizarán con los artículos 23–27.
+5. Las formalidades bancarias, notariales y registrales de cada operación deberán comprobarse al momento de ejecutarla. Este trabajo no realiza ni certifica esas gestiones externas.
 5. Antes de la versión integral definitiva se efectuará una nueva comprobación de vigencia normativa.
 
 ## 12. Control de aprobación e integración
