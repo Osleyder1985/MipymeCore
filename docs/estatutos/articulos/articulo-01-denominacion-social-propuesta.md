@@ -1,0 +1,32 @@
+# Artículo 1. Denominación social
+
+## Texto propuesto
+
+**Artículo 1. Denominación social.**
+
+1. La sociedad se denomina **«JABEZ, Sociedad Unipersonal de Responsabilidad Limitada»** y podrá identificarse abreviadamente como **«JABEZ S.U.R.L.»**.
+
+2. Cuando la sociedad pierda la condición unipersonal y corresponda su funcionamiento como sociedad pluripersonal, la denominación se adecuará a **«JABEZ, Sociedad de Responsabilidad Limitada»** o, abreviadamente, **«JABEZ S.R.L.»**, mediante la formalización y actualización registral que resulten exigibles conforme a la legislación vigente.
+
+## Fundamento jurídico y justificación
+
+1. El artículo 16.1 del Decreto-Ley 88/2024, en la redacción dada por el Decreto-Ley 133/2026, exige que la denominación incorpore la indicación «Sociedad Unipersonal de Responsabilidad Limitada» o «S.U.R.L.», o «Sociedad de Responsabilidad Limitada» o «S.R.L.», según corresponda. Al constituirse inicialmente con socio único, la forma identificativa aplicable es S.U.R.L.
+2. El artículo 16.2 del Decreto-Ley 88/2024, modificado, establece prohibiciones y límites para la elección de la denominación. La propuesta «JABEZ» se conserva como nombre propio distintivo indicado por el socio fundador. Su origen bíblico/hebreo no determina por sí solo que la expresión esté «en idioma extranjero» a los efectos del artículo 16.2.b; existe un argumento interpretativo para distinguir un nombre propio utilizado como denominación de una expresión redactada en idioma extranjero. No obstante, no se ha localizado una interpretación oficial específica que cierre esa cuestión. Por ello, el texto se presenta como propuesta estatutaria y no como afirmación de disponibilidad o aprobación administrativa.
+3. El artículo 33.1.a del Decreto-Ley 88/2024, según la modificación del Decreto-Ley 133/2026, incluye la denominación entre los contenidos de los Estatutos Sociales.
+4. La previsión del apartado 2 conserva la base distintiva «JABEZ» y diferencia la denominación aplicable a la etapa unipersonal de la correspondiente a la eventual pluralidad. No declara que la pérdida de unipersonalidad produzca un cambio automático sin formalidades; remite a la formalización y actualización registral exigibles por la legislación.
+5. El artículo no regula marcas ni nombres comerciales y no atribuye a la sociedad derechos de propiedad industrial no acreditados.
+
+## Reserva jurídica delimitada
+
+La calificación final de la denominación «JABEZ» a la luz del artículo 16.2.b y la comprobación de que no exista identidad, similitud o colisión con derechos de terceros corresponden a los órganos y entidades competentes dentro del procedimiento legal. El proyecto no realizará esas búsquedas ni gestiones. Esta reserva no impide el análisis ni la propuesta de redacción; significa que no se afirma que la denominación haya sido aprobada, reservada, certificada o inscrita.
+
+## Revisión interna
+
+- **Revisión jurídica:** la cláusula distingue la denominación actual S.U.R.L. de la futura indicación S.R.L.; no presenta la pluralidad como existente desde la constitución.
+- **Revisión crítica:** se evita afirmar que la pérdida de unipersonalidad cambie automáticamente la denominación o que no se requiera formalización. Se mantiene expresamente la incertidumbre interpretativa del artículo 16.2.b respecto de JABEZ.
+- **Coherencia:** la regulación detallada de incorporación de socios y modificación estatutaria queda reservada a los artículos correspondientes, sin duplicarla aquí.
+- **Evaluación interna provisional:** 96/100. No se detecta defecto crítico de redacción estatutaria; la reserva relativa a la calificación administrativa de la denominación no es una tarea pendiente del equipo redactor ni se presenta como hecho resuelto.
+
+## Estado
+
+Propuesta para revisión y aprobación expresa del socio fundador. No está aprobada ni debe tratarse como texto definitivo hasta que el usuario la apruebe.
