@@ -47,7 +47,7 @@ Su artículo 2 dio nueva redacción, entre otros, al artículo 33 del Decreto-Le
 
 ### 4.3. Alcance de la norma
 
-El precepto exige que los Estatutos determinen los datos señalados, pero las fuentes consultadas no establecen para este caso una cantidad única de participaciones ni un valor nominal uniforme obligatorio de 100 CUP. La elección de 1 000 participaciones de 100 CUP es, por tanto, una decisión estatutaria propuesta, no una cifra impuesta por la ley.
+El precepto exige que los Estatutos determinen los datos señalados, pero las fuentes consultadas no establecen para este caso una cantidad única de participaciones ni un valor nominal uniforme obligatorio de 1 000 CUP. La elección de 100 participaciones de 1 000 CUP es, por tanto, una decisión estatutaria propuesta, no una cifra impuesta por la ley.
 
 **Límite documental:** la referencia se ha contrastado con las reproducciones accesibles de las publicaciones identificadas. No se afirma cotejo físico del ejemplar oficial ni criterio vinculante de notaría o Registro Mercantil.
 
@@ -58,14 +58,14 @@ El capital de 100 000 CUP admite, entre otras, las siguientes divisiones aritmé
 | Cantidad de participaciones | Valor nominal unitario | Fracción del capital por participación |
 |---:|---:|---:|
 | 100 | 1 000 CUP | 1 % |
-| 1 000 | 100 CUP | 0,1 % |
-| 10 000 | 10 CUP | 0,01 % |
+| 100 | 1 000 CUP | 1 % |
+| 10 000 | 10 CUP | 0,1 % |
 
-### Opción recomendada: 1 000 participaciones de 100 CUP
+### Opción recomendada: 100 participaciones de 1 000 CUP
 
 Se recomienda esta opción por equilibrio entre:
-1. **Granularidad:** permite fraccionar la participación económica en unidades equivalentes al 0,1 % del capital.
-2. **Simplicidad aritmética:** 1 000 × 100 CUP = 100 000 CUP; los cálculos de porcentajes y valores nominales son directos.
+1. **Granularidad:** permite fraccionar la participación económica en unidades equivalentes al 1 % del capital.
+2. **Simplicidad aritmética:** 100 × 1 000 CUP = 100 000 CUP; los cálculos de porcentajes y valores nominales son directos.
 3. **Flexibilidad societaria:** facilita distribuir participaciones entre varios socios en el futuro sin tener que alterar necesariamente el número total ni el valor nominal.
 4. **Administrabilidad:** evita multiplicar innecesariamente el número de unidades hasta 10 000, manteniendo una granularidad mayor que la alternativa de 100 participaciones.
 
@@ -73,9 +73,9 @@ La recomendación no significa que toda futura participación deba transmitirse 
 
 ## 6. Comprobación matemática
 
-- Cantidad: **1 000 participaciones**.
-- Valor nominal unitario: **100,00 CUP**.
-- Operación: **1 000 × 100,00 CUP = 100 000,00 CUP**.
+- Cantidad: **100 participaciones**.
+- Valor nominal unitario: **1 000,00 CUP**.
+- Operación: **100 × 1 000,00 CUP = 100 000,00 CUP**.
 - Capital estatutario: **100 000,00 CUP**.
 - Diferencia: **0,00 CUP**.
 
@@ -84,7 +84,7 @@ La totalidad de las participaciones representa exactamente el capital social apr
 ## 7. Decisiones de redacción
 
 1. Se fija una cantidad determinada de participaciones y un valor nominal uniforme.
-2. Se establece numeración correlativa, sin saltos ni duplicaciones, desde 1 hasta 1 000.
+2. Se establece numeración correlativa, sin saltos ni duplicaciones, desde 1 hasta 100.
 3. Se declara que el socio único fundador suscribe y adquiere la totalidad en la constitución, por un valor nominal conjunto de 100 000 CUP.
 4. Se prevé que la futura distribución pluripersonal se determine por las participaciones legítimamente adquiridas y se refleje en la documentación societaria y el Libro Registro de Socios.
 5. No se atribuyen participaciones a futuros socios ni se presume una distribución futura.
@@ -94,9 +94,9 @@ La totalidad de las participaciones representa exactamente el capital social apr
 
 **Artículo 13. Valor nominal y numeración de las participaciones.**
 
-1. El capital social se divide en mil (1 000) participaciones sociales, de igual valor nominal, fijado en cien pesos cubanos (100,00 CUP) cada una, numeradas correlativamente del uno (1) al mil (1 000).
+1. El capital social se divide en mil (100) participaciones sociales, de igual valor nominal, fijado en cien pesos cubanos (1 000,00 CUP) cada una, numeradas correlativamente del uno (1) al mil (100).
 
-2. En el acto de constitución, el socio único suscribe y adquiere la totalidad de las mil (1 000) participaciones sociales, cuyo valor nominal conjunto asciende a cien mil pesos cubanos (100 000,00 CUP), contra la aportación al capital social.
+2. En el acto de constitución, el socio único suscribe y adquiere la totalidad de las mil (100) participaciones sociales, cuyo valor nominal conjunto asciende a cien mil pesos cubanos (100 000,00 CUP), contra la aportación al capital social.
 
 3. Cuando la sociedad funcione en régimen de pluralidad de socios, la titularidad y distribución de las participaciones se determinarán por el número y valor nominal de las que cada socio adquiera legítimamente, y se harán constar en la documentación societaria y en el Libro Registro de Socios, conforme a la legislación vigente.
 
@@ -115,24 +115,24 @@ La totalidad de las participaciones representa exactamente el capital social apr
 
 ## 10. Pruebas de funcionamiento
 
-- **Constitución unipersonal:** el socio único adquiere las participaciones 1 a 1 000, por valor nominal total de 100 000 CUP.
-- **Pluralidad posterior:** la distribución podrá comprender, por ejemplo, 900 y 100 participaciones, pero tal ejemplo no constituye una decisión anticipada ni autoriza por sí solo la admisión o transmisión.
+- **Constitución unipersonal:** el socio único adquiere las participaciones 1 a 100, por valor nominal total de 100 000 CUP.
+- **Pluralidad posterior:** la distribución podrá comprender, por ejemplo, 90 y 10 participaciones, pero tal ejemplo no constituye una decisión anticipada ni autoriza por sí solo la admisión o transmisión.
 - **Control de suma:** la suma de las participaciones atribuidas a todos los socios debe representar la totalidad del capital, sin duplicidades.
 - **Aumento de capital:** no se presume que pueda alterarse la cantidad o valor nominal sin el acuerdo, modificación estatutaria y formalidades legalmente exigibles.
 - **Transmisión:** el número de participación identifica unidades de capital, pero no elimina las restricciones estatutarias y legales de transmisión.
 
 ## 11. Riesgos y reservas
 
-1. **Granularidad insuficiente:** la opción de 100 participaciones limitaría la distribución a unidades del 1 % si las participaciones son indivisibles. La opción recomendada reduce ese escalón al 0,1 %.
+1. **Granularidad insuficiente:** la opción de 100 participaciones limitaría la distribución a unidades del 1 % si las participaciones son indivisibles. La opción recomendada reduce ese escalón al 1 %.
 2. **Exceso de unidades:** 10 000 participaciones aumentaría la granularidad, pero también el volumen de identificación y control sin que se haya acreditado una necesidad práctica que lo justifique.
 3. **Confusión entre nominal y valor económico:** el valor nominal no equivale necesariamente al valor económico de mercado de una participación; este último se determinará conforme al régimen estatutario y legal que corresponda.
-4. **Admisión de socios:** la existencia de 1 000 participaciones no concede a terceros un derecho automático a adquirirlas ni sustituye los procedimientos de admisión y transmisión.
+4. **Admisión de socios:** la existencia de 100 participaciones no concede a terceros un derecho automático a adquirirlas ni sustituye los procedimientos de admisión y transmisión.
 5. **Identificación del socio:** la identificación nominativa y la titularidad detallada deberán quedar coordinadas con el Artículo 14 y la documentación constitutiva, sin duplicar indebidamente materias.
 
 ## 12. Revisión crítica diferenciada
 
 ### 12.1. Legalidad
-El contenido responde al mandato del artículo 33.1 g) del Decreto-Ley 88/2024, en su redacción modificada por el Decreto-Ley 133/2026. No se ha identificado en las fuentes consultadas una regla que imponga para este supuesto un número o valor nominal determinado. La cifra de 1 000 participaciones de 100 CUP se presenta como decisión estatutaria dentro de ese espacio de determinación.
+El contenido responde al mandato del artículo 33.1 g) del Decreto-Ley 88/2024, en su redacción modificada por el Decreto-Ley 133/2026. No se ha identificado en las fuentes consultadas una regla que imponga para este supuesto un número o valor nominal determinado. La cifra de 100 participaciones de 1 000 CUP se presenta como decisión estatutaria dentro de ese espacio de determinación.
 
 ### 12.2. Técnica estatutaria
 El artículo contiene una regla principal cuantificada, una regla de adquisición inicial y una previsión de distribución en caso de pluralidad. Mantiene el objeto limitado a valor nominal y numeración, con remisiones sistemáticas a los artículos que regulan las demás materias.
@@ -165,4 +165,4 @@ La fórmula es operativa para el socio único fundador y conserva unidades sufic
 4. Protocolo Técnico de Redacción y Validación Estatutaria v2.3.
 5. Texto limpio de los artículos 10, 11 y 12 aprobados e integrados en `main`.
 
-**Estado:** propuesta técnica sometida a consideración del usuario. La cantidad de 1 000 participaciones y el valor nominal de 100,00 CUP cada una no se considerarán aprobados hasta recibir aprobación expresa.
+**Estado:** propuesta técnica sometida a consideración del usuario. La cantidad de 100 participaciones y el valor nominal de 1 000,00 CUP cada una no se considerarán aprobados hasta recibir aprobación expresa.
