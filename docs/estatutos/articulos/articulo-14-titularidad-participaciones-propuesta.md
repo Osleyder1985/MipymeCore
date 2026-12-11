@@ -7,7 +7,7 @@
 - **Artículo:** 14.
 - **Issue:** [#41](https://github.com/Osleyder1985/MipymeCore/issues/41).
 - **Rama:** `articulo-14-titularidad-participaciones`.
-- **Estado:** Propuesta técnica elaborada y sometida a consideración del usuario; aprobación expresa pendiente.
+- **Estado:** Artículo aprobado expresamente por el usuario e integrado en `main` mediante el PR #41.
 - **Texto estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-14-titularidad-participaciones.md`.
 - **Metodología:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3.
 - **Estructura:** Estructura Maestra v2.2 armonizada.
@@ -174,10 +174,11 @@ La coordinación editorial final con el artículo 39 se verificará cuando este 
 ## 13. Estado y control de aprobación
 
 - **Estado:** propuesta técnicamente revisada y presentada al usuario para aprobación expresa.
-- **Aprobación expresa:** pendiente.
-- **Integración en `main`:** no autorizada ni realizada.
+- **Aprobación expresa:** otorgada por el usuario.
+- **Integración en `main`:** realizada mediante el PR #41, fusionado por squash.
+- **Commit de integración:** `0991cf6342a89c67c2905bd2b838d98814ced782`.
 - **Revisión técnica:** completada internamente; 97/100, sin defectos jurídicos críticos identificados.
 - **Revisión externa independiente:** no realizada ni afirmada.
 - **Control futuro:** armonizar referencias y evitar duplicidad con el artículo 39 al redactarlo.
 
-La aprobación del artículo por el usuario y la autorización para fusionar el Pull Request serán decisiones separadas.
+El usuario aprobó expresamente el texto y autorizó la fusión del PR #41. La fusión se ejecutó y verificó en `main`.
