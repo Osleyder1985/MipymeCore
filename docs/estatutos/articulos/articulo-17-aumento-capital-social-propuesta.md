@@ -178,9 +178,9 @@ No se afirma que la mera adopción del acuerdo produzca por sí sola el aumento 
 
 - **Aprobación expresa del usuario:** pendiente.
 - **Issue:** [#46](https://github.com/Osleyder1985/MipymeCore/issues/46).
-- **Pull Request:** pendiente de creación.
-- **Integración en `main`:** pendiente.
+- **Pull Request:** [#46](https://github.com/Osleyder1985/MipymeCore/pull/46), abierto y pendiente de aprobación expresa.
+- **Integración en `main`:** pendiente; el PR #46 no se ha fusionado.
 - **Autorización de fusión:** no otorgada.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La aprobación del artículo por el usuario y la autorización para fusionar el Pull Request son decisiones separadas.
+La aprobación del artículo por el usuario y la autorización para fusionar el Pull Request son decisiones separadas. El PR #46 permanece abierto y no se fusionará sin autorización expresa.
