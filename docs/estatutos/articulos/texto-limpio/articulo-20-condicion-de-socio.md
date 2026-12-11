@@ -1,6 +1,6 @@
 **Artículo 20. Condición de socio.**
 
-1. La condición de socio corresponde a las personas que, reuniendo los requisitos establecidos en la legislación vigente y sin estar incursas en las incompatibilidades legalmente previstas, adquieren legítimamente participaciones sociales de la sociedad, conforme a la ley y a estos Estatutos.
+1. La condición de socio corresponde a las personas naturales que, reuniendo los requisitos establecidos en la legislación vigente y sin estar incursas en las incompatibilidades legalmente previstas, adquieren legítimamente participaciones sociales de la sociedad, conforme a la ley y a estos Estatutos.
 
 2. Son socios fundadores quienes se incorporan como tales en el acto de constitución de la sociedad, en los términos consignados en la escritura pública y en estos Estatutos.
 
