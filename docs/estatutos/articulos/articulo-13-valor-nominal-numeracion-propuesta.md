@@ -7,7 +7,7 @@
 - **Artículo:** 13.
 - **Issue:** [#40](https://github.com/Osleyder1985/MipymeCore/issues/40).
 - **Rama:** `articulo-13-valor-nominal-numeracion`.
-- **Estado:** Propuesta técnica elaborada y sometida a consideración del usuario; aprobación expresa pendiente.
+- **Estado:** Artículo aprobado por el usuario y autorizado para fusión; pendiente de integración definitiva en `main`.
 - **Texto estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-13-valor-nominal-numeracion.md`.
 - **Metodología:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3.
 - **Estructura:** Estructura Maestra v2.2 armonizada.
@@ -155,7 +155,7 @@ La fórmula es operativa para el socio único fundador y mantiene una distribuci
 | Adecuación societaria | Cumple | Mantiene una estructura fija y distribuible. |
 | Separación documental | Cumple | Distingue expediente técnico y texto limpio. |
 
-**Resultado técnico interno:** propuesta apta para consideración del usuario, condicionada a la decisión sobre la cantidad y valor nominal. Esta evaluación no constituye revisión externa independiente, dictamen oficial ni garantía de aceptación notarial o registral.
+**Resultado técnico interno:** artículo aprobado por el usuario para su integración. La evaluación no constituye revisión externa independiente, dictamen oficial ni garantía de aceptación notarial o registral.
 
 ## 14. Fuentes consultadas
 
@@ -165,4 +165,4 @@ La fórmula es operativa para el socio único fundador y mantiene una distribuci
 4. Protocolo Técnico de Redacción y Validación Estatutaria v2.3.
 5. Texto limpio de los artículos 10, 11 y 12 aprobados e integrados en `main`.
 
-**Estado:** propuesta técnica sometida a consideración del usuario. La cantidad de 100 participaciones y el valor nominal de 1 000,00 CUP cada una no se considerarán aprobados hasta recibir aprobación expresa.
+**Estado:** texto aprobado por el usuario: 100 participaciones sociales de 1 000,00 CUP cada una, numeradas correlativamente del 1 al 100. El usuario autorizó expresamente la fusión del Pull Request correspondiente.
