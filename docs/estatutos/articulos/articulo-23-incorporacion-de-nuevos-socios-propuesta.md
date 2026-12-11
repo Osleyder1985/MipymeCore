@@ -215,7 +215,7 @@ Se comprobó la correspondencia con los artículos 1, 13 a 22, 24 a 29 y 37 a 38
 - **Autorización de fusión:** otorgada expresamente por el usuario el 11 de diciembre de 2026.
 - **Issue:** [#55](https://github.com/Osleyder1985/MipymeCore/issues/55).
 - **Pull Request:** [#55](https://github.com/Osleyder1985/MipymeCore/pull/55).
-- **Integración en `main`:** autorizada; pendiente de ejecución y verificación.
+- **Integración en `main`:** realizada mediante squash en el PR #55; commit `b8ff9f844cba46de28a1102e3488347686a21d1c`.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-El usuario aprobó el texto estatutario y autorizó expresamente la fusión del Pull Request. Esta constancia documenta la aprobación y autorización; no equivale a una revisión formal independiente ni a una garantía de calificación notarial o registral.
+El usuario aprobó el texto estatutario y autorizó expresamente la fusión del Pull Request. La integración en `main` fue verificada. Esta constancia no equivale a una revisión formal independiente ni a una garantía de calificación notarial o registral.
