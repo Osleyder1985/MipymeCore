@@ -112,7 +112,7 @@ El apartado segundo aclara que las obligaciones son exigibles al socio único du
 
 1. Los socios tienen, como mínimo, las obligaciones siguientes:
 
-   a) Realizar las aportaciones al capital social que hayan suscrito o asumido válidamente, en la forma, cuantía y plazo establecidos en la escritura de constitución, en estos Estatutos o en los acuerdos societarios que correspondan, de conformidad con la legislación vigente.
+   a) Realizar las aportaciones al capital social que haya suscrito o asumido válidamente, en la forma, cuantía y plazo establecidos en la escritura de constitución o en el correspondiente compromiso de suscripción, de conformidad con los acuerdos societarios válidamente adoptados y la legislación vigente.
 
    b) Cumplir lo dispuesto en estos Estatutos Sociales y en la legislación vigente.
 
@@ -191,11 +191,11 @@ El apartado segundo aclara que las obligaciones son exigibles al socio único du
 
 ## 12. Control de aprobación e integración
 
-- **Aprobación expresa del usuario:** pendiente.
+- **Aprobación expresa del usuario:** otorgada.
 - **Issue:** [#54](https://github.com/Osleyder1985/MipymeCore/issues/54).
-- **Pull Request:** [#54](https://github.com/Osleyder1985/MipymeCore/pull/54), abierto.
-- **Integración en `main`:** no realizada.
-- **Autorización de fusión:** no otorgada.
+- **Pull Request:** [#54](https://github.com/Osleyder1985/MipymeCore/pull/54).
+- **Autorización expresa de fusión:** otorgada por el usuario.
+- **Integración en `main`:** se ejecutará mediante la fusión autorizada del PR #54.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La propuesta se encuentra sometida a consideración del usuario. La aprobación del texto y la autorización para fusionar el Pull Request son decisiones separadas. No se realizará la fusión sin autorización expresa.
+El usuario ha aprobado el texto estatutario limpio y autorizado expresamente la fusión del Pull Request #54. La versión reproducida en este expediente técnico coincide con el texto limpio aprobado.
