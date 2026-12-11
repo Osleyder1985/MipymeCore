@@ -3,9 +3,9 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** I. Disposiciones Generales  
 **Artículo:** 7  
-**Estado:** Propuesta presentada al usuario; aprobación expresa pendiente.  
+**Estado:** Texto aprobado expresamente por el usuario; integración en `main` pendiente de revisión y fusión autorizada.  
 **Issue:** #27  
-**Rama:** `articulo-07-inicio-operaciones`  
+**Rama:** `audit-concision-articulo-07`  
 **Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
 **Documento rector:** Estructura Maestra v2.2 armonizada.
 
@@ -17,7 +17,7 @@ Determinar el momento a partir del cual la sociedad comienza sus operaciones, di
 
 La sociedad se constituye inicialmente como Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.), con previsión de eventual pluralidad de socios.
 
-**Decisión propuesta:** establecer como inicio de las operaciones la fecha de inscripción de la sociedad en el Registro Mercantil. Esta referencia objetiva se corresponde con el momento en que la sociedad adquiere personalidad jurídica propia.
+**Decisión adoptada:** establecer como inicio de las operaciones la fecha de inscripción de la sociedad en el Registro Mercantil. Esta referencia objetiva se corresponde con el momento en que la sociedad adquiere personalidad jurídica propia.
 
 La regla se complementa con una reserva expresa respecto de las licencias, permisos, registros y demás habilitaciones que resulten exigibles para el ejercicio de cada actividad. La inscripción registral no sustituye esos requisitos.
 
@@ -50,15 +50,15 @@ Regula el procedimiento de creación y su tramitación mediante la Plataforma de
 5. El inicio general de operaciones no habilita por sí solo el ejercicio de cualquier actividad económica. Deben obtenerse previamente las licencias, permisos, registros y demás habilitaciones exigibles para cada actividad, conforme al artículo 17.3 y a la normativa sectorial aplicable.
 6. No se fija una fecha calendario ni se delega en el administrador la facultad de alterar el momento estatutario de inicio.
 
-## 5. Texto estatutario propuesto
+## 5. Texto estatutario aprobado
 
 **Artículo 7. Inicio de las operaciones.**
 
-1. La sociedad iniciará sus operaciones a partir de la fecha de su inscripción en el Registro Mercantil, sin perjuicio de la obtención previa de las licencias, permisos, registros y demás habilitaciones que resulten exigibles para el ejercicio de cada actividad comprendida en su objeto social.
+1. La sociedad iniciará sus operaciones a partir de la fecha de su inscripción en el Registro Mercantil. El inicio y ejercicio de cada actividad estarán sujetos, cuando corresponda, a la obtención previa de las licencias, permisos o registros exigidos por la legislación vigente.
 
 ## 6. Análisis de legalidad y alcance
 
-**Resultado provisional:** la solución propuesta es jurídicamente coherente con la adquisición de personalidad jurídica mediante inscripción registral y preserva la exigencia de habilitaciones específicas para ejercer actividades económicas.
+**Resultado de la auditoría:** la solución propuesta es jurídicamente coherente con la adquisición de personalidad jurídica mediante inscripción registral y preserva la exigencia de habilitaciones específicas para ejercer actividades económicas.
 
 La fecha de inscripción funciona como referencia objetiva del inicio de operaciones de la persona jurídica. La cláusula no declara que todas las actividades puedan comenzar materialmente ese mismo día: su ejercicio queda condicionado al cumplimiento previo de los requisitos sectoriales que correspondan.
 
@@ -131,16 +131,16 @@ Estas revisiones son controles internos del proceso de elaboración; no constitu
 
 ## 12. Evaluación técnica
 
-**Evaluación interna provisional: 98/100.**
+**Evaluación interna: 98/100.**
 
 La puntuación valora la técnica y coherencia de la propuesta con los preceptos identificados. No equivale a revisión independiente externa ni garantiza aceptación notarial, registral o administrativa.
 
 ## 13. Estado, aprobación e integración
 
-- **Texto:** propuesta presentada al usuario.
-- **Aprobación del usuario:** pendiente.
-- **Integración en `main`:** pendiente de aprobación y autorización expresa de fusión.
-- **PR:** pendiente de creación.
+- **Texto:** aprobado expresamente por el usuario.
+- **Aprobación del usuario:** recibida.
+- **Integración en `main`:** pendiente de revisión del Pull Request y autorización expresa de fusión.
+- **PR:** en preparación.
 - **Fusión:** no autorizada.
 - **Gestiones externas:** la inscripción registral y la obtención de licencias, permisos, registros o habilitaciones que correspondan quedan fuera del trabajo de redacción y a cargo de quienes legalmente deban tramitarlos.
 
