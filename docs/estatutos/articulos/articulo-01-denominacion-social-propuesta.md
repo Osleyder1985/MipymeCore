@@ -1,6 +1,6 @@
 # Artículo 1. Denominación social
 
-## Texto propuesto
+## Texto estatutario aprobado
 
 **Artículo 1. Denominación social.**
 
@@ -27,6 +27,16 @@ La calificación final de la denominación «JABEZ» a la luz del artículo 16.2
 - **Coherencia:** la regulación detallada de incorporación de socios y modificación estatutaria queda reservada a los artículos correspondientes, sin duplicarla aquí.
 - **Evaluación interna provisional:** 96/100. No se detecta defecto crítico de redacción estatutaria; la reserva relativa a la calificación administrativa de la denominación no es una tarea pendiente del equipo redactor ni se presenta como hecho resuelto.
 
-## Estado
+## Estado y trazabilidad de aprobación
 
-Propuesta para revisión y aprobación expresa del socio fundador. No está aprobada ni debe tratarse como texto definitivo hasta que el usuario la apruebe.
+**Estado: APROBADO POR EL SOCIO FUNDADOR E INCORPORADO A `main`.**
+
+- **Aprobación expresa:** 11/12/2026, mediante el mensaje «Aprobado».
+- **PR de incorporación:** [PR #12](https://github.com/Osleyder1985/MipymeCore/pull/12), fusionado mediante squash.
+- **Commit de consolidación:** `37aa9461edca661c604d37440a84b0cdc51434ea`.
+- **Issue de elaboración:** [Issue #10](https://github.com/Osleyder1985/MipymeCore/issues/10), cerrado.
+- **Protocolo técnico vigente para el control documental:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3.
+
+La aprobación estatutaria y la incorporación a `main` no acreditan disponibilidad, reserva, certificación, inscripción ni aceptación administrativa de la denominación «JABEZ». La reserva jurídica delimitada en este expediente permanece vigente.
+
+La revisión consignada en este expediente es interna; no se presenta como auditoría ni revisión formal independiente.
