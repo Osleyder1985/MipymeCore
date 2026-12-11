@@ -192,3 +192,29 @@ La puntuación no sustituye ninguna condición de validación del Protocolo v2.3
 **Estado de integración:** no fusionada. La incorporación al documento maestro solo procederá después de la aprobación expresa del texto y de la autorización independiente de fusión del Pull Request.
 
 La revisión no comprende gestiones externas ante organismos, notarías o registros.
+
+
+---
+
+## Addendum — Auditoría de concisión y versión aprobada
+
+**Fecha:** 11 de diciembre de 2026.  
+**Estado:** nueva redacción aprobada expresamente por el socio fundador; actualización documental propuesta en este Pull Request. Este addendum prevalece sobre la versión de texto limpio reproducida en las secciones históricas anteriores.
+
+### Resultado de la auditoría
+
+**Clasificación:** simplificar. Se conserva íntegramente el apartado 1. En el apartado 2 se compacta la enumeración, se elimina una fórmula redundante y se aclara que las decisiones del socio único o los acuerdos de los órganos operan según corresponda a la configuración societaria.
+
+### Texto estatutario aprobado en auditoría
+
+**Artículo 2. Naturaleza jurídica y régimen legal.**
+
+1. La sociedad es una sociedad mercantil de propiedad privada, constituida inicialmente bajo la forma de Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.).
+
+2. La sociedad se rige por la Constitución de la República, el Decreto-Ley 88/2024, sus normas complementarias y demás disposiciones normativas aplicables, así como por estos Estatutos Sociales, los reglamentos internos y, según corresponda, las decisiones del socio único o los acuerdos de sus órganos de dirección, control y administración, en el marco del ordenamiento jurídico vigente.
+
+### Control de coherencia
+
+La modificación no altera la naturaleza mercantil, la propiedad privada ni la forma inicial S.U.R.L. Tampoco desplaza la legislación imperativa, modifica competencias orgánicas ni crea una conversión automática a S.R.L. Se mantiene la remisión al ordenamiento jurídico vigente.
+
+**Aprobación:** contenido aprobado por el usuario. **Integración:** pendiente de fusión de este Pull Request.
