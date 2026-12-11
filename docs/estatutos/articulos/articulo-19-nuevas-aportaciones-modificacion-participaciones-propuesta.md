@@ -95,7 +95,7 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 1. Las nuevas aportaciones dinerarias o no dinerarias que se destinen a integrar el capital social solo podrán realizarse en ejecución de un acuerdo de aumento del capital social adoptado conforme a la legislación vigente y al artículo 17 de estos Estatutos.
 
-2. El acuerdo de aumento determinará, según la modalidad aprobada, las aportaciones que deban realizarse, la identidad de quienes las efectúen, las participaciones sociales que se creen o el incremento del valor nominal de las existentes, así como las condiciones y el plazo de ejecución. La modificación de las participaciones respetará su indivisibilidad, los derechos de los socios y las demás exigencias legales y estatutarias.
+2. El acuerdo de aumento determinará, según la modalidad aprobada, las aportaciones que deban realizarse, la identidad de las personas aportantes, las participaciones sociales que se creen o el incremento del valor nominal de las existentes, así como las condiciones y el plazo de ejecución. La modificación de las participaciones respetará su indivisibilidad, los derechos de los socios y las demás exigencias legales y estatutarias.
 
 3. Ningún socio estará obligado a efectuar nuevas aportaciones ni a suscribir participaciones adicionales por el solo hecho de acordarse un aumento del capital social, sin perjuicio de las obligaciones que haya asumido válidamente y de los derechos y reglas aplicables a la operación. Cuando el aumento se realice mediante el incremento del valor nominal de las participaciones existentes, se requerirá el consentimiento de todos los socios, conforme al artículo 17 de estos Estatutos.
 
@@ -148,7 +148,7 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 | Unidad temática | Cumple |
 | Precisión jurídica | Cumple, con remisiones expresas a los artículos 11 y 17 |
 | Concisión | Cumple; no reproduce el procedimiento íntegro del aumento |
-| Legalidad | Compatible con los artículos 23–30, 32, 33, 58 y 83 consultados |
+| Legalidad | Compatible con los artículos 23–30, 32, 33, 58, 78 y 83 consultados |
 | Coherencia sistemática | Cumple con los artículos 11–18 y con los futuros artículos 23–24 |
 | Uniformidad terminológica | Cumple |
 | Aplicabilidad | Contempla la etapa unipersonal y la futura pluralidad |
@@ -161,8 +161,8 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 1. La calificación de una entrega concreta como aportación al capital, préstamo, anticipo u otra operación depende de sus documentos y circunstancias; el artículo no sustituye esa calificación.
 2. La modificación concreta del número, valor nominal o numeración de participaciones deberá armonizarse con la estructura resultante de los artículos 12 y 13, así como con la indivisibilidad del artículo 16.
-4. El derecho preferente y el procedimiento de admisión de nuevos socios se desarrollarán y armonizarán con los artículos 23–27.
-5. Las formalidades bancarias, notariales y registrales de cada operación deberán comprobarse al momento de ejecutarla. Este trabajo no realiza ni certifica esas gestiones externas.
+3. El derecho preferente y el procedimiento de admisión de nuevos socios se desarrollarán y armonizarán con los artículos 23–27.
+4. Las formalidades bancarias, notariales y registrales de cada operación deberán comprobarse al momento de ejecutarla. Este trabajo no realiza ni certifica esas gestiones externas.
 5. Antes de la versión integral definitiva se efectuará una nueva comprobación de vigencia normativa.
 
 ## 12. Control de aprobación e integración
