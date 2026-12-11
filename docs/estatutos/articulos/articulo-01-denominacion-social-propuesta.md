@@ -40,3 +40,29 @@ La calificación final de la denominación «JABEZ» a la luz del artículo 16.2
 La aprobación estatutaria y la incorporación a `main` no acreditan disponibilidad, reserva, certificación, inscripción ni aceptación administrativa de la denominación «JABEZ». La reserva jurídica delimitada en este expediente permanece vigente.
 
 La revisión consignada en este expediente es interna; no se presenta como auditoría ni revisión formal independiente.
+
+
+---
+
+## Addendum — Auditoría de concisión y versión aprobada
+
+**Fecha:** 11 de diciembre de 2026.  
+**Estado:** nueva redacción aprobada expresamente por el socio fundador; actualización documental propuesta en este Pull Request. La versión anterior permanece como antecedente histórico y queda sustituida por este texto para la versión estatutaria vigente una vez fusionado el PR.
+
+### Resultado de la auditoría
+
+**Clasificación:** simplificar. Se conserva la denominación completa y su abreviatura en la etapa unipersonal; se elimina la formulación condicional redundante sobre la pérdida de la condición unipersonal y se establece la denominación correspondiente a la pluralidad, condicionada a la formalización e inscripción legalmente exigibles.
+
+### Texto estatutario aprobado en auditoría
+
+**Artículo 1. Denominación social.**
+
+1. La sociedad se denomina **«JABEZ, Sociedad Unipersonal de Responsabilidad Limitada»**, abreviadamente **«JABEZ S.U.R.L.»**.
+
+2. Cuando la sociedad adopte el régimen de pluralidad de socios, su denominación será **«JABEZ, Sociedad de Responsabilidad Limitada»**, abreviadamente **«JABEZ S.R.L.»**, previa formalización e inscripción de los actos correspondientes conforme a la legislación vigente.
+
+### Control y reservas
+
+La simplificación no resuelve ni presupone la calificación administrativa de «JABEZ» a la luz del artículo 16.2.b del Decreto-Ley 88/2024, ni acredita disponibilidad, reserva o inscripción de la denominación. Se mantiene la reserva jurídica delimitada en este expediente. No se modifica el alcance de los derechos de terceros ni se atribuye efecto automático a la pluralidad de socios.
+
+**Aprobación:** contenido aprobado por el usuario. **Integración:** pendiente de fusión de este Pull Request.
