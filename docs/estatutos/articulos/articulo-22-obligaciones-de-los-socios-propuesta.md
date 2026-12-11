@@ -63,7 +63,7 @@ El artículo 59 utiliza la expresión «como mínimo» y enumera seis grupos de 
 
 ### 5.2. Aportación al capital social
 
-El deber de aportar se formula respecto de las aportaciones suscritas o asumidas válidamente. Se precisa la forma, cuantía y plazo conforme al título constitutivo, los Estatutos y los acuerdos societarios válidos. La cláusula no crea un deber general de financiar a la sociedad, cubrir sus pérdidas con patrimonio personal, conceder préstamos ni efectuar aportaciones extraordinarias no asumidas conforme a la ley.
+El deber de aportar se formula respecto de las aportaciones que el socio haya suscrito o asumido válidamente. La forma, cuantía y plazo se vinculan a la escritura de constitución o al correspondiente compromiso de suscripción, de conformidad con los acuerdos societarios válidamente adoptados y la legislación vigente. Esta precisión evita interpretar que un acuerdo societario, por sí solo y al margen de los consentimientos y compromisos legalmente exigibles, pueda imponer a un socio una aportación no asumida. La cláusula no crea un deber general de financiar a la sociedad, cubrir sus pérdidas con patrimonio personal, conceder préstamos ni efectuar aportaciones extraordinarias no asumidas conforme a la ley.
 
 La obligación se relaciona con los artículos 11, 17 y 19 de estos Estatutos. El artículo 11 desarrolla el régimen de aportaciones; el artículo 17, el aumento de capital; y el artículo 19, la ejecución de nuevas aportaciones y los efectos sobre las participaciones.
 
