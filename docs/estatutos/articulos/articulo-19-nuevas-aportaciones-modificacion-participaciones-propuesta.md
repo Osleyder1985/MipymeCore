@@ -168,10 +168,11 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 ## 12. Control de aprobación e integración
 
 - **Aprobación expresa del usuario:** otorgada el 11 de diciembre de 2026.
-- **Issue:** [#50](https://github.com/Osleyder1985/MipymeCore/issues/50).
-- **Pull Request:** [#50](https://github.com/Osleyder1985/MipymeCore/pull/50), abierto y autorizado para fusión por el usuario.
-- **Integración en `main`:** pendiente de ejecución de la fusión.
+- **Issue de elaboración:** [#50](https://github.com/Osleyder1985/MipymeCore/issues/50), cerrado tras la integración.
+- **Pull Request de integración:** [#50](https://github.com/Osleyder1985/MipymeCore/pull/50), cerrado y fusionado mediante `squash`.
+- **Commit de integración en `main`:** `7478d0aac1cbb04df61615515c5c9e09d3c8b4ba`.
+- **Archivos integrados:** texto estatutario limpio y expediente técnico.
 - **Autorización de fusión:** otorgada expresamente el 11 de diciembre de 2026.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La aprobación del texto estatutario y la autorización para fusionar el Pull Request fueron otorgadas expresamente por el usuario el 11 de diciembre de 2026.
+La aprobación del texto estatutario y la autorización de fusión fueron otorgadas expresamente por el usuario y ejecutadas mediante el PR #50. La integración no equivale a una revisión externa independiente ni garantiza aceptación notarial o registral.
