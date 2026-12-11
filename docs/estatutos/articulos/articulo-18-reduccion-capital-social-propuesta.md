@@ -195,11 +195,11 @@ El apartado 7 integra el mandato del artículo 31.5 —inscripción del acuerdo 
 
 ## 12. Control de aprobación e integración
 
-- **Aprobación expresa del usuario:** pendiente.
-- **Issue:** [#48](https://github.com/Osleyder1985/MipymeCore/issues/48).
-- **Pull Request:** [#48](https://github.com/Osleyder1985/MipymeCore/pull/48), abierto y pendiente de aprobación expresa.
-- **Integración en `main`:** pendiente; el PR #48 no se ha fusionado.
-- **Autorización de fusión:** no otorgada.
+- **Aprobación expresa del usuario:** otorgada el 11 de diciembre de 2026.
+- **Issue de elaboración:** [#48](https://github.com/Osleyder1985/MipymeCore/issues/48), cerrado tras la integración.
+- **Pull Request de integración:** [#48](https://github.com/Osleyder1985/MipymeCore/pull/48), fusionado mediante *squash*.
+- **Commit de integración en `main`:** `370a71c18db69cce9275e96a57f0547e149f6d88`.
+- **Archivos integrados:** texto estatutario limpio y expediente técnico.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La aprobación del artículo por el usuario y la autorización para fusionar el Pull Request son decisiones separadas. No se fusionará el artículo sin autorización expresa.
+La aprobación expresa y la autorización de fusión del Artículo 18 fueron otorgadas por el usuario y ejecutadas mediante el PR #48. La integración no equivale a una revisión externa independiente ni garantiza aceptación notarial o registral.
