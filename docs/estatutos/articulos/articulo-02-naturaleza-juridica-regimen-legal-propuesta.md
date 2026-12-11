@@ -6,7 +6,7 @@
 **Pull Request:** #14  
 **Versión de trabajo:** 2.0 — revisión conforme al Protocolo Técnico v2.3  
 **Estado:** propuesta revisada para consideración del socio fundador. No aprobada ni fusionada.  
-**Documento estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-02-naturaleza-juridica-regimen-legal.md  
+**Documento estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-02-naturaleza-juridica-regimen-legal.md`  
 **Fecha de revisión:** 11 de diciembre de 2026.
 
 ---
@@ -22,7 +22,7 @@ Determinar la naturaleza mercantil y la propiedad privada de la sociedad, identi
 | Decreto-Ley 88/2024, texto anotado y concordado, G.O. No. 12, Edición Especial, 7/9/2026, GOC-2026-496-ES12 | Art. 3.2 | Reconoce que estas empresas pueden ser de propiedad estatal, privada, mixta o de organizaciones políticas, de masas y sociales. | Fundamento de la calificación de propiedad privada. |
 | Misma fuente | Art. 5.1 | Establece las fuentes de sujeción: Constitución, DL 88, normas complementarias, Estatutos, reglamentos internos, acuerdos de los órganos de dirección, control y administración y demás disposiciones vigentes aplicables. | Fundamento directo del régimen legal. |
 | Misma fuente | Art. 5.2 | Reconoce autonomía empresarial dentro del marco de la legislación vigente. | Límite jurídico de la autonomía; no requiere una reproducción autónoma en este artículo. |
-| Misma fuente | Art. 14 | Dispone la constitución como sociedad mercantil bajo la forma de S.R.L., mediante escritura pública e inscripción registral, con adquisición de personalidad jurídica por la inscripción. | Fundamento de la naturaleza mercantil y del régimen general de responsabilidad limitada. La personalidad se regula en el Artículo 3 estatutario. |
+| Misma fuente | Art. 14 | Dispone la constitución como sociedad mercantil bajo la forma de S.R.L., mediante escritura pública e inscripción registral, con adquisición de personalidad jurídica por la inscripción. | Fundamento de la naturaleza mercantil y de la forma societaria general. La personalidad y la responsabilidad se regulan en el Artículo 3 estatutario. |
 | Misma fuente | Art. 15.1 y 15.2 | Caracteriza la S.R.L. y admite que la empresa sea propiedad de uno o más socios. | Confirma la estructura societaria y la posibilidad de un socio único. No se reproduce la personalidad ni la responsabilidad. |
 | Misma fuente | Arts. 44 y 45 | Admiten la constitución por un único socio, con adopción de la forma S.U.R.L., y distinguen unipersonalidad originaria y sobrevenida. | Fundamento de la forma societaria inicial. |
 | Misma fuente | Arts. 47–49 | Regulan la constancia de la condición unipersonal, el ejercicio de competencias por el socio único, la documentación de sus decisiones y la aplicación de las reglas pluripersonales en lo que corresponda. | Confirma que el régimen legal contempla la situación unipersonal y su relación con el funcionamiento pluripersonal. |
