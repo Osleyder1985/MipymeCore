@@ -1,0 +1,9 @@
+**Artículo 25. Transmisión voluntaria de participaciones.**
+
+1. Los socios podrán transmitir voluntariamente, a título gratuito u oneroso, la totalidad o parte de las participaciones sociales de su titularidad, mediante negocio jurídico válido y con observancia de la legislación vigente y de estos Estatutos. La transmisión parcial comprenderá una o varias participaciones sociales completas, sin que pueda fraccionarse una misma participación, conforme al artículo 16.
+
+2. La transmisión voluntaria podrá realizarse a favor de otro socio o de una persona que no tenga esa condición. Cuando la transmisión se proyecte a favor de un tercero, quedará sujeta a las restricciones establecidas en el artículo 26 y al derecho de adquisición preferente regulado en el artículo 27, de conformidad con la legislación vigente. Cuando la operación determine la incorporación de una persona como nuevo socio, deberán cumplirse además los requisitos de elegibilidad, admisión y formalización previstos en los artículos 23 y 24.
+
+3. El acto de transmisión deberá identificar las participaciones objeto de cesión y expresar el título jurídico en que se sustenta y las condiciones esenciales de la operación, de manera que puedan comprobarse el cumplimiento de las disposiciones legales y estatutarias aplicables y, cuando corresponda, el ejercicio del derecho de adquisición preferente. La transmisión no podrá utilizarse para eludir las restricciones estatutarias ni los derechos reconocidos a los demás socios.
+
+4. La cesión de participaciones sociales se formalizará ante notario público y se inscribirá en el Registro Mercantil, en todos los casos y de conformidad con la legislación vigente. La transmisión que no se ajuste a la ley o a estos Estatutos no producirá efectos frente a la sociedad. Practicada la inscripción, el órgano de Administración actualizará el Libro Registro de Socios conforme al artículo 14.
