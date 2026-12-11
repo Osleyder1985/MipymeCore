@@ -3,7 +3,7 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** I. Disposiciones Generales  
 **Artículo:** 4  
-**Estado:** Propuesta sometida a aprobación expresa del usuario. No fusionada.  
+**Estado:** Texto aprobado expresamente por el usuario; corrección documental pendiente de fusión.  
 **Issue:** #20  
 **Rama:** `articulo-04-domicilio-social`  
 **Fecha de elaboración:** 11 de diciembre de 2026
@@ -28,6 +28,7 @@ La dirección procede de los datos facilitados para el proyecto. Su inclusión e
 
 - **Artículo 33, inciso f):** exige que los Estatutos Sociales hagan constar el domicilio social.
 - **Artículo 21.1, modificado por el Decreto-Ley 133/2026:** dispone que cuando se pretenda el cambio de domicilio, la solicitud se realiza a través de la Plataforma de Actores Económicos y se certifica por la Dirección de Desarrollo Municipal.
+- **Artículo 32.2:** dispone que las decisiones del socio único o los acuerdos de los socios se formalizan en escritura pública y se inscriben en el Registro Mercantil, de conformidad con las disposiciones legales vigentes.
 - **Artículo 21.2:** regula los establecimientos mercantiles como parte de la estructura organizativa y establece su certificación mediante la plataforma por la Dirección de Desarrollo Municipal del municipio donde se pretende abrir el establecimiento, así como su formalización mediante escritura pública e inscripción en el Registro Mercantil.
 - **Artículo 13.1, inciso j):** reconoce la facultad empresarial de crear establecimientos sin personalidad jurídica dentro o fuera de la provincia donde radica el domicilio social, conforme al Decreto-Ley.
 - **Artículo 32.1:** define los Estatutos como instrumento rector interno y dispone que pueden modificarse por acuerdo de la Junta General de Socios.
@@ -61,7 +62,7 @@ La regla es limitada: no equivale a una autorización general de uso del inmuebl
 
 2. El domicilio social constituye la sede jurídica de la sociedad y no se confunde con los establecimientos mercantiles que integren su estructura organizativa, cuya apertura y funcionamiento se sujetan al régimen establecido en la legislación vigente.
 
-3. El traslado del domicilio social se acuerda por el socio único mientras la sociedad conserve su carácter unipersonal y, una vez constituida en régimen de pluralidad de socios, por la Junta General de Socios. La decisión se formaliza en escritura pública y se inscribe en el Registro Mercantil, de conformidad con la legislación vigente. El cambio de domicilio se solicita a través de la Plataforma de Actores Económicos y se certifica por la Dirección de Desarrollo Municipal, conforme al artículo 21.1 del Decreto-Ley 88/2024.
+3. El traslado del domicilio social se acuerda por el socio único mientras la sociedad conserve su carácter unipersonal y, una vez constituida en régimen de pluralidad de socios, por la Junta General de Socios. La decisión se formaliza en escritura pública y se inscribe en el Registro Mercantil, de conformidad con la legislación vigente. La modificación del domicilio social se solicita a través de la Plataforma de Actores Económicos y se certifica por la Dirección de Desarrollo Municipal, conforme al procedimiento legalmente establecido.
 
 ## 6. Análisis de legalidad
 
@@ -155,9 +156,9 @@ La puntuación refleja la calidad de la disposición y de su expediente a partir
 ## 14. Estado y aprobación
 
 - Texto: propuesta presentada al usuario.
-- Estado: pendiente de aprobación expresa.
-- Integración en `main`: no realizada.
-- Fusión del Pull Request: prohibida hasta que exista aprobación expresa del texto y autorización expresa de fusión.
+- Estado: texto aprobado expresamente por el usuario.
+- Integración en `main`: pendiente de fusión.
+- Fusión del Pull Request: pendiente de autorización expresa del usuario.
 - Actuaciones externas: pendientes del interesado y de las autoridades o terceros competentes, según corresponda.
 
 ## 15. Fuentes documentales
