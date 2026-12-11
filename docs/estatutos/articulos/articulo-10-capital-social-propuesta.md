@@ -3,7 +3,7 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** II. Capital social y participaciones sociales  
 **Artículo:** 10  
-**Estado:** Propuesta presentada al usuario; aprobación expresa pendiente.  
+**Estado:** Artículo aprobado expresamente por el usuario; pendiente de integración en `main`.  
 **Issue:** #33  
 **Rama:** `articulo-10-capital-social`  
 **Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
@@ -140,4 +140,4 @@ La reserva sobre correspondencia del capital con el objeto social impide una val
 
 Se deja constancia de que el usuario aprobó expresamente la cuantía de 100 000,00 CUP como capital social estatutario inicial, con desembolso íntegro por el socio único al constituirse la sociedad. La cifra es una decisión del fundador y no un mínimo legal. Su correspondencia con el nivel de actividades deberá verificarse al finalizar el objeto social, que permanece reservado para el final por instrucción del usuario.
 
-**Estado final de esta ficha:** propuesta sometida a decisión del usuario. No aprobada hasta manifestación expresa. No integrada en `main` ni fusionada.
+**Estado al cierre de esta revisión:** artículo aprobado expresamente por el usuario y autorizado para fusión; integración pendiente de ejecución y verificación.
