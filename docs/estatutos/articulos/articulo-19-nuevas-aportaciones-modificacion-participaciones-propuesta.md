@@ -89,7 +89,7 @@ Una entrega a favor de la sociedad puede responder a una causa jurídica distint
 
 La creación de nuevas participaciones o la modificación del valor nominal debe respetar la indivisibilidad, la acumulabilidad, los derechos preferentes y las reglas de los artículos 13–17. Una vez ejecutada e inscrita la operación, la Administración debe mantener actualizados el Libro Registro de Socios y la documentación societaria.
 
-## 6. Texto estatutario propuesto
+## 6. Texto estatutario aprobado
 
 **Artículo 19. Nuevas aportaciones y modificación de las participaciones.**
 
@@ -97,7 +97,7 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 2. El acuerdo de aumento determinará, según la modalidad aprobada, las aportaciones que deban realizarse, la identidad de las personas aportantes, las participaciones sociales que se creen o el incremento del valor nominal de las existentes, así como las condiciones y el plazo de ejecución. Cuando la operación implique la incorporación de una persona que aún no sea socia, se cumplirán además los requisitos específicos de admisión previstos en estos Estatutos y en la legislación vigente. La modificación de las participaciones respetará su indivisibilidad, los derechos de los socios y las demás exigencias legales y estatutarias.
 
-3. Ningún socio estará obligado a efectuar nuevas aportaciones ni a suscribir participaciones adicionales por el solo hecho de acordarse un aumento del capital social, sin perjuicio de las obligaciones que haya asumido válidamente y de los derechos y reglas aplicables a la operación. Cuando el aumento se realice mediante el incremento del valor nominal de las participaciones existentes, se requerirá el consentimiento de todos los socios, conforme al artículo 17 de estos Estatutos.
+3. Las aportaciones que deban efectuar los socios para ejecutar el aumento se determinarán en el acuerdo válidamente adoptado y en los compromisos de suscripción correspondientes, con observancia de las mayorías y consentimientos exigidos por la legislación vigente y estos Estatutos. Cuando el aumento se realice mediante el incremento del valor nominal de las participaciones existentes, se requerirá el consentimiento de todos los socios, conforme al artículo 17 de estos Estatutos.
 
 4. La entrega de dinero, bienes o derechos a la sociedad no modificará por sí misma la cifra del capital social, el número o valor nominal de las participaciones, su titularidad ni la proporción que corresponda a cada socio. Tales modificaciones producirán los efectos societarios correspondientes una vez ejecutado el aumento, formalizados los actos exigibles e inscrita la operación en el Registro Mercantil, de conformidad con la legislación vigente.
 
@@ -167,11 +167,11 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 ## 12. Control de aprobación e integración
 
-- **Aprobación expresa del usuario:** pendiente.
+- **Aprobación expresa del usuario:** otorgada el 11 de diciembre de 2026.
 - **Issue:** [#50](https://github.com/Osleyder1985/MipymeCore/issues/50).
-- **Pull Request:** [#50](https://github.com/Osleyder1985/MipymeCore/pull/50), abierto y pendiente de aprobación expresa.
-- **Integración en `main`:** pendiente; el PR #50 no se ha fusionado.
-- **Autorización de fusión:** no otorgada.
+- **Pull Request:** [#50](https://github.com/Osleyder1985/MipymeCore/pull/50), abierto y autorizado para fusión por el usuario.
+- **Integración en `main`:** pendiente de ejecución de la fusión.
+- **Autorización de fusión:** otorgada expresamente el 11 de diciembre de 2026.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La aprobación del artículo y la autorización para fusionar el Pull Request son decisiones separadas. No se fusionará el artículo sin autorización expresa.
+La aprobación del texto estatutario y la autorización para fusionar el Pull Request fueron otorgadas expresamente por el usuario el 11 de diciembre de 2026.
