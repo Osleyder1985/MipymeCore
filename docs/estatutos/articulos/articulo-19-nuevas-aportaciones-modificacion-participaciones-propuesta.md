@@ -95,7 +95,7 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 1. Las nuevas aportaciones dinerarias o no dinerarias que se destinen a integrar el capital social solo podrán realizarse en ejecución de un acuerdo de aumento del capital social adoptado conforme a la legislación vigente y al artículo 17 de estos Estatutos.
 
-2. El acuerdo de aumento determinará, según la modalidad aprobada, las aportaciones que deban realizarse, la identidad de las personas aportantes, las participaciones sociales que se creen o el incremento del valor nominal de las existentes, así como las condiciones y el plazo de ejecución. La modificación de las participaciones respetará su indivisibilidad, los derechos de los socios y las demás exigencias legales y estatutarias.
+2. El acuerdo de aumento determinará, según la modalidad aprobada, las aportaciones que deban realizarse, la identidad de las personas aportantes, las participaciones sociales que se creen o el incremento del valor nominal de las existentes, así como las condiciones y el plazo de ejecución. Cuando la operación implique la incorporación de una persona que aún no sea socia, se cumplirán además los requisitos específicos de admisión previstos en estos Estatutos y en la legislación vigente. La modificación de las participaciones respetará su indivisibilidad, los derechos de los socios y las demás exigencias legales y estatutarias.
 
 3. Ningún socio estará obligado a efectuar nuevas aportaciones ni a suscribir participaciones adicionales por el solo hecho de acordarse un aumento del capital social, sin perjuicio de las obligaciones que haya asumido válidamente y de los derechos y reglas aplicables a la operación. Cuando el aumento se realice mediante el incremento del valor nominal de las participaciones existentes, se requerirá el consentimiento de todos los socios, conforme al artículo 17 de estos Estatutos.
 
@@ -169,8 +169,8 @@ La creación de nuevas participaciones o la modificación del valor nominal debe
 
 - **Aprobación expresa del usuario:** pendiente.
 - **Issue:** [#50](https://github.com/Osleyder1985/MipymeCore/issues/50).
-- **Pull Request:** pendiente de creación.
-- **Integración en `main`:** pendiente.
+- **Pull Request:** [#50](https://github.com/Osleyder1985/MipymeCore/pull/50), abierto y pendiente de aprobación expresa.
+- **Integración en `main`:** pendiente; el PR #50 no se ha fusionado.
 - **Autorización de fusión:** no otorgada.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
