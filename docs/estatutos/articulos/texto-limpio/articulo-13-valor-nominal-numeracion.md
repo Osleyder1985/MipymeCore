@@ -1,6 +1,6 @@
 **Artículo 13. Valor nominal y numeración de las participaciones.**
 
-1. El capital social se divide en cien (100) participaciones sociales, de igual valor nominal, fijado en mil pesos cubanos (100 000,00 CUP) cada una, numeradas correlativamente del uno (1) al cien (100).
+1. El capital social se divide en cien (100) participaciones sociales, de igual valor nominal, fijado en mil pesos cubanos (1 000,00 CUP) cada una, numeradas correlativamente del uno (1) al cien (100).
 
 2. En el acto de constitución, el socio único suscribe y adquiere la totalidad de las cien (100) participaciones sociales, cuyo valor nominal conjunto asciende a cien mil pesos cubanos (100 000,00 CUP), contra la aportación al capital social.
 
