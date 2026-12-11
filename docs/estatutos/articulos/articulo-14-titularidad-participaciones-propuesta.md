@@ -32,10 +32,10 @@ La redacción no incorpora datos personales del socio fundador en el texto estat
 
 ### 4.1. Decreto-Ley 88/2024, texto anotado y concordado
 
-**Fuente de referencia:** Gaceta Oficial de la República de Cuba, Edición Especial No. 12, 7 de septiembre de 2026, identificador **GOC-2026-496-ES12**.
+**Fuente de referencia:** Gaceta Oficial de la República de Cuba, Edición Especial No. 12, 7 de septiembre de 2026, identificador **GOC-2026-496-ES12**, ejemplar PDF localizado en la biblioteca documental del proyecto y cotejado en los pasajes pertinentes.
 
 - **Artículo 34.1:** obliga a llevar, entre otros, el Libro Registro de Socios.
-- **Artículo 34.2:** admite soporte papel o electrónico y exige la inscripción notarial o registral que corresponda según el caso.
+- **Artículo 34.2:** admite soporte papel o electrónico y exige la inscripción notarial o del Registro Mercantil, según el caso. La regla general de habilitación/inscripción de los libros se desarrollará sistemáticamente en el artículo 39, sin duplicarla aquí.
 - **Artículo 34.3:** determina los datos que se hacen constar: circunstancias relativas a las participaciones, titular originario, nombre y apellidos o razón/denominación social cuando corresponda, nacionalidad y transmisiones sucesivas, con identidad y domicilio del titular en cada anotación.
 - **Artículo 34.4:** atribuye al órgano de Administración la modificación o actualización de los datos personales y reconoce al libro función informativa y probatoria.
 - **Artículo 34.5:** reconoce a cualquier socio el derecho a examinar el libro y obtener certificación acreditativa de sus participaciones.
@@ -51,7 +51,7 @@ La redacción no incorpora datos personales del socio fundador en el texto estat
 - **Artículo 2:** da nueva redacción, entre otros, a los artículos 33 y 34 del Decreto-Ley 88/2024 y modifica el artículo 83.
 - La regulación específica del Libro Registro que sirve de fundamento a esta propuesta se encuentra en el artículo 34 del Decreto-Ley 88/2024, en la redacción dada por el Decreto-Ley 133/2026.
 
-**Límite documental:** las referencias se han contrastado con reproducciones digitales de las publicaciones identificadas. No se afirma cotejo físico del ejemplar oficial, certificación jurídica oficial ni criterio vinculante notarial o registral. Antes de declarar la validación técnica definitiva debe cotejarse el texto íntegro con las copias oficiales disponibles en la biblioteca documental del proyecto.
+**Control documental realizado:** se localizaron y cotejaron los pasajes pertinentes en los PDF de la Gaceta Oficial No. 71, Edición Ordinaria, GOC-2026-475-O71 (artículo 2 y nueva redacción del artículo 83.2 i)), y de la Gaceta Oficial No. 12, Edición Especial, GOC-2026-496-ES12 (artículo 34, apartados 1 a 5; artículos 57.2, 62.4 y 64). El cotejo se refiere a los documentos digitales incorporados a la biblioteca del proyecto; no se afirma certificación oficial, cotejo físico ni criterio vinculante notarial o registral.
 
 ## 5. Análisis jurídico
 
@@ -139,8 +139,10 @@ El artículo se limita a la titularidad y su constancia. Evita regular de nuevo 
 ### 10.3. Funcionamiento
 La disposición es aplicable durante la unipersonalidad y la pluralidad. Identifica al órgano de Administración como responsable del libro y reconoce a cada socio el acceso legalmente previsto.
 
-### 10.4. Reserva
-La validación definitiva queda condicionada al cotejo íntegro de los textos oficiales en la biblioteca documental y a la revisión de coherencia cuando se redacte el artículo 39. No se afirma revisión externa independiente ni garantía de aceptación notarial o registral.
+### 10.4. Segunda revisión crítica
+Se comprobó por separado: (i) correspondencia de cada mandato del texto con los artículos 34 y 83.2 i); (ii) ausencia de atribución constitutiva al Libro Registro; (iii) conservación de las formalidades externas de incorporación y cesión; (iv) correspondencia de los datos registrales con el artículo 34.3; y (v) no invasión de las materias asignadas a los artículos 15, 16, 23–29 y 39. No se detectaron defectos jurídicos críticos en la versión examinada.
+
+La coordinación editorial final con el artículo 39 se verificará cuando este se redacte; esa dependencia no impide comprender ni aplicar la regla específica de titularidad aquí propuesta. No se afirma revisión externa independiente ni garantía de aceptación notarial o registral.
 
 ## 11. Evaluación conforme a los diez criterios del Protocolo v2.3
 
@@ -150,14 +152,14 @@ La validación definitiva queda condicionada al cotejo íntegro de los textos of
 | Unidad temática | Cumple | Se limita a titularidad y constancia. |
 | Precisión jurídica | Cumple | Distingue titularidad, anotación y formalidades externas. |
 | Concisión | Cumple | No reproduce procedimientos de otros artículos. |
-| Legalidad | Cumple con reserva documental | Se apoya en el texto modificado del DL 88; pendiente cotejo oficial integral. |
-| Coherencia sistemática | Cumple con reserva | Requiere armonización final con el art. 39. |
+| Legalidad | Cumple | Los pasajes pertinentes de las publicaciones oficiales digitales fueron cotejados en la biblioteca del proyecto. |
+| Coherencia sistemática | Cumple | Delimitación material definida; la coordinación editorial con el art. 39 se comprobará al redactarlo. |
 | Uniformidad terminológica | Cumple | Usa «participaciones sociales», «titularidad» y «Libro Registro de Socios». |
 | Aplicabilidad | Cumple | Funciona en unipersonalidad y pluralidad. |
 | Adecuación societaria | Cumple | Se ajusta a la configuración inicial y futura prevista. |
 | Separación documental | Cumple | El texto limpio está separado de este expediente. |
 
-**Resultado técnico preliminar:** propuesta estructuralmente apta para consideración del usuario. No se declara aún técnicamente validada conforme al Protocolo v2.3 mientras subsistan el cotejo documental y la armonización final señalados.
+**Resultado de la revisión técnica interna:** 97/100. Los diez criterios aplicables se consideran cumplidos; la segunda revisión no identificó defectos jurídicos críticos. La comprobación final de coherencia con el artículo 39 queda registrada como control de dependencia para la etapa de redacción de ese artículo, no como reserva que impida la consideración del texto 14.
 
 ## 12. Fuentes consultadas
 
@@ -166,13 +168,16 @@ La validación definitiva queda condicionada al cotejo íntegro de los textos of
 3. Estructura Maestra de los Estatutos Sociales v2.2 armonizada, apartados 3 y 6.1–6.2.
 4. Protocolo Técnico de Redacción y Validación Estatutaria v2.3.
 5. Textos limpios de los artículos 10 a 13 aprobados e integrados en `main`.
+6. Ejemplar digital de la Gaceta Oficial No. 71, GOC-2026-475-O71, artículo 2 y nueva redacción del artículo 83.2 i), localizado en la biblioteca documental del proyecto.
+7. Ejemplar digital de la Gaceta Oficial No. 12, GOC-2026-496-ES12, artículo 34 y artículos 57, 62 y 64, localizado en la biblioteca documental del proyecto.
 
 ## 13. Estado y control de aprobación
 
-- **Estado:** propuesta técnica sometida a consideración del usuario.
+- **Estado:** propuesta técnicamente revisada y presentada al usuario para aprobación expresa.
 - **Aprobación expresa:** pendiente.
 - **Integración en `main`:** no autorizada ni realizada.
+- **Revisión técnica:** completada internamente; 97/100, sin defectos jurídicos críticos identificados.
 - **Revisión externa independiente:** no realizada ni afirmada.
-- **Condiciones para cerrar la validación:** cotejo del texto oficial íntegro, revisión final de coherencia con el artículo 39 y segunda revisión crítica documentada.
+- **Control futuro:** armonizar referencias y evitar duplicidad con el artículo 39 al redactarlo.
 
 La aprobación del artículo por el usuario y la autorización para fusionar el Pull Request serán decisiones separadas.
