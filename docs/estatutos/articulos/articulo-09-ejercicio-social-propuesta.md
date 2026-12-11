@@ -3,7 +3,7 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** I. Disposiciones Generales  
 **Artículo:** 9  
-**Estado:** Propuesta presentada al usuario; aprobación expresa pendiente.  
+**Estado:** Texto simplificado aprobado expresamente por el usuario; pendiente de integración en main mediante Pull Request.  
 **Issue:** #31  
 **Rama:** `articulo-09-ejercicio-social`  
 **Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
@@ -52,9 +52,9 @@ La regla tributaria del primer año fiscal no debe confundirse automáticamente 
 
 **Artículo 9. Ejercicio social y fecha de cierre.**
 
-1. El ejercicio social de la sociedad coincidirá con el año natural y cerrará el treinta y uno (31) de diciembre de cada año.
+1. Los ejercicios sociales coincidirán con el año natural y cerrarán el 31 de diciembre de cada año.
 
-2. El primer ejercicio social comenzará en la fecha de inscripción de la sociedad en el Registro Mercantil y concluirá el treinta y uno (31) de diciembre del mismo año.
+2. El primer ejercicio social comenzará en la fecha de inscripción de la sociedad en el Registro Mercantil y finalizará el 31 de diciembre de ese año.
 
 ## 6. Análisis de legalidad y alcance
 
@@ -124,6 +124,20 @@ La puntuación es una evaluación interna conforme al Protocolo v2.3; no constit
 
 ## 12. Conclusión técnica
 
-Se recomienda aprobar la fecha de cierre del ejercicio social el 31 de diciembre de cada año, con un primer ejercicio que comienza en la fecha de inscripción registral y concluye el 31 de diciembre de ese mismo año. La solución satisface la exigencia estatutaria, facilita la organización anual de la sociedad y preserva la aplicación independiente de las reglas tributarias.
+La redacción aprobada fija el cierre del ejercicio social el 31 de diciembre de cada año y establece que el primer ejercicio comienza en la fecha de inscripción registral y finaliza el 31 de diciembre de ese año. La solución satisface la exigencia estatutaria, facilita la organización anual de la sociedad y preserva la aplicación independiente de las reglas tributarias.
 
-**Estado final de esta ficha:** propuesta sometida a decisión del usuario. No aprobada hasta manifestación expresa. No integrada en `main` ni fusionada.
+## 13. Auditoría de concisión
+
+**Clasificación:** simplificar.
+
+La auditoría determinó que el artículo vigente era jurídicamente correcto y que no requería reestructuración. Se introdujeron únicamente estos ajustes:
+
+1. Se sustituyó «El ejercicio social de la sociedad» por «Los ejercicios sociales», para formular la regla ordinaria con mayor economía.
+2. Se simplificó «treinta y uno (31)» por «31», sin alterar el contenido.
+3. Se sustituyó «concluirá el treinta y uno (31) de diciembre del mismo año» por «finalizará el 31 de diciembre de ese año», manteniendo la regla del primer ejercicio.
+
+No se incorporaron reglas tributarias, contables, de aprobación de cuentas ni de distribución de utilidades, por corresponder a otras disposiciones normativas o estatutarias.
+
+**Resultado de la auditoría:** la propuesta conserva el contenido jurídico necesario y mejora ligeramente la concisión. La evaluación técnica interna de 98/100 que figura en esta ficha corresponde a la versión anterior y no se traslada automáticamente a la redacción simplificada. La validación definitiva requiere aplicar íntegramente las condiciones excluyentes del Protocolo v2.3.
+
+**Estado final:** texto simplificado aprobado expresamente por el usuario. Integración propuesta en rama de trabajo y Pull Request independiente; no se modifica `main` hasta la revisión y autorización de fusión.
