@@ -127,7 +127,7 @@ El apartado 7 integra el mandato del artículo 31.5 —inscripción del acuerdo 
 
 6. Ejecutada la reducción, se hará constar en estos Estatutos la nueva cifra del capital social y las modificaciones que correspondan en la división, número, valor nominal y numeración de las participaciones sociales, según la modalidad aplicada.
 
-7. El acuerdo de reducción del capital social y su ejecución se formalizarán e inscribirán en el Registro Mercantil mediante los instrumentos notariales y conforme a los procedimientos establecidos en la legislación vigente.
+7. El acuerdo de reducción del capital social se formalizará en escritura pública y tanto este como su ejecución se inscribirán en el Registro Mercantil, conforme a la legislación vigente.
 
 ## 7. Coherencia sistemática
 
