@@ -67,7 +67,7 @@ Se recomienda esta opción por equilibrio entre:
 1. **Granularidad:** permite fraccionar la participación económica en unidades equivalentes al 1 % del capital.
 2. **Simplicidad aritmética:** 100 × 1 000 CUP = 100 000 CUP; los cálculos de porcentajes y valores nominales son directos.
 3. **Flexibilidad societaria:** facilita distribuir participaciones entre varios socios en el futuro sin tener que alterar necesariamente el número total ni el valor nominal.
-4. **Administrabilidad:** evita multiplicar innecesariamente el número de unidades hasta 10 000, manteniendo una granularidad mayor que la alternativa de 100 participaciones.
+4. **Administrabilidad:** evita multiplicar innecesariamente el número de unidades hasta 1 000 o 10 000 y mantiene una estructura sencilla de identificar y controlar.
 
 La recomendación no significa que toda futura participación deba transmitirse o emitirse libremente. Cualquier cambio de titularidad o de composición societaria queda sujeto a las restricciones, acuerdos, formalidades e inscripciones que establezcan la ley y los Estatutos.
 
@@ -94,7 +94,7 @@ La totalidad de las participaciones representa exactamente el capital social apr
 
 **Artículo 13. Valor nominal y numeración de las participaciones.**
 
-1. El capital social se divide en mil (100) participaciones sociales, de igual valor nominal, fijado en cien pesos cubanos (1 000,00 CUP) cada una, numeradas correlativamente del uno (1) al mil (100).
+1. El capital social se divide en cien (100) participaciones sociales, de igual valor nominal, fijado en mil pesos cubanos (1 000,00 CUP) cada una, numeradas correlativamente del uno (1) al cien (100).
 
 2. En el acto de constitución, el socio único suscribe y adquiere la totalidad de las mil (100) participaciones sociales, cuyo valor nominal conjunto asciende a cien mil pesos cubanos (100 000,00 CUP), contra la aportación al capital social.
 
@@ -123,8 +123,8 @@ La totalidad de las participaciones representa exactamente el capital social apr
 
 ## 11. Riesgos y reservas
 
-1. **Granularidad insuficiente:** la opción de 100 participaciones limitaría la distribución a unidades del 1 % si las participaciones son indivisibles. La opción recomendada reduce ese escalón al 1 %.
-2. **Exceso de unidades:** 10 000 participaciones aumentaría la granularidad, pero también el volumen de identificación y control sin que se haya acreditado una necesidad práctica que lo justifique.
+1. **Granularidad:** al establecer 100 participaciones, cada unidad representa el 1 % del capital. Si las participaciones son indivisibles conforme al régimen estatutario, la distribución futura se realizará en incrementos de ese porcentaje. Esta limitación es consecuencia de la decisión de mantener exactamente 100 participaciones.
+2. **Alternativas descartadas:** las divisiones en 1 000 o 10 000 participaciones ofrecerían mayor granularidad, pero no corresponden a la decisión expresa del socio de mantener 100 participaciones.
 3. **Confusión entre nominal y valor económico:** el valor nominal no equivale necesariamente al valor económico de mercado de una participación; este último se determinará conforme al régimen estatutario y legal que corresponda.
 4. **Admisión de socios:** la existencia de 100 participaciones no concede a terceros un derecho automático a adquirirlas ni sustituye los procedimientos de admisión y transmisión.
 5. **Identificación del socio:** la identificación nominativa y la titularidad detallada deberán quedar coordinadas con el Artículo 14 y la documentación constitutiva, sin duplicar indebidamente materias.
@@ -138,7 +138,7 @@ El contenido responde al mandato del artículo 33.1 g) del Decreto-Ley 88/2024, 
 El artículo contiene una regla principal cuantificada, una regla de adquisición inicial y una previsión de distribución en caso de pluralidad. Mantiene el objeto limitado a valor nominal y numeración, con remisiones sistemáticas a los artículos que regulan las demás materias.
 
 ### 12.3. Funcionamiento
-La fórmula es operativa para el socio único fundador y conserva unidades suficientes para una distribución futura más precisa que la alternativa de 100 participaciones. La futura pluralidad requerirá los actos societarios y registrales que correspondan.
+La fórmula es operativa para el socio único fundador y mantiene una distribución futura en unidades equivalentes al 1 % del capital. La futura pluralidad requerirá los actos societarios y registrales que correspondan.
 
 ## 13. Evaluación conforme a los diez criterios del Protocolo v2.3
 
