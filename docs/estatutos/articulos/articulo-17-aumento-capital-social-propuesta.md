@@ -176,11 +176,11 @@ No se afirma que la mera adopción del acuerdo produzca por sí sola el aumento 
 
 ## 12. Control de aprobación e integración
 
-- **Aprobación expresa del usuario:** pendiente.
-- **Issue:** [#46](https://github.com/Osleyder1985/MipymeCore/issues/46).
-- **Pull Request:** [#46](https://github.com/Osleyder1985/MipymeCore/pull/46), abierto y pendiente de aprobación expresa.
-- **Integración en `main`:** pendiente; el PR #46 no se ha fusionado.
-- **Autorización de fusión:** no otorgada.
+- **Aprobación expresa del usuario:** otorgada el 11 de diciembre de 2026.
+- **Issue de elaboración:** [#46](https://github.com/Osleyder1985/MipymeCore/issues/46), cerrado tras la integración.
+- **Pull Request de integración:** [#46](https://github.com/Osleyder1985/MipymeCore/pull/46), fusionado mediante *squash*.
+- **Commit de integración en `main`:** `7e53ea0b235e07c0d54cc04b270462d8e1e0919b`.
+- **Archivos integrados:** texto estatutario limpio y expediente técnico.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La aprobación del artículo por el usuario y la autorización para fusionar el Pull Request son decisiones separadas. El PR #46 permanece abierto y no se fusionará sin autorización expresa.
+La aprobación expresa del usuario y la autorización de fusión fueron otorgadas para el texto del Artículo 17 y ejecutadas mediante el PR #46. La fusión no equivale a una revisión externa independiente ni garantiza la aceptación notarial o registral.
