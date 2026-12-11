@@ -211,11 +211,11 @@ Se comprobó la correspondencia con los artículos 1, 13 a 22, 24 a 29 y 37 a 38
 
 ## 13. Control de aprobación e integración
 
-- **Aprobación expresa del usuario:** pendiente.
+- **Aprobación expresa del usuario:** otorgada el 11 de diciembre de 2026.
+- **Autorización de fusión:** otorgada expresamente por el usuario el 11 de diciembre de 2026.
 - **Issue:** [#55](https://github.com/Osleyder1985/MipymeCore/issues/55).
-- **Pull Request:** pendiente de creación.
-- **Integración en `main`:** no realizada.
-- **Autorización de fusión:** no otorgada.
+- **Pull Request:** [#55](https://github.com/Osleyder1985/MipymeCore/pull/55).
+- **Integración en `main`:** autorizada; pendiente de ejecución y verificación.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La propuesta queda sometida a consideración del usuario. La aprobación del texto y la autorización para fusionar el Pull Request son decisiones separadas.
+El usuario aprobó el texto estatutario y autorizó expresamente la fusión del Pull Request. Esta constancia documenta la aprobación y autorización; no equivale a una revisión formal independiente ni a una garantía de calificación notarial o registral.
