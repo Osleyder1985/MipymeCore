@@ -61,9 +61,9 @@ La expresión «mediante negocio jurídico válido» exige que la transmisión t
 
 ### 5.2. Transmisión total o parcial e indivisibilidad
 
-La redacción contempla la transmisión de la totalidad o de parte de las participaciones de un socio. La transmisión parcial debe comprender participaciones completas, pues el artículo 16 de estos Estatutos establece su indivisibilidad. No se admite el fraccionamiento de una participación en unidades inferiores a su valor nominal.
+La redacción contempla la transmisión de la totalidad o de una parte de las participaciones de un socio, entendida esta última como la cesión de una o varias participaciones completas. El artículo 62 no utiliza literalmente la expresión «transmisión parcial»; esta formulación se apoya en la referencia legal a la cesión de participaciones y en la estructura del capital dividido en unidades participativas. El artículo 16 de estos Estatutos establece la indivisibilidad de cada participación, por lo que no se admite su fraccionamiento en unidades inferiores a su valor nominal.
 
-La posibilidad de transmitir una o varias participaciones no modifica por sí misma el capital social ni su valor nominal.
+La transmisión de una o varias participaciones completas no modifica por sí misma el capital social ni el valor nominal de cada participación. La interpretación deberá mantenerse subordinada a cualquier disposición normativa o criterio registral vinculante que resulte aplicable al formalizar una operación concreta.
 
 ### 5.3. Transmisión a otro socio y transmisión a terceros
 
