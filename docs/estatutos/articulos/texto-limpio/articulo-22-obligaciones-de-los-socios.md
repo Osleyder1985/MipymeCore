@@ -2,7 +2,7 @@
 
 1. Los socios tienen, como mínimo, las obligaciones siguientes:
 
-   a) Realizar las aportaciones al capital social que hayan suscrito o asumido válidamente, en la forma, cuantía y plazo establecidos en la escritura de constitución, en estos Estatutos o en los acuerdos societarios que correspondan, de conformidad con la legislación vigente.
+   a) Realizar las aportaciones al capital social que haya suscrito o asumido válidamente, en la forma, cuantía y plazo establecidos en la escritura de constitución o en el correspondiente compromiso de suscripción, de conformidad con los acuerdos societarios válidamente adoptados y la legislación vigente.
 
    b) Cumplir lo dispuesto en estos Estatutos Sociales y en la legislación vigente.
 
