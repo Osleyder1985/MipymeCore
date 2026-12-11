@@ -15,11 +15,11 @@ Determinar la cuantía del capital social de la sociedad y establecer la obligac
 
 ## 2. Datos de partida y decisión de diseño
 
-El capital social previsto por el usuario para JABEZ es de **cincuenta mil pesos cubanos (50 000,00 CUP)**. Se toma esa cifra como decisión de diseño para esta propuesta, sin presentarla como un mínimo legal.
+El usuario ha confirmado expresamente que el capital social inicial de JABEZ será de **cien mil pesos cubanos (100 000,00 CUP)**. Se incorpora esa cifra como decisión del socio fundador, sin presentarla como un mínimo legal.
 
 La sociedad se constituye inicialmente como S.U.R.L., con un socio único persona natural, y sus Estatutos deben permitir una futura pluralidad de socios. Por ello, el artículo identifica al socio único únicamente para regular la suscripción y desembolso del capital inicial. No regula la distribución futura de participaciones, su valor nominal, numeración, titularidad ni los procedimientos de admisión de nuevos socios, materias asignadas a artículos posteriores.
 
-La cuantía deberá guardar correspondencia con el nivel de actividades que finalmente integre el objeto social. Como el Artículo 5 (Objeto social) se ha reservado expresamente para el final, la suficiencia económica del capital de 50 000,00 CUP queda sujeta a una comprobación de coherencia cuando se cierre aquel artículo. Esta reserva no impide fijar provisionalmente la cuantía propuesta, pero sí impide afirmar desde ahora que su correspondencia con todas las actividades futuras está definitivamente validada.
+La cuantía deberá guardar correspondencia con el nivel de actividades que finalmente integre el objeto social. Como el Artículo 5 (Objeto social) se ha reservado expresamente para el final, la suficiencia económica del capital de 100 000,00 CUP queda sujeta a una comprobación de coherencia cuando se cierre aquel artículo. Esta reserva no impide fijar provisionalmente la cuantía propuesta, pero sí impide afirmar desde ahora que su correspondencia con todas las actividades futuras está definitivamente validada.
 
 ## 3. Fundamento normativo identificado
 
@@ -51,7 +51,7 @@ La Resolución 98/2026 regula el procedimiento bancario de depósito del capital
 ## 4. Interpretación jurídica
 
 1. La cuantía del capital social debe figurar en los Estatutos; no basta con una referencia genérica a las aportaciones futuras.
-2. La legislación no establece un importe mínimo general para constituir la sociedad. La cifra de 50 000,00 CUP es una decisión del socio fundador, no una exigencia legal mínima.
+2. La legislación no establece un importe mínimo general para constituir la sociedad. La cifra de 100 000,00 CUP es una decisión del socio fundador, no una exigencia legal mínima.
 3. El capital inicial debe desembolsarse íntegramente al momento de la constitución. La cláusula recoge esa exigencia sin afirmar que el depósito ya se haya efectuado.
 4. La sociedad debe mantener correspondencia entre el capital y el nivel de actividades. La valoración definitiva de esa correspondencia depende del objeto social final, todavía pendiente por decisión expresa del usuario.
 5. El capital social no debe confundirse con el patrimonio social, los ingresos, el capital de trabajo ni el valor de los activos que la sociedad adquiera posteriormente.
@@ -62,7 +62,7 @@ La Resolución 98/2026 regula el procedimiento bancario de depósito del capital
 
 **Artículo 10. Capital social.**
 
-1. El capital social de la sociedad se fija en cincuenta mil pesos cubanos (50 000,00 CUP).
+1. El capital social de la sociedad se fija en cien mil pesos cubanos (100 000,00 CUP).
 
 2. El capital social inicial será íntegramente suscrito y desembolsado por el socio único en el momento de la constitución de la sociedad, de conformidad con la legislación vigente.
 
@@ -70,7 +70,7 @@ La Resolución 98/2026 regula el procedimiento bancario de depósito del capital
 
 La propuesta determina una cuantía concreta y establece el desembolso íntegro del capital inicial por el socio único. Ambas previsiones son compatibles con los artículos 23 y 25.1 del Decreto-Ley 88/2024.
 
-La cifra de 50 000,00 CUP no se presenta como mínimo legal. El artículo 25.2 excluye la existencia de un capital mínimo obligatorio para la constitución.
+La cifra de 100 000,00 CUP no se presenta como mínimo legal. El artículo 25.2 excluye la existencia de un capital mínimo obligatorio para la constitución.
 
 **Reserva material:** el artículo 25.3 exige correspondencia entre el capital y el nivel de actividades. Como el objeto social permanece reservado para el final, no es posible emitir todavía una conclusión definitiva sobre la suficiencia o adecuación económica de la cifra. Esa comprobación deberá realizarse al aprobar el Artículo 5, sin que ello implique modificar automáticamente la cuantía ahora propuesta.
 
@@ -78,7 +78,7 @@ La cifra de 50 000,00 CUP no se presenta como mínimo legal. El artículo 25.2 e
 
 | Riesgo | Nivel | Tratamiento |
 |---|---|---|
-| Confundir 50 000,00 CUP con un mínimo legal | Alto | El expediente identifica la cifra como decisión del socio fundador. |
+| Confundir 100 000,00 CUP con un mínimo legal | Alto | El expediente identifica la cifra como decisión del socio fundador. |
 | Fijar un capital sin correspondencia con las actividades | Alto | Reservar validación final hasta aprobar el objeto social. |
 | Afirmar que el capital ya fue depositado sin evidencia | Alto | La cláusula establece obligación de desembolso, no acredita su cumplimiento. |
 | Confundir capital social con patrimonio o capital de trabajo | Medio | Mantener separados los conceptos. |
@@ -100,7 +100,7 @@ La cifra de 50 000,00 CUP no se presenta como mínimo legal. El artículo 25.2 e
 
 ### 9.1. Revisión de legalidad
 
-La fijación estatutaria de 50 000,00 CUP cumple la exigencia del artículo 23. La previsión de desembolso íntegro del capital inicial responde al artículo 25.1. La propuesta no impone un mínimo legal inexistente, de acuerdo con el artículo 25.2.
+La fijación estatutaria de 100 000,00 CUP cumple la exigencia del artículo 23. La previsión de desembolso íntegro del capital inicial responde al artículo 25.1. La propuesta no impone un mínimo legal inexistente, de acuerdo con el artículo 25.2.
 
 La adecuación económica de la cifra no puede considerarse definitivamente comprobada hasta que se determine el objeto social, por mandato del artículo 25.3.
 
@@ -138,6 +138,6 @@ La reserva sobre correspondencia del capital con el objeto social impide una val
 
 ## 12. Conclusión técnica
 
-Se recomienda aprobar la cuantía de 50 000,00 CUP como capital social estatutario inicial, con desembolso íntegro por el socio único al constituirse la sociedad. La cifra es una decisión del fundador y no un mínimo legal. Su correspondencia con el nivel de actividades deberá verificarse al finalizar el objeto social, que permanece reservado para el final por instrucción del usuario.
+Se deja constancia de que el usuario aprobó expresamente la cuantía de 100 000,00 CUP como capital social estatutario inicial, con desembolso íntegro por el socio único al constituirse la sociedad. La cifra es una decisión del fundador y no un mínimo legal. Su correspondencia con el nivel de actividades deberá verificarse al finalizar el objeto social, que permanece reservado para el final por instrucción del usuario.
 
 **Estado final de esta ficha:** propuesta sometida a decisión del usuario. No aprobada hasta manifestación expresa. No integrada en `main` ni fusionada.
