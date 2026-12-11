@@ -195,9 +195,9 @@ El socio único es titular de la totalidad de los derechos inherentes a sus part
 
 - **Aprobación expresa del usuario:** pendiente.
 - **Issue:** [#53](https://github.com/Osleyder1985/MipymeCore/issues/53).
-- **Pull Request:** pendiente de creación.
+- **Pull Request:** [#53](https://github.com/Osleyder1985/MipymeCore/pull/53), abierto.
 - **Integración en `main`:** no realizada.
 - **Autorización de fusión:** no otorgada.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La aprobación del texto por el usuario y la autorización para fusionar el Pull Request son decisiones separadas. No se realizará la fusión sin autorización expresa.
+La propuesta se encuentra sometida a consideración del usuario. La aprobación del texto y la autorización para fusionar el Pull Request son decisiones separadas. No se realizará la fusión sin autorización expresa.
