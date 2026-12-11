@@ -189,3 +189,31 @@ La puntuación es una evaluación técnica interna. No sustituye las condiciones
 **Estado de integración:** no fusionada. La integración definitiva solo procederá después de la aprobación expresa de esta versión y de la autorización independiente para fusionar el Pull Request.
 
 La revisión no comprende gestiones externas ante notarías, Registro Mercantil ni otros organismos.
+
+
+---
+
+## Addendum — Corrección jurídica, auditoría de concisión y versión aprobada
+
+**Fecha:** 11 de diciembre de 2026.  
+**Estado:** nueva redacción aprobada expresamente por el socio fundador; actualización documental propuesta en este Pull Request. Este addendum sustituye, para la versión estatutaria aprobada, la formulación anterior del apartado 3.
+
+### Resultado de la auditoría
+
+**Clasificación:** corregir jurídicamente. Se conservan sin cambios los apartados 1 y 2. Se corrige el apartado 3 para que la limitación de responsabilidad no se presente como absoluta y recoja la excepción legal del artículo 81 del Decreto-Ley 88/2024.
+
+### Texto estatutario aprobado en auditoría
+
+**Artículo 3. Personalidad jurídica y responsabilidad patrimonial.**
+
+1. La sociedad adquiere personalidad jurídica propia desde su inscripción en el Registro Mercantil, de conformidad con la legislación vigente.
+
+2. La sociedad responde de sus obligaciones y deudas sociales con su patrimonio propio.
+
+3. El socio único y, en su caso, los demás socios no responden personalmente de las deudas sociales por su sola condición de socios, salvo en el supuesto excepcional previsto en el artículo 81 del Decreto-Ley 88/2024, cuando, en beneficio personal, utilicen la sociedad para la comisión de fraudes o hechos de los cuales se deriven daños y perjuicios a otros socios, a terceros o al Estado.
+
+### Fundamento y cautela de alcance
+
+La formulación preserva la regla general de los artículos 14 y 15 del Decreto-Ley 88/2024 y remite a la excepción del artículo 81. La excepción no se extiende a cualquier deuda, incumplimiento o conducta: su aplicación exige que concurran los presupuestos legales. La redacción no pretende ampliar ni restringir esos presupuestos ni sustituir la interpretación de la norma por los órganos competentes.
+
+**Aprobación:** contenido aprobado por el usuario. **Integración:** pendiente de fusión de este Pull Request.
