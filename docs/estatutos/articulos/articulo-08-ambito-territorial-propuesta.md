@@ -3,7 +3,7 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** I. Disposiciones Generales  
 **Artículo:** 8  
-**Estado:** Propuesta presentada al usuario; aprobación expresa pendiente.  
+**Estado:** Artículo aprobado expresamente por el usuario e integrado en `main` mediante el Pull Request #29.  
 **Issue:** #28  
 **Rama:** `articulo-08-ambito-territorial`  
 **Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
@@ -141,4 +141,4 @@ La puntuación expresa una evaluación interna del equipo redactor conforme al P
 
 Se recomienda la aprobación del texto propuesto. La cláusula reconoce un ámbito general de actuación nacional, evita limitar innecesariamente la expansión territorial de la sociedad y preserva expresamente los controles legales aplicables a establecimientos y operaciones fuera del país.
 
-**Estado final de esta ficha:** propuesta sometida a decisión del usuario. No aprobada hasta manifestación expresa. No integrada en `main` ni fusionada.
+**Estado final de esta ficha:** artículo aprobado expresamente por el usuario e integrado en `main` mediante el Pull Request #29, fusionado mediante squash.\n\n**Commit de integración:** `3bbf86efdef597fa38367b390719be748b92f348`.\n\nEl texto estatutario limpio y el presente expediente técnico forman parte de la versión integrada en `main`.
