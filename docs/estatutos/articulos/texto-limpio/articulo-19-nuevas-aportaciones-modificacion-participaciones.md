@@ -1,0 +1,13 @@
+**Artículo 19. Nuevas aportaciones y modificación de las participaciones.**
+
+1. Las nuevas aportaciones dinerarias o no dinerarias que se destinen a integrar el capital social solo podrán realizarse en ejecución de un acuerdo de aumento del capital social adoptado conforme a la legislación vigente y al artículo 17 de estos Estatutos.
+
+2. El acuerdo de aumento determinará, según la modalidad aprobada, las aportaciones que deban realizarse, la identidad de quienes las efectúen, las participaciones sociales que se creen o el incremento del valor nominal de las existentes, así como las condiciones y el plazo de ejecución. La modificación de las participaciones respetará su indivisibilidad, los derechos de los socios y las demás exigencias legales y estatutarias.
+
+3. Ningún socio estará obligado a efectuar nuevas aportaciones ni a suscribir participaciones adicionales por el solo hecho de acordarse un aumento del capital social, sin perjuicio de las obligaciones que haya asumido válidamente y de los derechos y reglas aplicables a la operación. Cuando el aumento se realice mediante el incremento del valor nominal de las participaciones existentes, se requerirá el consentimiento de todos los socios, conforme al artículo 17 de estos Estatutos.
+
+4. La entrega de dinero, bienes o derechos a la sociedad no modificará por sí misma la cifra del capital social, el número o valor nominal de las participaciones, su titularidad ni la proporción que corresponda a cada socio. Tales modificaciones producirán los efectos societarios correspondientes una vez ejecutado el aumento, formalizados los actos exigibles e inscrita la operación en el Registro Mercantil, de conformidad con la legislación vigente.
+
+5. Las entregas de dinero, bienes o derechos que no se hayan acordado y formalizado como aportaciones al capital social no conferirán por sí mismas la condición de socio ni atribuirán participaciones sociales. Su naturaleza y efectos se determinarán conforme al título jurídico que las sustente y a la legislación aplicable.
+
+6. Ejecutada e inscrita la modificación del capital social y de las participaciones, el órgano de Administración actualizará el Libro Registro de Socios y la documentación societaria correspondiente, con identificación de los titulares, el número, el valor nominal y la numeración de las participaciones que correspondan, conforme a la legislación vigente y a estos Estatutos.
