@@ -36,6 +36,28 @@ d) La modificación de disposiciones existentes.
 e) La armonización de los Estatutos con cambios legislativos.  
 f) La auditoría jurídica y documental integral del texto.
 
+### 2.1. Delimitación de tareas propias y actuaciones de terceros
+
+El trabajo del proyecto se limita a la investigación jurídica documental, el análisis normativo, el diseño y la redacción de los Estatutos Sociales, así como a su revisión técnica y de coherencia. **No comprende ejecutar, contratar, gestionar ni realizar trámites o comprobaciones operativas que correspondan a terceros, entidades especializadas, organismos públicos, autoridades administrativas, notarías, registros u otras instituciones.**
+
+En particular, no corresponde al equipo redactor:
+- solicitar búsquedas, informes, certificaciones, reservas o autorizaciones ante registros u organismos;
+- presentar solicitudes de marcas, nombres comerciales u otros derechos de propiedad industrial ante la OCPI;
+- efectuar consultas institucionales, pedir criterios administrativos particulares o gestionar respuestas oficiales;
+- realizar trámites notariales, registrales, bancarios, tributarios, laborales, municipales o de cualquier otra naturaleza;
+- obtener documentos, licencias, permisos, constancias o certificaciones que deban emitir terceros.
+
+Cuando una cuestión dependa de una actuación externa, el equipo redactor deberá:
+1. identificar con precisión la exigencia normativa y la entidad o profesional que, según la información disponible, resulta competente;
+2. explicar qué documento, decisión o comprobación externa podría ser necesaria y por qué;
+3. distinguir lo que puede concluirse jurídicamente a partir de normas y fuentes documentales de aquello que solo puede confirmar la autoridad o el tercero competente;
+4. registrar la actuación como **pendiente de gestión por el interesado o por el tercero competente**, sin asumirla como tarea propia;
+5. redactar el artículo con el alcance jurídicamente sustentable y señalar la reserva externa solo cuando sea material para su validez o eficacia.
+
+La falta de una certificación o respuesta externa no obliga por sí sola a paralizar toda la investigación ni la redacción. Solo impedirá cerrar una conclusión cuando el contenido jurídico dependa necesariamente de ese acto o dato. En tal caso, se delimitará la incertidumbre y se indicará quién debe resolverla, sin ejecutar la gestión.
+
+Esta delimitación no autoriza a presentar como comprobado un hecho que no lo esté, ni a garantizar que un organismo aceptará una denominación, documento o trámite. Tampoco elimina la obligación de estudiar la legislación publicada y disponible: la investigación normativa documental sí forma parte del trabajo propio.
+
 ### 3. Supremacía normativa
 
 Ninguna disposición estatutaria podrá contradecir la Constitución de la República de Cuba ni las normas jurídicas de superior jerarquía que resulten aplicables. Los Estatutos se interpretarán y aplicarán conforme al ordenamiento jurídico cubano vigente.
