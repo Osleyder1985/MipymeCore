@@ -197,8 +197,8 @@ El apartado 7 integra el mandato del artículo 31.5 —inscripción del acuerdo 
 
 - **Aprobación expresa del usuario:** pendiente.
 - **Issue:** [#48](https://github.com/Osleyder1985/MipymeCore/issues/48).
-- **Pull Request:** pendiente de creación.
-- **Integración en `main`:** pendiente.
+- **Pull Request:** [#48](https://github.com/Osleyder1985/MipymeCore/pull/48), abierto y pendiente de aprobación expresa.
+- **Integración en `main`:** pendiente; el PR #48 no se ha fusionado.
 - **Autorización de fusión:** no otorgada.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
