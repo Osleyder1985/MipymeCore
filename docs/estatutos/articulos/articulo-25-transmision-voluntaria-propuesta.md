@@ -6,11 +6,15 @@
 - **Capítulo:** III. Régimen jurídico de los socios.
 - **Artículo:** 25.
 - **Issue:** [#63](https://github.com/Osleyder1985/MipymeCore/issues/63).
-- **Rama:** `articulo-25-transmision-voluntaria`.
-- **Estado:** Propuesta técnica elaborada y sometida a aprobación expresa del usuario.
+- **Rama de elaboración:** `articulo-25-transmision-voluntaria`.
+- **Estado:** Texto estatutario aprobado por el usuario e integrado en `main`.
+- **Pull Request de integración:** [#63](https://github.com/Osleyder1985/MipymeCore/pull/63), fusionado mediante squash.
+- **Commit de integración:** `f8a42487521515a7f4f2e6931d400136ac5f4fbb`.
 - **Texto estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-25-transmision-voluntaria.md`.
+- **Expediente técnico:** este documento.
 - **Metodología:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3, vigente.
 - **Estructura:** Estructura Maestra de los Estatutos Sociales v2.2 armonizada.
+- **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
 ## 2. Objeto y delimitación
 
@@ -103,7 +107,6 @@ La transmisión voluntaria se mantiene separada de la transmisión por fallecimi
 
 4. La cesión de participaciones sociales se formalizará ante notario público y se inscribirá en el Registro Mercantil, en todos los casos y de conformidad con la legislación vigente. La transmisión que no se ajuste a la ley o a estos Estatutos no producirá efectos frente a la sociedad. Practicada la inscripción, el órgano de Administración actualizará el Libro Registro de Socios conforme al artículo 14.
 
-
 ## 7. Coherencia sistemática
 
 - **Artículo 14:** titularidad y Libro Registro de Socios.
@@ -186,11 +189,12 @@ Se remiten las restricciones al artículo 26 y el ejercicio de adquisición pref
 
 ## 13. Control de aprobación e integración
 
-- **Aprobación expresa del usuario:** pendiente.
-- **Autorización de fusión:** pendiente; no concedida por la creación de este Issue o PR.
-- **Issue:** [#63](https://github.com/Osleyder1985/MipymeCore/issues/63).
-- **Pull Request:** pendiente de creación.
-- **Integración en `main`:** no realizada.
-- **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
+- **Aprobación expresa del usuario:** otorgada.
+- **Autorización de fusión del PR #63:** otorgada expresamente por el usuario.
+- **Issue de elaboración:** [#63](https://github.com/Osleyder1985/MipymeCore/issues/63).
+- **Pull Request de integración:** [#63](https://github.com/Osleyder1985/MipymeCore/pull/63), cerrado y fusionado mediante squash.
+- **Commit de integración:** `f8a42487521515a7f4f2e6931d400136ac5f4fbb`.
+- **Integración en `main`:** realizada y verificada.
+- **Revisión formal independiente:** no consta; las comprobaciones documentadas fueron internas.
 
-El texto estatutario y el expediente técnico se presentan para revisión. No se realizará la fusión hasta contar con la aprobación expresa del usuario y su autorización expresa para fusionar.
+La presente corrección documental actualiza únicamente el estado de aprobación e integración. No modifica el texto estatutario aprobado ni supone una nueva aprobación de su contenido.
