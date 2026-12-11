@@ -1,7 +1,7 @@
 # Protocolo Técnico de Redacción y Validación Estatutaria
 ## Versión 2.3
 
-**Estado:** Propuesta de actualización metodológica para revisión y aprobación expresa; no incorporada todavía a `main`. La versión 2.2 continúa siendo la metodología vigente hasta la aprobación y fusión de esta propuesta.  
+**Estado:** Versión aprobada e incorporada a `main` mediante el Pull Request #15. La versión 2.3 constituye la metodología vigente del proyecto. La versión 2.2 se conserva como antecedente documental.  
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba  
 **Repositorio:** MipymeCore  
 **Versión:** 2.3
@@ -839,7 +839,7 @@ Se aplicará un sistema de control documental para evitar que se pierdan decisio
 | 2.0 | Arquitectura de 12 módulos, ficha técnica, evaluación sobre 100 puntos y auditoría integral. |
 | 2.1 | Control reforzado de fuentes, vigencia, conflictos normativos, incertidumbres y auditoría independiente. |
 | 2.2 (aprobada) | Investigación reproducible, control de cambios legislativos, dependencias entre artículos y riesgos acumulados. |
-| 2.3 (propuesta) | Exclusividad normativa, separación entre texto estatutario y expediente técnico, lista obligatoria de diez criterios, causas de devolución, condiciones de validación y aprobación e integración controladas. |
+| 2.3 (aprobada y fusionada) | Exclusividad normativa, separación entre texto estatutario y expediente técnico, lista obligatoria de diez criterios, causas de devolución, condiciones de validación y aprobación e integración controladas. |
 
 Cada artículo tendrá su propio historial de revisión.
 
@@ -891,11 +891,9 @@ Todo el trabajo deberá respetar los siguientes principios:
 
 ## X. Disposición de aplicación
 
-La versión 2.2 fue aprobada e incorporada a `main` mediante el Pull Request #8 y constituye la metodología vigente hasta que una versión posterior sea aprobada y fusionada. La versión 2.1 se conserva como antecedente documental.
+La versión 2.2 fue aprobada e incorporada a `main` mediante el Pull Request #8. Posteriormente, la **Versión 2.3** fue aprobada expresamente por el usuario e incorporada a `main` mediante el Pull Request #15, fusionado el 11 de diciembre de 2026 (commit `69c33a9a405ed3f1c129560a817e0ec4b3ea683e`). En consecuencia, la versión 2.3 constituye la metodología vigente del proyecto y la versión 2.2 se conserva íntegra como antecedente documental.
 
-La presente **Versión 2.3** constituye una propuesta de actualización metodológica. No sustituye a la versión 2.2 ni adquiere vigencia dentro del proyecto por su sola elaboración, presentación o apertura de un Pull Request. Su entrada en vigor documental requerirá aprobación expresa del usuario y posterior autorización de fusión.
-
-Una vez aprobada y fusionada, la versión 2.3 sustituirá metodológicamente a la versión 2.2, que se conservará íntegra como antecedente documental. Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse.
+Toda modificación posterior deberá justificarse, evaluarse y aprobarse antes de incorporarse.
 
 La aprobación del Protocolo no implica la aprobación anticipada de los artículos estatutarios elaborados mediante su aplicación.
 
@@ -907,7 +905,7 @@ La aprobación del Protocolo no implica la aprobación anticipada de los artícu
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
 | Versión | 2.3 |
-| Estado | Propuesta pendiente de aprobación expresa y fusión; la versión 2.2 continúa vigente |
+| Estado | Aprobada y fusionada en `main` mediante PR #15; versión vigente del proyecto |
 | Módulos jurídicos | 12 |
 | Instrumento de evaluación | Matriz de 100 puntos y lista obligatoria de diez criterios de técnica estatutaria |
 | Método de trabajo | Artículo por artículo |
@@ -918,7 +916,7 @@ La aprobación del Protocolo no implica la aprobación anticipada de los artícu
 
 ---
 
-*Nota de alcance: esta versión 2.3 se presenta como propuesta de actualización y no sustituye a la versión 2.2 mientras no sea aprobada y fusionada. Establece una metodología de trabajo; no constituye por sí misma un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
+*Nota de alcance: la versión 2.3 es la metodología vigente del proyecto, aprobada e incorporada a `main` mediante el PR #15. Establece una metodología de trabajo; no constituye por sí misma un dictamen sobre la vigencia de normas cubanas concretas ni una certificación de conformidad notarial, registral o administrativa. La verificación normativa deberá realizarse para cada artículo al momento de su elaboración.*
 
 
 ---
