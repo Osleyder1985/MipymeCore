@@ -6,7 +6,9 @@
 - **Capítulo:** II. Capital social y participaciones sociales.
 - **Denominación:** División del capital en participaciones.
 - **Issue:** [#38](https://github.com/Osleyder1985/MipymeCore/issues/38).
-- **Estado:** Propuesta técnica presentada al usuario; aprobación expresa pendiente.
+- **Estado:** Aprobado expresamente por el usuario e integrado en la rama `main` mediante el PR #38.
+- **PR de integración:** [#38](https://github.com/Osleyder1985/MipymeCore/pull/38) (fusionado y cerrado).
+- **Commit de integración:** `743eb108ec41df125f00b56867f640ec9a0c2258`.
 - **Texto estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-12-division-capital-participaciones.md`.
 - **Metodología:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3, vigente.
 
