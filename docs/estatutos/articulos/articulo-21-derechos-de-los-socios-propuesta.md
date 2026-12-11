@@ -193,11 +193,10 @@ El socio único es titular de la totalidad de los derechos inherentes a sus part
 
 ## 12. Control de aprobación e integración
 
-- **Aprobación expresa del usuario:** pendiente.
-- **Issue:** [#53](https://github.com/Osleyder1985/MipymeCore/issues/53).
-- **Pull Request:** [#53](https://github.com/Osleyder1985/MipymeCore/pull/53), abierto.
-- **Integración en `main`:** no realizada.
-- **Autorización de fusión:** no otorgada.
+- **Aprobación expresa del usuario:** aprobada.
+- **Autorización expresa de fusión:** otorgada por el usuario.
+- **Pull Request:** [#53](https://github.com/Osleyder1985/MipymeCore/pull/53).
+- **Integración en `main`:** autorizada; fusión *squash* ejecutada.
 - **Revisión formal independiente:** no consta; las comprobaciones descritas son internas.
 
-La propuesta se encuentra sometida a consideración del usuario. La aprobación del texto y la autorización para fusionar el Pull Request son decisiones separadas. No se realizará la fusión sin autorización expresa.
+El usuario aprobó expresamente el texto estatutario y autorizó su integración en `main`. La autorización se ejecutó mediante fusión *squash* del Pull Request #53.
