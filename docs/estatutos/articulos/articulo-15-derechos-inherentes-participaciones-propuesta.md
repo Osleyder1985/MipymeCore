@@ -7,7 +7,7 @@
 - **Artículo:** 15.
 - **Issue:** [#43](https://github.com/Osleyder1985/MipymeCore/issues/43).
 - **Rama:** `articulo-15-derechos-participaciones`.
-- **Estado:** Texto aprobado expresamente por el usuario; pendiente de integración mediante el Pull Request correspondiente.
+- **Estado:** Texto aprobado expresamente por el usuario e integrado en `main` mediante el Pull Request #43.
 - **Texto estatutario limpio:** `docs/estatutos/articulos/texto-limpio/articulo-15-derechos-inherentes-participaciones.md`.
 - **Metodología:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3.
 - **Estructura:** Estructura Maestra v2.2 armonizada.
@@ -151,6 +151,7 @@ Al redactar los artículos posteriores deberán comprobarse las remisiones y evi
 
 - **Aprobación del usuario:** otorgada expresamente mediante el mensaje «aprobado y fusiona».
 - **Issue:** #43.
-- **Pull Request:** se registra en el historial del repositorio al abrirse.
-- **Integración:** pendiente de la fusión autorizada y de la comprobación posterior en `main`.
+- **Pull Request:** [#43](https://github.com/Osleyder1985/MipymeCore/pull/43), fusionado mediante squash.
+- **Commit de integración:** `056f26b74ec49baf01e41e7eb30dd3eea6a6082a`.
+- **Integración:** verificada en `main`; el texto limpio coincide con la versión aprobada.
 - **Revisión formal independiente:** no consta una revisión externa independiente; la validación descrita es técnica e interna.
