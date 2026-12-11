@@ -1,0 +1,129 @@
+# EXPEDIENTE TÉCNICO — ARTÍCULO 9. EJERCICIO SOCIAL Y FECHA DE CIERRE
+
+**Sociedad:** JABEZ S.U.R.L.  
+**Capítulo:** I. Disposiciones Generales  
+**Artículo:** 9  
+**Estado:** Propuesta presentada al usuario; aprobación expresa pendiente.  
+**Issue:** #31  
+**Rama:** `articulo-09-ejercicio-social`  
+**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
+**Documento rector:** Estructura Maestra v2.2 armonizada.
+
+## 1. Objeto y función
+
+Fijar el período ordinario del ejercicio social y su fecha de cierre, así como establecer la regla aplicable al primer ejercicio cuando la sociedad se inscriba en el Registro Mercantil durante el transcurso del año natural.
+
+## 2. Datos de partida y decisión de diseño
+
+La sociedad iniciará sus operaciones a partir de su inscripción registral, conforme al Artículo 7 aprobado. Se propone que los ejercicios sociales coincidan con el año natural y cierren el 31 de diciembre.
+
+Para evitar que el primer ejercicio se entienda iniciado antes de la existencia jurídica de la sociedad, se propone que el primer período comience en la fecha de inscripción registral y concluya el 31 de diciembre de ese mismo año. Los ejercicios posteriores abarcarán del 1 de enero al 31 de diciembre.
+
+Esta configuración armoniza la fecha estatutaria de cierre con la regla general del año fiscal prevista en la legislación tributaria. La regulación del primer período no pretende alterar las reglas especiales de devengo, determinación, declaración o pago de tributos.
+
+## 3. Fundamento normativo identificado
+
+### 3.1. Decreto-Ley 88/2024, texto anotado y concordado, GOC-2026-496-ES12
+
+- **Artículo 33.1, inciso e):** exige que los Estatutos Sociales consignen la fecha de cierre del ejercicio social. Esta redacción corresponde al texto modificado por el Decreto-Ley 133/2026.
+- **Artículo 71.1, inciso a):** establece que la Junta General de Socios ordinaria se reúne necesariamente dentro de los seis primeros meses de cada ejercicio para, en su caso, aprobar la gestión social, las cuentas del ejercicio anterior y resolver sobre la aplicación del resultado.
+
+### 3.2. Decreto-Ley 133/2026, GOC-2026-475-O71
+
+- **Artículo 2:** modifica, entre otros, el artículo 33 del Decreto-Ley 88/2024.
+- La modificación del artículo 33 incorpora expresamente el inicio de operaciones y la fecha de cierre del ejercicio social entre los extremos estatutarios. El texto concordado vigente se consulta en GOC-2026-496-ES12.
+
+### 3.3. Ley 113/2012, del Sistema Tributario, texto concordado, GOC-2026-19-ES1
+
+- **Artículo 5, inciso b):** define el año fiscal como el período de doce meses que coincide con el año natural, de enero a diciembre, salvo las excepciones previstas en la propia Ley o en sus normas complementarias. También establece una regla específica para el primer año fiscal, cuyo cómputo comienza desde la fecha en que el contribuyente incurre en el hecho imponible y finaliza cuando cese la ocurrencia de este.
+
+La regla tributaria del primer año fiscal no debe confundirse automáticamente con la determinación del primer ejercicio social. Son categorías relacionadas, pero con funciones jurídicas distintas. La cláusula estatutaria fija el período social y no modifica los supuestos de inicio y terminación del período fiscal previstos legalmente.
+
+## 4. Interpretación jurídica
+
+1. El Decreto-Ley 88/2024 exige que los Estatutos consignen una fecha concreta de cierre del ejercicio social.
+2. La fecha 31 de diciembre permite que los ejercicios sociales sucesivos coincidan con el año natural, que constituye la regla general del año fiscal conforme al artículo 5, inciso b), de la Ley 113.
+3. El primer ejercicio social puede ser inferior a doce meses si la sociedad se inscribe después del 1 de enero. Su inicio se fija en la fecha de inscripción, en coherencia con el Artículo 7 y con la adquisición de personalidad jurídica.
+4. La regla estatutaria del primer ejercicio no altera el momento en que se produce cada hecho imponible ni las reglas especiales de cómputo tributario.
+5. El cierre del ejercicio no equivale a la aprobación automática de las cuentas, a la distribución de utilidades ni a la liberación de responsabilidades. Esas materias se someten a la legislación y a las disposiciones estatutarias correspondientes.
+6. El artículo 71.1, inciso a), del Decreto-Ley 88/2024 vincula el ejercicio anual con la reunión ordinaria para examinar, entre otros asuntos, la gestión y las cuentas del ejercicio anterior dentro de los seis primeros meses del ejercicio siguiente.
+
+## 5. Texto estatutario propuesto
+
+**Artículo 9. Ejercicio social y fecha de cierre.**
+
+1. El ejercicio social de la sociedad coincidirá con el año natural y cerrará el treinta y uno (31) de diciembre de cada año.
+
+2. El primer ejercicio social comenzará en la fecha de inscripción de la sociedad en el Registro Mercantil y concluirá el treinta y uno (31) de diciembre del mismo año.
+
+## 6. Análisis de legalidad y alcance
+
+**Resultado provisional:** la propuesta satisface la exigencia de establecer una fecha de cierre concreta y adopta como regla el 31 de diciembre, en correspondencia con el año natural previsto como regla general en la legislación tributaria.
+
+La previsión del primer ejercicio social desde la inscripción registral evita atribuir a la sociedad un período social anterior a su existencia jurídica. No obstante, la determinación del período fiscal y de las obligaciones tributarias debe efectuarse conforme a la Ley 113 y sus normas complementarias, atendiendo a los hechos imponibles y a las reglas específicas que correspondan.
+
+## 7. Riesgos y tratamiento
+
+| Riesgo | Nivel | Tratamiento |
+|---|---|---|
+| Omitir la fecha de cierre exigida estatutariamente | Alto | Fijar expresamente el 31 de diciembre. |
+| Confundir ejercicio social y año fiscal | Alto | Diferenciar ambos conceptos en el expediente y no alterar reglas tributarias. |
+| Atribuir al primer ejercicio un período anterior a la inscripción | Medio | Fijar su inicio en la fecha de inscripción registral. |
+| Interpretar el cierre como aprobación de cuentas o reparto de utilidades | Alto | No atribuir esos efectos al cierre; se rigen por sus normas propias. |
+| Duplicar la regla de inicio de operaciones del Artículo 7 | Medio | Remitir al momento de inscripción solo para delimitar el primer ejercicio. |
+| Introducir un régimen de reuniones o competencias de órganos en este artículo | Medio | Mantenerlo fuera del texto y desarrollarlo en los capítulos correspondientes. |
+
+## 8. Coherencia con la estructura estatutaria
+
+- **Artículo 7. Inicio de las operaciones:** establece que la sociedad inicia operaciones desde su inscripción registral. El Artículo 9 utiliza esa misma fecha únicamente para determinar el comienzo del primer ejercicio social.
+- **Artículo 8. Ámbito territorial:** no existe relación material que requiera modificación.
+- **Artículo 5. Objeto social:** permanece reservado para el final y no se altera.
+- **Capítulos sobre órganos sociales y contabilidad:** deberán regular la aprobación de cuentas, la evaluación de la gestión, la aplicación del resultado y los deberes de administración, sin contradecir la fecha de cierre aquí fijada.
+
+## 9. Revisión crítica diferenciada
+
+### 9.1. Revisión de legalidad
+
+La fecha de cierre del 31 de diciembre cumple la exigencia del artículo 33.1, inciso e), del Decreto-Ley 88/2024. La coincidencia con el año natural es congruente con la definición general del año fiscal del artículo 5, inciso b), de la Ley 113, texto concordado.
+
+La regla del primer ejercicio social desde la inscripción es una solución estatutaria coherente con el Artículo 7. Debe preservarse la distinción con el primer año fiscal, cuyo cómputo se rige por la norma tributaria y los hechos imponibles.
+
+**Reserva:** antes de la escritura pública, cualquier modificación legislativa posterior o disposición tributaria especial que afecte el período de cierre o el primer período deberá comprobarse. Esta evaluación es interna y no constituye dictamen externo ni garantía de aceptación notarial o registral.
+
+### 9.2. Revisión de técnica estatutaria
+
+El artículo regula una materia única: ejercicio social y cierre. Sus dos apartados establecen la regla ordinaria y la regla del primer ejercicio, sin incorporar procedimientos contables ni reglas de aprobación de cuentas.
+
+### 9.3. Revisión funcional
+
+La fecha cierta permite organizar el cierre contable anual, la preparación de cuentas y la evaluación de la gestión. La regla del primer ejercicio evita períodos ficticios anteriores a la inscripción. La aprobación de cuentas y la aplicación del resultado permanecen sometidas a los órganos y procedimientos que se regulen en los capítulos posteriores.
+
+## 10. Evaluación conforme a los diez criterios del Protocolo v2.3
+
+| Criterio | Resultado | Observación |
+|---|---|---|
+| Carácter normativo | Cumple | Fija período y cierre de manera directa. |
+| Unidad temática | Cumple | Regula ejercicio social y fecha de cierre. |
+| Precisión jurídica | Cumple con reserva | Distingue ejercicio social y año fiscal. |
+| Concisión | Cumple | Dos apartados, sin reglas contables accesorias. |
+| Legalidad | Cumple con reserva | Se apoya en DL 88 y Ley 113 concordados. |
+| Coherencia sistemática | Cumple | Se armoniza con el Artículo 7 y evita invadir capítulos posteriores. |
+| Uniformidad terminológica | Cumple | Mantiene uso consistente de ejercicio social, primer ejercicio e inscripción registral. |
+| Aplicabilidad | Cumple | Fecha de cierre determinada y regla para el primer período. |
+| Adecuación societaria | Cumple | Funciona para S.U.R.L. y eventual pluralidad de socios. |
+| Separación documental | Cumple | Texto limpio separado del expediente técnico. |
+
+**Evaluación técnica interna:** 98/100.  
+La puntuación es una evaluación interna conforme al Protocolo v2.3; no constituye certificación oficial, revisión independiente externa ni garantía de aceptación notarial, registral o administrativa.
+
+## 11. Reservas y actuaciones externas
+
+1. La preparación, presentación y aprobación de estados financieros, declaraciones y pagos tributarios corresponde a la sociedad y a los profesionales o entidades que legalmente intervengan.
+2. El equipo redactor no realiza cierres contables, declaraciones tributarias ni gestiones ante la Administración Tributaria.
+3. Las obligaciones fiscales del primer período se determinarán conforme a la legislación tributaria vigente, sin que la cláusula estatutaria pueda alterarlas.
+
+## 12. Conclusión técnica
+
+Se recomienda aprobar la fecha de cierre del ejercicio social el 31 de diciembre de cada año, con un primer ejercicio que comienza en la fecha de inscripción registral y concluye el 31 de diciembre de ese mismo año. La solución satisface la exigencia estatutaria, facilita la organización anual de la sociedad y preserva la aplicación independiente de las reglas tributarias.
+
+**Estado final de esta ficha:** propuesta sometida a decisión del usuario. No aprobada hasta manifestación expresa. No integrada en `main` ni fusionada.
