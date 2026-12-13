@@ -69,3 +69,58 @@ No se propone todavía una redacción sustitutiva. Primero se completará el cot
 
 ## 8. Conclusión provisional
 Los hallazgos y actuaciones necesarias están identificados, pero la evidencia reunida no permite declarar el artículo técnicamente validado conforme a v2.4.6 ni asignarle puntuación. Esto no significa que el artículo sea inválido; significa que la auditoría no ha completado los controles exigidos.
+
+## 9. Cotejo normativo efectuado — domicilio social
+
+**Fecha de consulta:** 12 de diciembre de 2026.  
+**Fuentes:** Decreto-Ley 88/2024, texto anotado y concordado, GOC-2026-496-ES12; Decreto-Ley 133/2026, GOC-2026-475-O71.
+
+### 9.1. Contenido estatutario obligatorio
+
+El artículo 33.1 del Decreto-Ley 88/2024, en la redacción dada por el Decreto-Ley 133/2026, incluye expresamente el domicilio social entre los elementos que deben constar en los Estatutos. Por tanto, el apartado 1 del artículo 4 cumple la función estatutaria de identificar una dirección concreta y suficientemente detallada.
+
+### 9.2. Cambio de domicilio
+
+El artículo 21.1, según la modificación introducida por el Decreto-Ley 133/2026, dispone que el cambio de domicilio se solicita a través de la Plataforma de Actores Económicos y se certifica por la Dirección de Desarrollo Municipal.
+
+El artículo 21.2 regula además la apertura de establecimientos mercantiles: estos se certifican por la Dirección de Desarrollo Municipal del territorio donde se pretende abrirlos, se formalizan mediante escritura pública y se inscriben en el Registro Mercantil. Esa regla específica sobre establecimientos no debe trasladarse mecánicamente al cambio de domicilio como si ambos procedimientos fueran idénticos.
+
+### 9.3. Evaluación del texto
+
+El apartado 1 identifica el domicilio social y la jurisdicción territorial sin ambigüedad aparente.
+
+El apartado 2 distingue el domicilio social de los establecimientos mercantiles. La distinción es jurídicamente útil y coherente con el artículo 21, que regula por separado el cambio de domicilio y la apertura de establecimientos.
+
+El apartado 3 atribuye la decisión de cambio al socio único mientras exista un solo socio y a la Junta General cuando haya pluralidad. La estructura es coherente con el régimen general de socio único y Junta General, pero debe armonizarse con la regla del artículo 32.2 del Decreto-Ley 88/2024: las decisiones del socio único y los acuerdos de los socios se formalizan en escritura pública y se inscriben en el Registro Mercantil conforme a las disposiciones vigentes. También debe precisarse que el cambio se tramita a través de la Plataforma de Actores Económicos y se certifica por la Dirección de Desarrollo Municipal, según el artículo 21.1 vigente.
+
+### 9.4. Hechos relativos al inmueble
+
+La dirección consignada no acredita por sí sola titularidad, consentimiento del propietario, comodato, arrendamiento ni otro título de uso. El artículo estatutario debe limitarse a identificar el domicilio aprobado, sin afirmar hechos patrimoniales no documentados.
+
+La disposición adicional introducida en la Ley 65 por el Decreto-Ley 88/2024 sobre inmuebles del cónyuge o parientes hasta segundo grado se refiere a la obligación de solicitar el ejercicio de la actividad como arrendador en los supuestos que describe. No debe interpretarse como una transferencia automática de propiedad, un título de ocupación, ni una dispensa general de acreditar el derecho de uso o el consentimiento que proceda.
+
+### 9.5. Criterio técnico provisional
+
+**El artículo es correcto en su estructura, pero requiere una precisión procedimental en el apartado 3.** Debe incorporarse la referencia al trámite por la Plataforma de Actores Económicos y a la certificación de la Dirección de Desarrollo Municipal conforme al artículo 21.1, además de la formalización e inscripción que resulten legalmente exigibles. Debe evitarse confundir el procedimiento del cambio de domicilio con el procedimiento específico de apertura de establecimientos del artículo 21.2.
+
+No se propone todavía texto sustitutivo. La redacción final se armonizará con el artículo 32.2, la Ley del Notariado y el régimen registral, una vez cotejadas las disposiciones oficiales completas.
+
+### 9.6. Pruebas específicas
+
+| ID | Escenario | Control | Estado |
+|---|---|---|---|
+| A4-P01 | Constitución inicial | Estatutos contienen dirección del domicilio social | Cumple en el plano textual |
+| A4-P02 | Cambio de domicilio | Acuerdo societario conforme a socio único/Junta | Compatible; falta armonización procedimental |
+| A4-P03 | Solicitud de cambio | Trámite por Plataforma y certificación de DDM | Debe añadirse expresamente |
+| A4-P04 | Apertura de establecimiento | No confundir su procedimiento con cambio de domicilio | Diferencia identificada |
+| A4-P05 | Local propiedad de tercero | No presumir titularidad o título de uso | Control necesario; no acreditado en el texto |
+| A4-P06 | Domicilio en inmueble de familiar | Aplicar únicamente el alcance legal de la excepción | Requiere prueba documental del supuesto y del derecho de uso |
+| A4-P07 | Cambio inscrito | Coherencia entre Estatutos, escritura y Registro Mercantil | Pendiente de cotejo notarial/registral |
+
+### 9.7. Fuentes y límites
+
+- GOC-2026-496-ES12, Decreto-Ley 88/2024 anotado y concordado: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
+- GOC-2026-475-O71, Decreto-Ley 133/2026, modificación del artículo 21: https://cuba.vlex.com/vid/decreto-ley-no-133-1134294013
+- Reproducción del texto modificado de los artículos 21 y 33: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado
+
+**Limitación:** no se ha incorporado todavía al expediente el PDF oficial descargado directamente del portal de la Gaceta ni la comprobación visual de las páginas correspondientes. El cotejo notarial y registral completo permanece pendiente.
