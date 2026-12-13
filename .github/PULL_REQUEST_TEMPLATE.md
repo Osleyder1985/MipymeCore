@@ -1,0 +1,83 @@
+# Pull Request — Estatutos Sociales
+
+> **Regla de bloqueo:** este PR debe demostrar el cumplimiento del Protocolo Técnico de Redacción y Validación Estatutaria vigente en la rama base. Completar esta plantilla no sustituye el análisis jurídico, la ficha técnica ni las pruebas exigidas por el Protocolo.
+
+## 1. Identificación y alcance
+
+- Issue relacionado: #
+- Tipo: [ ] Creación de artículo  [ ] Modificación de artículo  [ ] Corrección documental
+- Capítulo y artículo:
+- Archivo del texto estatutario limpio:
+- Archivo de la ficha/expediente técnico:
+- Versión del artículo de partida (si es modificación):
+
+## 2. Protocolo aplicable
+
+- **Protocolo aplicado:** `2.4.6`
+- Ruta del documento canónico consultado: `docs/estatutos/protocolo-tecnico-redaccion-validacion-estatutaria-v2.4.5-propuesta.md`
+- Fecha de consulta:
+- Confirmación de que la versión indicada coincide con la vigente en la rama base: [ ] Sí
+
+## 3. Investigación normativa — Módulos 1 y 2
+
+- Normas oficiales examinadas (denominación, número/año y órgano emisor):
+- Gaceta Oficial (número, edición y fecha):
+- Artículos/apartados/incisos aplicables:
+- Modificaciones, complementos, derogaciones y disposiciones transitorias:
+- Fecha de corte de vigencia:
+- Enlaces/rutas a las fuentes oficiales y evidencia conservada:
+
+## 4. Diseño y análisis — Módulos 3 a 9
+
+- Naturaleza y clasificación jurídica de la regla:
+- Materia que corresponde regular estatutariamente:
+- Sujetos, derechos, obligaciones, competencias y límites:
+- Procedimiento, secuencia, plazos y efectos:
+- Riesgos jurídicos y lectura adversarial:
+- Artículos relacionados y coherencia transversal:
+- Situación actual, decisiones adoptadas, escenarios eventuales y condiciones habilitantes (regla 7.11):
+- Justificación de cada decisión de diseño y de cada frase normativa:
+
+## 5. Documentación obligatoria
+
+- [ ] Texto estatutario limpio, sin comentarios ni análisis.
+- [ ] Ficha técnica completa de los 18 componentes.
+- [ ] Fuentes oficiales y trazabilidad normativa documentadas.
+- [ ] Matriz individual de los diez criterios y puntuación justificada sobre 100.
+- [ ] Pruebas societarias del Módulo 10, con resultados y evidencias.
+- [ ] Coherencia con artículos relacionados y actualización de controles transversales.
+- [ ] Registro de defectos, correcciones y cuestiones internas, si corresponde.
+- [ ] Segunda pasada crítica documentada; si la realiza el mismo analista, no se denomina independiente.
+
+## 6. Validación técnica — Módulo 11
+
+- Puntuación individual: __/100 (mínimo 95/100).
+- Defectos críticos pendientes: 0.
+- Defectos mayores pendientes: 0.
+- Criterios 11.4 (diez criterios): resultado y evidencia:
+- Controles excluyentes, técnicos y sistémicos:
+- Pruebas no superadas: 0.
+- Incertidumbres jurídicas/documentales internas esenciales pendientes: 0.
+- Confirmación de que no se han convertido actuaciones reservadas a terceros en tareas, reservas o condiciones del equipo: [ ] Sí
+- Conclusión de validación técnica y responsable:
+
+## 7. Aprobación e integración — apartado 11.9
+
+- [ ] La validación técnica está documentada y no se confunde con la aprobación del socio fundador.
+- [ ] La aprobación expresa del socio fundador se encuentra documentada para esta versión identificada.
+- [ ] Existe autorización expresa y específica para integrar este cambio en el repositorio.
+- [ ] La integración efectiva se registrará únicamente después de la fusión autorizada.
+
+**Importante:** abrir, revisar, aprobar técnicamente o solicitar cambios en este PR no equivale a autorización para fusionarlo. La fusión requiere autorización expresa separada.
+
+## 8. Lista final del autor
+
+- [ ] He aplicado el Protocolo vigente completo, no solo esta plantilla.
+- [ ] No he inventado normas, citas, hechos, decisiones ni automatismos jurídicos.
+- [ ] No he alterado textos aprobados fuera del alcance identificado.
+- [ ] He actualizado la trazabilidad y conservado el historial.
+- [ ] He comprobado que el texto limpio coincide exactamente con el texto evaluado y aprobado.
+
+## 9. Resumen de cambios
+
+Describe de forma concreta qué cambia, por qué y qué archivos contienen el texto limpio y el expediente técnico.
