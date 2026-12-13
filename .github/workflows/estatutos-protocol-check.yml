@@ -6,8 +6,6 @@ on:
     paths:
       - "docs/estatutos/articulos/**"
       - "docs/estatutos/expedientes/**"
-      - ".github/PULL_REQUEST_TEMPLATE.md"
-      - ".github/workflows/estatutos-protocol-check.yml"
 
 permissions:
   contents: read
@@ -113,6 +111,12 @@ jobs:
             const score = scoreLine ? Number(scoreLine.split(":")[1].split("/")[0].trim()) : NaN;
             if (!Number.isFinite(score) || score < 95 || score > 100) {
               missingLines.push("puntuación individual mínima de 95/100");
+            }
+
+            for (const label of ["Defectos críticos pendientes", "Defectos mayores pendientes", "Pruebas no superadas", "Incertidumbres jurídicas/documentales internas esenciales pendientes"]) {
+              const line = body.split("\\n").find(item => item.startsWith("- " + label + ":"));
+              const value = line ? line.slice(line.indexOf(":") + 1).trim().replace(/\\.$/, "") : "";
+              if (value !== "0") missingLines.push(label + " debe ser 0 para validar");
             }
 
             if (missingLines.length || unchecked.length) {
