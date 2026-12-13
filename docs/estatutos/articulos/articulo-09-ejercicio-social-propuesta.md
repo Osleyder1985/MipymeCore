@@ -6,7 +6,7 @@
 **Estado:** Texto limpio aprobado expresamente por el usuario y existente en `main`; expediente técnico en proceso de armonización y validación conforme al Protocolo v2.4.3. Esta actualización documental no modifica el texto estatutario limpio.  
 **Issue:** #31  
 **Rama:** `articulo-09-ejercicio-social`  
-**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.4.3  
+**Protocolo de referencia para esta revisión:** Protocolo Técnico de Redacción y Validación Estatutaria v2.4.3; su estado formal de aprobación en el repositorio presenta una reserva documental que se identifica en el apartado 11.  
 **Documento rector:** Estructura Maestra v2.2 armonizada.
 
 ## 1. Objeto y función
@@ -125,7 +125,7 @@ Se examinaron especialmente los siguientes escenarios adversos:
 
 **Resultado de la segunda pasada:** no se detecta contradicción interna ni defecto sustantivo en los dos apartados del texto limpio del artículo 9. Se mantiene la reserva transversal A9-U04. La segunda pasada no suple una revisión independiente ni la calificación de autoridades competentes.
 
-## 10. Control técnico conforme al Protocolo v2.4.3
+## 10. Control técnico contrastado con los criterios del Protocolo v2.4.3
 
 | Criterio obligatorio del apartado 11.4 | Estado de comprobación | Evidencia disponible y límite |
 |---|---|---|
@@ -279,7 +279,7 @@ Las pruebas siguientes son comprobaciones documentales de escritorio realizadas 
 
 | ID | Cuestión | Resultado del cotejo | Actuación pendiente | Estado |
 |---|---|---|---|---|
-| A9-U01 | Identificación del fundamento del cierre en el DL 88/2024 concordado. | La referencia correcta es el artículo 33, inciso d), no «33.1, inciso e)». El inciso e) corresponde al domicilio social. El DL 133/2026, artículo 2, modificó el artículo 33 y el texto concordado GOC-2026-496-ES12 contiene la fecha de cierre en el inciso d). | Corregir todas las referencias internas de esta ficha; incorporar al repositorio el PDF de la edición concordada cuando esté disponible. | Cotejo jurídico cerrado; archivo del PDF pendiente |
+| A9-U01 | Identificación del fundamento del cierre en el DL 88/2024 concordado. | La referencia correcta es el artículo 33, inciso d), no «33.1, inciso e)». El inciso e) corresponde al domicilio social. El DL 133/2026, artículo 2, modificó el artículo 33 y el texto concordado GOC-2026-496-ES12 contiene la fecha de cierre en el inciso d). La ficha ya utiliza la cita correcta en sus fundamentos y análisis; la mención de la cita anterior se conserva únicamente para dejar trazabilidad de la corrección. | Incorporar al repositorio el PDF de la edición concordada cuando esté disponible. | Cotejo jurídico cerrado; archivo del PDF pendiente |
 | A9-U02 | Literalidad vigente del artículo 71.1.a) del DL 88/2024. | El artículo 2 del DL 133/2026 no incluye el artículo 71 entre los preceptos modificados. El texto original GOC-2024-440-O78 y la reproducción de GOC-2026-496-ES12 conservan la regla de reunión ordinaria dentro de los seis primeros meses de cada ejercicio. | Ninguna para la validación individual del artículo 9; volver a comprobar si se publica una modificación posterior. | Cerrada |
 | A9-U03 | Distinción entre ejercicio social y primer año fiscal. | La Ley 113/2012, artículo 5, inciso b), GOC-2026-19-ES1, define el año fiscal y establece una regla propia para su primer período. El artículo 9 no regula el año fiscal ni altera hechos imponibles. | Determinar los períodos y obligaciones concretos al aplicar la legislación tributaria al caso real; no es una modificación del artículo 9. | Cerrada para el alcance de este artículo; reserva fiscal general |
 | A9-U04 | Coherencia transversal con cuentas, contabilidad y aplicación de resultados. | La Estructura Maestra v2.2 prevé los artículos estatutarios 68 y 79–86 para rendición de cuentas, organización contable, estados financieros, reservas, resultados y aprobación de cuentas. Esos textos aún no están disponibles como artículos aprobados en el repositorio. | Contrastar el artículo 9 con esos artículos cuando se redacten y aprueben; repetir P-03, P-04 y P-07 si las disposiciones posteriores afectan el calendario. | Abierta |
@@ -307,6 +307,6 @@ La auditoría determinó que el artículo vigente era jurídicamente correcto y 
 
 No se incorporaron reglas tributarias, contables, de aprobación de cuentas ni de distribución de utilidades, por corresponder a otras disposiciones normativas o estatutarias.
 
-**Resultado de la auditoría:** la propuesta conserva el contenido jurídico necesario y mejora ligeramente la concisión. La evaluación técnica interna de 98/100 consignada en una versión anterior de esta ficha corresponde a una evaluación realizada conforme al Protocolo v2.3 y no se traslada automáticamente a la redacción simplificada ni acredita el cumplimiento del Protocolo v2.4.3. La validación técnica definitiva requiere aplicar íntegramente los doce módulos, los diez criterios, la matriz individual de 100 puntos y sus rúbricas, los controles excluyentes y la revisión crítica establecidos en el Protocolo v2.4.3. La puntuación no podrá asignarse sin evidencia.
+**Resultado de la auditoría:** la propuesta conserva el contenido jurídico necesario y mejora ligeramente la concisión. La evaluación técnica interna de 98/100 consignada en una versión anterior de esta ficha corresponde a una evaluación realizada conforme al Protocolo v2.3 y no se traslada automáticamente a la redacción simplificada ni acredita el cumplimiento de la versión 2.4.3. La matriz, las rúbricas y los controles de la versión 2.4.3 se han utilizado como estándar de contraste solicitado para esta revisión; sin embargo, el archivo de esa versión en `main` todavía declara que la versión 2.3 permanece vigente hasta que la 2.4.3 sea aprobada e integrada. Por ello, la evaluación técnica definitiva exige resolver primero esa discrepancia de estado documental, completar el contraste transversal y aplicar la versión metodológica formalmente vigente. La puntuación no se asigna sin evidencia.
 
 **Estado documental actualizado:** texto limpio aprobado expresamente por el usuario y localizado en `main`; esta rama contiene una revisión del expediente técnico y no modifica el texto limpio. El cotejo jurídico individual y las pruebas P-01 a P-06 están documentados; P-07 y la coherencia transversal con los artículos estatutarios 68 y 79–86 permanecen pendientes. La evaluación individual cuantitativa no se asigna. Además, el archivo del Protocolo v2.4.3 en `main` continúa declarando que la versión 2.3 es la vigente hasta la aprobación e integración de la 2.4.3; esa discrepancia documental no se resuelve en esta ficha. No se declara validación técnica definitiva ni aceptación notarial o registral.
