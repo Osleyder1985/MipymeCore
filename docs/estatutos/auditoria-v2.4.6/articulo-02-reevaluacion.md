@@ -69,3 +69,61 @@ No se propone todavía una redacción sustitutiva. Primero se completará el cot
 
 ## 8. Conclusión provisional
 Los hallazgos y actuaciones necesarias están identificados, pero la evidencia reunida no permite declarar el artículo técnicamente validado conforme a v2.4.6 ni asignarle puntuación. Esto no significa que el artículo sea inválido; significa que la auditoría no ha completado los controles exigidos.
+
+## 9. Cotejo normativo efectuado — naturaleza jurídica y régimen legal
+
+**Fecha de consulta:** 12 de diciembre de 2026.  
+**Fuentes:** Decreto-Ley 88/2024, texto anotado y concordado, GOC-2026-496-ES12; Decreto-Ley 133/2026, GOC-2026-475-O71.
+
+### 9.1. Norma directamente aplicable
+
+El artículo 5.1 del Decreto-Ley 88/2024 establece que estas sociedades se rigen por la Constitución, el propio Decreto-Ley, sus normas complementarias, sus Estatutos Sociales, sus reglamentos internos, los acuerdos de sus órganos de dirección, control y administración y las demás disposiciones normativas vigentes que les sean aplicables. El apartado 2 reconoce autonomía empresarial dentro del marco de la legislación vigente. El apartado 3 establece la responsabilidad patrimonial de la sociedad por las obligaciones que enumera y las demás derivadas del ordenamiento.
+
+El artículo 5 no aparece entre los preceptos que el artículo 2 del Decreto-Ley 133/2026 enumera como modificados. Por tanto, se mantiene como regla de referencia en la versión concordada de 2026.
+
+El artículo 14 del Decreto-Ley 88/2024 establece que las sociedades se constituyen como sociedades mercantiles que adoptan la forma de sociedad de responsabilidad limitada, mediante escritura pública e inscripción en el Registro Mercantil. El artículo 15.1 caracteriza esa sociedad por su personalidad jurídica propia, capital dividido en participaciones sociales y responsabilidad de los socios limitada en los términos legales; el apartado 2 permite que sea propiedad de uno o más socios. El artículo 16 distingue la indicación S.R.L. y S.U.R.L. según el caso.
+
+### 9.2. Evaluación del apartado 1
+
+La expresión «sociedad mercantil de propiedad privada» resulta congruente con la naturaleza privada declarada para JABEZ, siempre que se mantenga la correspondencia con la titularidad real y los requisitos legales de los socios.
+
+La expresión «constituida inicialmente bajo la forma de Sociedad Unipersonal de Responsabilidad Limitada (S.U.R.L.)» merece ajuste terminológico. El artículo 14 describe la forma societaria como sociedad de responsabilidad limitada; los artículos 15.2 y 16 contemplan la propiedad por uno o varios socios y la denominación unipersonal o pluripersonal según corresponda. Para evitar que el Estatuto presente S.U.R.L. como una forma societaria autónoma distinta de la S.R.L. regulada en el artículo 14, es más preciso describir a JABEZ como una sociedad mercantil de responsabilidad limitada, inicialmente de socio único, que emplea la denominación S.U.R.L. mientras mantenga esa condición.
+
+### 9.3. Evaluación del apartado 2
+
+La enumeración del apartado 2 no reproduce el orden ni toda la estructura del artículo 5.1. En particular:
+- conviene mantener la referencia expresa a las normas complementarias;
+- la subordinación de Estatutos, reglamentos y acuerdos a la Constitución, al Decreto-Ley y al resto del ordenamiento debe resultar inequívoca;
+- «órganos de dirección, control y administración» reproduce la terminología legal general, pero su aplicación debe armonizarse con los órganos realmente establecidos en los Estatutos y con la condición inicial de socio único;
+- el texto no debe sugerir que reglamentos internos o acuerdos societarios pueden desplazar normas imperativas.
+
+No es necesario convertir el artículo estatutario en una transcripción extensa del artículo 5.1. Sí debe conservar el contenido normativo esencial y la subordinación jerárquica.
+
+### 9.4. Criterio técnico provisional
+
+**Se recomienda corregir ambos apartados antes de validarlos.**
+
+En el apartado 1, sustituir la formulación «bajo la forma de Sociedad Unipersonal de Responsabilidad Limitada» por una fórmula que identifique la forma legal de sociedad mercantil de responsabilidad limitada y describa que, en su constitución, tiene un socio único y utiliza la indicación S.U.R.L.
+
+En el apartado 2, ordenar las fuentes conforme al artículo 5.1, conservar la autonomía empresarial dentro del marco legal y expresar que reglamentos y decisiones internas solo tienen eficacia dentro de las competencias atribuidas y sin contravenir normas de superior jerarquía.
+
+**No se formula todavía una redacción estatutaria sustitutiva**, porque debe contrastarse con el Artículo 1, las cláusulas sobre socio único/Junta General y los artículos relativos a órganos y administración.
+
+### 9.5. Pruebas específicas
+
+| ID | Escenario | Control | Estado |
+|---|---|---|---|
+| A2-P01 | Constitución con un socio | Descripción compatible con DL 88 arts. 14–16 | Requiere ajuste terminológico |
+| A2-P02 | Incorporación de nuevos socios | La regla debe seguir siendo aplicable sin contradicción | Pendiente de armonizar con arts. 1 y 57 |
+| A2-P03 | Reglamento interno contrario a norma imperativa | Prevalencia de la norma imperativa | Debe quedar expresa |
+| A2-P04 | Acuerdo de órgano sin competencia | No puede crear competencia por sí mismo | Pendiente de armonizar con capítulos de órganos |
+| A2-P05 | Ejercicio de autonomía empresarial | Autonomía dentro de legislación vigente | Contenido legal identificado; revisar precisión |
+| A2-P06 | Conflicto entre Estatutos y norma imperativa | Prevalencia del ordenamiento jurídico | Debe resultar inequívoca |
+
+### 9.6. Fuentes y límites
+
+- GOC-2026-496-ES12, Decreto-Ley 88/2024 anotado y concordado: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
+- GOC-2026-475-O71, Decreto-Ley 133/2026: https://cuba.vlex.com/vid/decreto-ley-no-133-1134294013
+- Texto extraído del artículo 5 y concordancia del DL 88/2024: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-88-de-2024-de-consejo-de-estado
+
+**Limitación:** no se ha incorporado todavía al expediente la copia PDF oficial descargada directamente del portal de la Gaceta ni la comprobación visual de las páginas correspondientes. La literalidad oficial y la matriz completa de trazabilidad quedan pendientes.
