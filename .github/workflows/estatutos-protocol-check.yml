@@ -54,12 +54,14 @@ jobs:
               return;
             }
 
-            const versionPrefix = "**Protocolo aplicado:** \`";
+            const tick = String.fromCharCode(96);
+            const versionPrefix = "**Protocolo aplicado:** " + tick;
             const declared = body.includes(versionPrefix)
-              ? body.split(versionPrefix)[1].split("\`")[0].trim()
+              ? body.split(versionPrefix)[1].split(tick)[0].trim()
               : "";
             if (declared !== version) {
-              core.setFailed(\`Versión incorrecta o ausente. El PR declara "\${declared || "ninguna"}"; la rama base identifica como vigente la versión \${version}.\`);
+              core.setFailed("Versión incorrecta o ausente. El PR declara \"" +
+                (declared || "ninguna") + "\"; la versión vigente detectada es " + version + ".");
               return;
             }
 
