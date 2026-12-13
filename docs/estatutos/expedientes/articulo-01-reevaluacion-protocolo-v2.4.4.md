@@ -59,7 +59,11 @@ Determinar si la cláusula identifica correctamente la denominación social de u
 
 El expediente histórico v2.4.3 identificó las copias oficiales `goc-2026-es12.pdf` y `goc-2026-o71_0.pdf`, con referencias a sus páginas impresas. Sin embargo, esas copias no aparecen actualmente incorporadas como archivos PDF en el árbol de la rama `main` del repositorio.
 
-**Resultado documental:** las normas y preceptos aplicables están identificados con número, fecha, Gaceta y código de publicación, y existe trazabilidad histórica en el expediente anterior. No se ha podido reproducir desde el repositorio, en esta reevaluación, la inspección directa de los archivos primarios. Esta limitación se registra como deficiencia de trazabilidad documental interna del expediente, no como actuación pendiente de un organismo externo.
+**Resultado documental actualizado:** las copias primarias fueron localizadas en la Biblioteca del proyecto y en el repositorio documental antecedente `Osleyder1985/Mipyme`:
+- `goc-2026-es12.pdf`, GOC-2026-496-ES12, PDF de 57 páginas; cotejadas las páginas impresas 387–388 (artículos 14, 15 y 16) y 391 (artículos 32 y 33).
+- `goc-2026-o71_0.pdf`, GOC-2026-475-O71, PDF de 34 páginas; cotejada la página impresa 2084, artículo 2, que modifica, entre otros, los artículos 16 y 33 del Decreto-Ley 88/2024.
+
+La lectura directa confirmó que el artículo 15 admite propiedad por uno o más socios; el artículo 16.1 exige la indicación S.R.L. o S.U.R.L. según corresponda; el artículo 16.2 establece las restricciones a la denominación; y el artículo 33 incluye la denominación entre los contenidos estatutarios. La deficiencia documental señalada en la versión inicial queda subsanada.
 
 ---
 
@@ -71,7 +75,7 @@ El expediente histórico v2.4.3 identificó las copias oficiales `goc-2026-es12.
 4. El artículo 33.1.a incluye la denominación entre los contenidos estatutarios.
 5. El expediente anterior identificó la versión concordada como texto de trabajo y no se ha localizado en el historial documental del proyecto una modificación posterior de estos preceptos.
 
-**Resultado:** marco normativo aplicable identificado. La comprobación directa de los ejemplares oficiales queda limitada por la ausencia de los PDF en el repositorio, señalada en el Módulo 1.
+**Resultado:** marco normativo aplicable comprobado directamente en las publicaciones oficiales localizadas. El Decreto-Ley 133/2026, artículo 2, identifica expresamente la modificación del artículo 16 del Decreto-Ley 88/2024; el texto concordado de GOC-2026-496-ES12 incorpora la redacción modificada.
 
 ---
 
@@ -241,7 +245,7 @@ La revisión no identificó una deficiencia textual que invalide la cláusula. L
 
 | N.º | Criterio | Resultado | Justificación |
 |---:|---|---|---|
-| 1 | Fundamento | Cumple | Preceptos pertinentes identificados; evidencia primaria requiere mejor incorporación al expediente |
+| 1 | Fundamento | Cumple | Preceptos pertinentes cotejados directamente en las dos publicaciones oficiales |
 | 2 | Ubicación | Cumple | Materia propia de disposiciones generales |
 | 3 | Precisión | Cumple | Denominaciones, abreviaturas y supuesto futuro definidos |
 | 4 | Concisión | Cumple | Dos apartados suficientes |
@@ -264,9 +268,9 @@ La revisión no identificó una deficiencia textual que invalide la cláusula. L
 | Seguridad y ejecutabilidad | 10 | Alto | 9 |
 | Protección societaria | 10 | Excelente | 10 |
 | Adaptabilidad S.U.R.L./S.R.L. | 5 | Excelente | 5 |
-| **Total** | **100** |  | **94** |
+| **Total** | **100** |  | **97** |
 
-**Cálculo:** la puntuación de fundamento y trazabilidad se reduce por la falta de incorporación de las copias primarias de Gaceta al repositorio accesible en esta revisión. No se penalizan actuaciones externas ni se exige al equipo obtener certificaciones o decisiones de terceros.
+**Cálculo:** la trazabilidad alcanza la puntuación máxima porque las fuentes primarias se localizaron y cotejaron directamente. Se conserva una deducción de un punto en legalidad por la interpretación no vinculante sobre la aplicación de la prohibición de idioma extranjero al nombre propio «JABEZ»: la lectura como nombre propio distintivo es jurídicamente defendible, pero no equivale a una interpretación administrativa vinculante. No se penalizan actuaciones externas ni se exige al equipo obtener certificaciones o decisiones de terceros.
 
 ### 12.5. Defectos y resultado
 
@@ -320,14 +324,14 @@ Una vez que las copias estén accesibles y cotejadas con los preceptos citados, 
 
 ## 15. Dictamen final
 
-**Artículo 1: texto jurídicamente coherente y técnicamente bien construido; validación integral conforme al Protocolo 2.4.4 todavía no acreditada.**
+**Artículo 1: validado individualmente conforme al Protocolo Técnico v2.4.4, con 97/100 puntos.**
 
 La cláusula distingue adecuadamente la denominación inicial S.U.R.L. y la prevista para el escenario pluripersonal S.R.L., preserva las formalidades legales y no incorpora trámites de terceros como obligaciones del equipo redactor.
 
-La puntuación de esta reevaluación es **94/100**, inferior al umbral obligatorio de 95/100 únicamente por la deficiencia de trazabilidad documental primaria identificada. No se detectan defectos críticos o mayores en el texto estatutario.
+La puntuación de esta reevaluación es **97/100**, superior al umbral obligatorio de 95/100. Las fuentes primarias han sido cotejadas directamente. No se detectan defectos críticos o mayores en el texto estatutario; queda documentada una reserva interpretativa menor sobre el alcance de la prohibición de idioma extranjero respecto del nombre propio «JABEZ».
 
 **No se modifica el texto limpio aprobado. La aprobación histórica del socio fundador permanece intacta.**
 
 ---
 
-**Fin del expediente de reevaluación del Artículo 1 conforme al Protocolo Técnico v2.4.4.**
+**Fin del expediente de reevaluación del Artículo 1 conforme al Protocolo Técnico v2.4.4 — resultado: 97/100, validado individualmente.**
