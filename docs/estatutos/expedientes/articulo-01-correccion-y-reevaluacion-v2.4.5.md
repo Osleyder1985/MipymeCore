@@ -3,8 +3,8 @@
 
 **Estado:** reevaluación jurídica y técnica concluida; texto corregido propuesto para aprobación del socio fundador.  
 **Artículo:** 1. Denominación social.  
-**Versión examinada:** segunda redacción correctiva, commit `bafd4a5ef3e4a11fffc6195c6522205cedfa118e`.  
-**Metodología:** Protocolo v2.4.5, integrado en `main) mediante PR #87.  
+**Versión examinada:** tercera redacción correctiva, actualizada tras la prueba de sustitución del socio único.  
+**Metodología:** Protocolo v2.4.5, integrado en `main` mediante PR #87.  
 **Alcance:** validación técnica interna del texto estatutario; no comprende calificaciones o decisiones reservadas a terceros.
 
 ---
@@ -25,7 +25,7 @@ La regulación estatutaria ya desarrollada en los artículos 23 y 24 es concorda
 
 1. La sociedad se denomina **«JABEZ, Sociedad Unipersonal de Responsabilidad Limitada»**, abreviadamente **«JABEZ S.U.R.L.»**.
 
-2. En caso de que, conforme a la legislación vigente y a estos Estatutos, se inscriba en el Registro Mercantil la incorporación de uno o más socios, la denominación social será **«JABEZ, Sociedad de Responsabilidad Limitada»**, abreviadamente **«JABEZ S.R.L.»**.
+2. En caso de que, una vez inscrita en el Registro Mercantil la incorporación de uno o más socios conforme a la legislación vigente y a estos Estatutos, la sociedad pase a tener más de un socio, su denominación social será **«JABEZ, Sociedad de Responsabilidad Limitada»**, abreviadamente **«JABEZ S.R.L.»**.
 
 ## 3. Fundamento jurídico y documental
 
@@ -60,10 +60,10 @@ La fuente de localización pública consultada reproduce el encabezado y la iden
 |---|---|
 | Situación actual | La sociedad se constituye inicialmente como S.U.R.L. y tiene un socio único. |
 | Decisión societaria existente | No se afirma que exista una decisión actual de incorporar nuevos socios. |
-| Escenario eventual | La incorporación de uno o más socios se expresa como posibilidad condicionada. |
+| Escenario eventual | La incorporación de uno o más socios se expresa como posibilidad condicionada, y la denominación plural depende de que la operación produzca efectivamente pluralidad. |
 | Condición habilitante | Cumplimiento de la legislación y de los Estatutos, adopción de la decisión societaria que corresponda y formalización de la operación. |
 | Efecto jurídico | La incorporación se hace efectiva con la inscripción registral de la escritura notarial, conforme al artículo 57.2 del Decreto-Ley 88/2024. |
-| Automatismo | No se afirma una transformación independiente ni una conversión automática. El cambio de denominación queda vinculado al supuesto jurídico de incorporación inscrita. |
+| Automatismo | No se afirma una transformación independiente ni una conversión automática. El cambio de denominación queda vinculado a la pluralidad efectiva que resulte de la incorporación inscrita, no a la mera entrada de una persona. |
 | Voluntad del fundador | Se conserva una posibilidad futura, sin convertirla en compromiso ni en hecho inevitable. |
 | Prueba adversarial | La expresión «En caso de que» comunica contingencia; el hecho desencadenante está objetivamente delimitado por la inscripción registral. |
 
@@ -79,7 +79,7 @@ Se elimina «resulte jurídicamente procedente la adopción del régimen de Soci
 
 ### 5.3. Determinación del momento jurídico relevante
 
-El apartado 2 no hace depender el cambio de denominación de una mera solicitud, negociación, acuerdo preliminar o intención de incorporar socios. Lo vincula a la inscripción en el Registro Mercantil de la incorporación, en correspondencia con el artículo 57.2 del Decreto-Ley 88/2024 y con el artículo 24.6 de estos Estatutos.
+El apartado 2 no hace depender el cambio de denominación de una mera solicitud, negociación, acuerdo preliminar o intención de incorporar socios. Exige la inscripción de la incorporación y que, como resultado de la operación, la sociedad tenga más de un socio. Así se evita que la sustitución del socio único por otra persona, mediante transmisión de la totalidad de las participaciones, active indebidamente la denominación plural. La eficacia de la incorporación se corresponde con el artículo 57.2 del Decreto-Ley 88/2024 y el artículo 24.6 de estos Estatutos.
 
 ### 5.4. Coherencia con los artículos 23 y 24
 
@@ -87,7 +87,7 @@ La cláusula no duplica las vías de incorporación ni regula un procedimiento d
 
 ### 5.5. Alcance de la denominación
 
-La denominación «JABEZ S.U.R.L.» identifica la configuración unipersonal inicial. La denominación «JABEZ S.R.L.» queda prevista para el supuesto en que se inscriba la incorporación de uno o más socios. No se afirma que la sociedad cambie de personalidad jurídica ni que la incorporación produzca una novación o transformación no contemplada en la norma.
+La denominación «JABEZ S.U.R.L.» identifica la configuración unipersonal inicial. La denominación «JABEZ S.R.L.» queda prevista únicamente para el supuesto en que, tras la inscripción de la incorporación, la sociedad tenga más de un socio. No se afirma que la sociedad cambie de personalidad jurídica ni que la incorporación produzca una novación o transformación no contemplada en la norma.
 
 ## 6. Aplicación de los doce módulos
 
@@ -118,15 +118,15 @@ La denominación «JABEZ S.U.R.L.» identifica la configuración unipersonal ini
 
 **5. Análisis jurídico:** la incorporación de socios se rige por el artículo 57; el artículo 48 regula las competencias del socio único; no se introduce un procedimiento autónomo de transformación. La admisibilidad registral de la denominación concreta no se atribuye al equipo redactor.
 
-**6. Diseño de la disposición:** sujetos: sociedad y, en el supuesto futuro, nuevos socios incorporados conforme a Derecho; contenido: denominación inicial y denominación condicionada; requisito: inscripción registral de la incorporación.
+**6. Diseño de la disposición:** sujetos: sociedad y, en el supuesto futuro, nuevos socios incorporados conforme a Derecho; contenido: denominación inicial y denominación condicionada; requisitos: inscripción registral de la incorporación y pluralidad efectiva de socios después de la operación.
 
 **7. Análisis de riesgos:** se eliminan la presuposición de un cambio futuro cierto, la atribución de una decisión no adoptada y la posible confusión con una transformación. Se conserva una reserva interpretativa menor sobre la calificación de «JABEZ» frente a la restricción legal relativa al uso de idioma extranjero; esta reserva no equivale a anticipar ni sustituir la calificación de la autoridad registral.
 
 **8. Texto estatutario propuesto:** el texto íntegro figura en el apartado 2 de este expediente y en el archivo limpio de la rama correctiva.
 
-**9. Control de coherencia:** cotejados los artículos 2, 17–19 y 23–29; especial relación con los artículos 23 y 24. No se detecta contradicción textual con esas disposiciones.
+**9. Control de coherencia:** cotejados los artículos 2, 17–19 y 23–29; especial relación con los artículos 23 y 24. No se detecta contradicción textual con esas disposiciones; se ha comprobado expresamente el supuesto de sustitución total del socio único.
 
-**10. Validación de efectos:** la cláusula no produce por sí sola la incorporación; esta depende de los actos y requisitos previstos legal y estatutariamente. El hecho desencadenante para la denominación plural es la inscripción de la incorporación.
+**10. Validación de efectos:** la cláusula no produce por sí sola la incorporación; esta depende de los actos y requisitos previstos legal y estatutariamente. El hecho desencadenante para la denominación plural es la situación resultante de la inscripción: que la sociedad tenga más de un socio.
 
 **11. Pruebas societarias:** funcionamiento unipersonal; incorporación por adquisición de participaciones; incorporación mediante suscripción de nuevas participaciones; momento anterior y posterior a la inscripción; lectura de la cláusula sin que se presuma que el escenario vaya a ocurrir.
 
@@ -136,7 +136,7 @@ La denominación «JABEZ S.U.R.L.» identifica la configuración unipersonal ini
 
 **14. Revisión crítica:** primera pasada jurídica y técnica; segunda pasada crítica realizada por el mismo analista y expresamente identificada como tal, no como revisión independiente. La segunda pasada detectó y corrigió la referencia innecesaria a la «adopción del régimen».
 
-**15. Separación documental:** texto limpio en `docs/estatutos/articulos/texto-limpio/articulo-01-denominacion-social.md); análisis, fuentes, pruebas y evaluación en este expediente.
+**15. Separación documental:** texto limpio en `docs/estatutos/articulos/texto-limpio/articulo-01-denominacion-social.md`; análisis, fuentes, pruebas y evaluación en este expediente.
 
 **16. Estado:** técnicamente validado y presentado al usuario, pendiente de aprobación expresa de esta versión. No se encuentra aprobado ni integrado.
 
@@ -165,13 +165,13 @@ La denominación «JABEZ S.U.R.L.» identifica la configuración unipersonal ini
 | P-01. Sociedad constituida con socio único | Superada: se utiliza la denominación S.U.R.L. |
 | P-02. No se adopta decisión de incorporar socios | Superada: la cláusula no obliga ni presupone incorporación. |
 | P-03. Se propone una incorporación, pero no se inscribe | Superada: no se activa el supuesto de denominación plural. |
-| P-04. Se inscribe la incorporación de un socio | Superada: se activa el supuesto previsto para la denominación S.R.L. |
-| P-05. Se inscribe la incorporación de varios socios | Superada: el texto cubre «uno o más socios». |
-| P-06. Incorporación por adquisición de participaciones existentes | Superada en relación con el hecho desencadenante; el procedimiento se regula en los artículos 23–25 y concordantes. |
-| P-07. Incorporación por suscripción de nuevas participaciones | Superada en relación con el hecho desencadenante; el procedimiento se regula en los artículos 17–19 y 23–24. |
-| P-08. Lectura adversarial: ¿presupone un futuro cierto? | No. |
-| P-09. Lectura adversarial: ¿afirma una transformación automática? | No. |
-| P-10. Lectura adversarial: ¿confunde acuerdo, formalización e inscripción? | No; el desencadenante es la inscripción de la incorporación. |
+| P-04. Se inscribe la incorporación de un socio adicional y el socio único conserva su participación | Superada: la sociedad pasa a tener más de un socio y se activa la denominación S.R.L. |
+| P-05. El socio único transmite todas sus participaciones y es sustituido por una sola persona | Superada: la sociedad sigue teniendo un único socio y no se activa la denominación S.R.L. |\n| P-06. Se inscribe la incorporación de varios socios y la sociedad queda con pluralidad | Superada: se activa la denominación S.R.L. |
+| P-07. Incorporación por adquisición de participaciones existentes | Superada en relación con el hecho desencadenante; el procedimiento se regula en los artículos 23–25 y concordantes. |
+| P-08. Incorporación por suscripción de nuevas participaciones | Superada en relación con el hecho desencadenante; el procedimiento se regula en los artículos 17–19 y 23–24. |
+| P-09. Lectura adversarial: ¿presupone un futuro cierto? | No. |
+| P-10. Lectura adversarial: ¿afirma una transformación automática? | No. |
+| P-11. Lectura adversarial: ¿confunde acuerdo, formalización e inscripción? | No; el desencadenante es la inscripción de la incorporación. |
 
 Las pruebas verifican el funcionamiento de la cláusula dentro de los escenarios examinados. No sustituyen las actuaciones que la legislación reserva a terceros ni constituyen garantía de inscripción.
 
@@ -187,7 +187,7 @@ Las pruebas verifican el funcionamiento de la cláusula dentro de los escenarios
 
 ## 11. Conclusión de la reevaluación
 
-La segunda redacción corrige los dos problemas detectados: no presenta la pluralidad como un hecho futuro cierto y no introduce una supuesta adopción o transformación autónoma del régimen societario. La denominación plural se vincula a la incorporación de uno o más socios inscrita en el Registro Mercantil, en correspondencia con el artículo 57 del Decreto-Ley 88/2024 y con el procedimiento de los artículos 23 y 24 de estos Estatutos.
+La tercera redacción corrige los problemas detectados: no presenta la pluralidad como un hecho futuro cierto, no introduce una supuesta adopción o transformación autónoma del régimen societario y no equipara toda incorporación con la aparición de pluralidad. La denominación S.R.L. solo se activa cuando, tras la inscripción de la incorporación, la sociedad tenga efectivamente más de un socio. La denominación plural se vincula a la incorporación inscrita que produzca efectivamente pluralidad de socios, en correspondencia con el artículo 57 del Decreto-Ley 88/2024 y con el procedimiento de los artículos 23 y 24 de estos Estatutos.
 
 **Resultado técnico individual: 97/100. Artículo técnicamente validado y listo para aprobación del socio fundador.**
 
