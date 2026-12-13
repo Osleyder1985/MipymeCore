@@ -20,14 +20,14 @@ El control de Issues compara la versión declarada con la vigente, pero no impid
 
 ## Protección de la rama principal
 
-Las plantillas y `CODEOWNERS` no activan por sí solos protección de rama ni convierten una revisión en requisito bloqueante. Para imponer protección en GitHub, el administrador del repositorio debe configurar en **Settings → Rules → Rulesets** (o Branch protection rules) reglas para `main`, incluyendo:
-- exigir Pull Request antes de fusionar;
-- exigir que el control `Cumplimiento formal del Protocolo` pase;
-- exigir revisión de responsable y aprobación requerida;
-- descartar aprobaciones obsoletas cuando haya nuevos commits;
-- impedir force-push y eliminación de `main`.
+El repositorio tiene activo el Ruleset **Protección obligatoria de main**, aplicado a la rama predeterminada. Su configuración efectiva:
+- exige Pull Request antes de fusionar;
+- exige que el control `Cumplimiento formal del Protocolo` pase;
+- establece cero aprobaciones obligatorias;
+- no exige revisión de Code Owners;
+- bloquea force-push y eliminación de la rama.
 
-La disponibilidad de revisión obligatoria de CODEOWNERS y de reglas de protección depende del plan, permisos y configuración del repositorio. Debe comprobarse en GitHub; estos archivos no afirman haber activado esas opciones.
+La revisión jurídica/técnica y las decisiones expresas del socio fundador siguen siendo obligatorias en el procedimiento interno, aunque no se configuren como aprobaciones obligatorias de GitHub.
 
 ## Regla de no automatismo
 
