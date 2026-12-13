@@ -6,9 +6,13 @@
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba.  
 **Repositorio de referencia:** MipymeCore.  
 **Versión:** 2.4.6.  
-**Versión anterior vigente:** 2.4.5.  
+**Versión anterior:** 2.4.5.  
 **Versión base de revisión:** 2.4.5.  
-**Estado de esta versión:** Propuesta de perfeccionamiento pendiente de revisión y aprobación expresa del socio fundador. No está integrada en `main` ni sustituye todavía la versión 2.4.5. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
+**Estado de esta versión:** Vigente e integrada en `main` mediante el Pull Request #89, fusionado el 13 de diciembre de 2026 (commit `645d29a723474579bdde1877e8ffe9556900cc94`). La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
+
+<!-- protocol_version: 2.4.6 -->
+<!-- protocol_status: vigente -->
+<!-- protocol_integrated_pr: 89 -->
 
 ---
 
@@ -1735,15 +1739,15 @@ La aprobación e integración del Protocolo no implica la aprobación anticipada
 
 ---
 
-# XI. CONTROL DOCUMENTAL DE LA VERSIÓN 2.4.5
+# XI. CONTROL DOCUMENTAL DE LA VERSIÓN 2.4.6
 
 | Campo | Valor |
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
 | Versión | 2.4.6 |
-| Versión vigente de referencia antes de esta propuesta | 2.4.5 |
+| Versión anterior | 2.4.5 |
 | Versión base de actualización | 2.4.5 |
-| Estado | Propuesta pendiente de aprobación; no integrada en `main` |
+| Estado | Vigente e integrada en `main` mediante PR #89 (commit `645d29a723474579bdde1877e8ffe9556900cc94`) |
 | Módulos | 12, sin modificaciones |
 | Ficha técnica | 18 componentes |
 | Instrumentos metodológicos | 4 |
@@ -1796,8 +1800,8 @@ Estas correcciones no alteran la arquitectura de doce módulos ni sustituyen la 
 
 ---
 
-**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, propuesta de versión 2.4.6.**  
-**Estado: pendiente de aprobación expresa e integración; la versión 2.4.5 continúa vigente en `main`.**
+**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, versión 2.4.6.**  
+**Estado: vigente e integrada en `main` mediante el Pull Request #89.**
 
 ## ANEXO DE CAMBIOS DE LA PROPUESTA 2.4.4
 
