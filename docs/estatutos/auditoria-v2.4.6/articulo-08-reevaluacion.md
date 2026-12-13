@@ -14,9 +14,10 @@
 
 ## 2. Marco normativo relevante
 - **DL 88/2024, art. 9, inciso g), según DL 133/2026:** reconoce la facultad de exportar e importar directamente, previa autorización del Ministerio de Comercio Exterior e Inversión Extranjera.
-- **DL 88/2024, art. 21, según modificación del DL 133/2026:** regula la solicitud y certificación del cambio de domicilio y apertura de establecimientos por la Plataforma de Actores Económicos y la Dirección de Desarrollo Municipal. El texto concordado debe diferenciar el cambio de domicilio de la apertura de establecimientos.
-- **Resolución 2/2026, art. 13:** dispone que la modificación del domicilio y la apertura de establecimientos mercantiles se solicitan a través de la plataforma y se aprueban por la Dirección de Desarrollo Municipal, con término de hasta diez días hábiles. La norma también diferencia ambos supuestos.
-- **Resolución 2/2026, art. 30.1 b) y apartado 2:** contempla el trámite de modificación del domicilio social y creación de nuevos establecimientos y el plazo de decisión correspondiente.
+- **DL 88/2024, art. 21, en el texto anotado y concordado GOC-2026-496-ES12:** debe leerse junto con el procedimiento de la Resolución 2/2026; no basta citarlo aisladamente para describir los pasos administrativos.
+- **Resolución 2/2026, art. 13 (GOC-2026-478-O71):** dispone expresamente que la modificación del domicilio y la apertura de establecimientos mercantiles se solicitan mediante la plataforma y se aprueban por la Dirección de Desarrollo Municipal, en un término de hasta diez días hábiles desde la recepción.
+- **Resolución 2/2026, art. 30.1 b) y apartado 2:** incluye entre los supuestos que requieren nueva autorización la modificación del domicilio social y la creación de nuevos establecimientos; el apartado 2 fija hasta diez días hábiles para emitir el documento de modificación o denegación.
+- **Resolución 2/2026, arts. 20–25:** describen el circuito notarial y registral de la constitución inicial. No deben extrapolarse automáticamente a toda modificación posterior de domicilio o apertura de establecimientos.
 - **Resolución 2/2026, arts. 6 y 7:** contempla autorizaciones específicas para actividades en zonas priorizadas para conservación y en el área de la Zona Especial de Desarrollo Mariel, cuando corresponda.
 
 ## 3. Hallazgos
@@ -26,7 +27,7 @@ La autorización estatutaria para actuar en todo el territorio nacional es compa
 ### 3.2 Establecimientos mercantiles
 El inciso 2 es demasiado comprimido al agrupar «solicitud, certificación, formalización e inscripción registral» como una secuencia uniforme. El procedimiento normativo distingue solicitud por plataforma y aprobación/certificación administrativa; la formalización e inscripción deben verificarse según la naturaleza del acto y el texto vigente del DL 88, sin trasladar mecánicamente al cambio de domicilio los requisitos específicos de apertura de establecimientos.
 
-La Resolución 2/2026, art. 13, confirma la tramitación digital de cambio de domicilio y apertura de establecimientos. Su art. 30 regula las modificaciones que requieren nueva autorización. Debe cotejarse la versión oficial completa del art. 21 DL 88 para determinar con exactitud qué acto requiere escritura pública y asiento registral.
+La Resolución 2/2026, arts. 13 y 30, ofrece una regla procedimental más concreta: ambos trámites se presentan por la plataforma y se someten a aprobación de la Dirección de Desarrollo Municipal; la norma no permite inferir, por esa sola referencia, que cada apertura o cambio de domicilio siga el mismo trámite notarial y registral que la constitución inicial. Los arts. 20–25 de la Resolución regulan precisamente esa fase constitutiva. Por tanto, el apartado 2 del artículo estatutario debe evitar afirmar una secuencia general de formalización e inscripción sin identificar el supuesto normativo que la exige.
 
 ### 3.3 Comercio exterior directo
 El inciso 3 recoge la autorización previa prevista en el DL 88, art. 9 g), según DL 133/2026. La cláusula no debe interpretarse como autorización para operar por el solo hecho de que los Estatutos la mencionen. Tampoco debe confundirse la importación/exportación directa con la compra o venta interna de mercancías importadas por operadores autorizados.
@@ -57,12 +58,13 @@ Artículos 4, 5 y 7; régimen de establecimientos; licencias sectoriales; facult
 2. mencionar la solicitud mediante la Plataforma de Actores Económicos y la intervención de la Dirección de Desarrollo Municipal;
 3. remitir la formalización e inscripción a los casos y términos en que la legislación lo exija, sin afirmar un requisito universal no demostrado.
 
-No se propone aún texto sustitutivo hasta cotejar el PDF oficial íntegro del art. 21 DL 88 modificado.
+La base normativa procedimental ya está identificada en la Resolución 2/2026, arts. 13 y 30. Se recomienda corregir el apartado 2 para reflejar solicitud por plataforma y aprobación por la Dirección de Desarrollo Municipal, y eliminar la afirmación genérica de formalización e inscripción registral como paso universal. La redacción definitiva debe armonizarse con el texto íntegro del DL 88 concordado y la regulación registral aplicable al acto concreto.
 
 ## 8. Protocolo v2.4.6
 Investigación ampliada y defecto de precisión identificado. Faltan ficha de 18 componentes, matriz de diez criterios, pruebas ejecutadas, puntuación ponderada y segunda pasada crítica. No se declara validación final.
 
 ## 9. Fuentes y cautela
-- DL 133/2026, GOC-2026-475-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026, [reproducción consultable del Diario Oficial](https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012).
-- Resolución 2/2026, GOC-2026-478-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026, [texto consultable](https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales).
-- No se ha incorporado ni cotejado visualmente el PDF oficial de la Gaceta. La conclusión sobre la secuencia exacta de formalización e inscripción se mantiene abierta hasta esa comprobación.
+- DL 88/2024 anotado y concordado, GOC-2026-496-ES12, Gaceta Oficial Edición Especial No. 12, 7/9/2026: [texto de la edición](https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689).
+- DL 133/2026, GOC-2026-475-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026: [texto de la edición](https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012).
+- Resolución 2/2026, GOC-2026-478-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026: [texto íntegro transcrito](https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales) y [copia PDF alojada en FAOLEX](https://faolex.fao.org/docs/pdf/cub247654.pdf#page=3), donde se reproduce el art. 13.
+- Estas fuentes reproducen o identifican la edición oficial y permiten cotejar el texto normativo, pero no se ha verificado el PDF directamente desde el dominio oficial de la Gaceta. Se mantiene esa limitación de procedencia/archivo; no se afirma haber descargado el original del portal oficial.
