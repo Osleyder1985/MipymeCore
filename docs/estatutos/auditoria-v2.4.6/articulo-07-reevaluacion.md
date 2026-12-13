@@ -1,71 +1,59 @@
 # EXPEDIENTE DE REEVALUACIÓN TÉCNICA — ARTÍCULO 07. INICIO DE LAS OPERACIONES
 
-**Sociedad:** JABEZ S.U.R.L.
-**Capítulo:** I. Disposiciones Generales
-**Protocolo:** versión 2.4.6, vigente e integrada en main mediante PR #89.
-**Rama de auditoría:** audit/estatutos-articulos-01-09-protocolo-v2.4.6
-**Estado:** reevaluación inicial; validación final pendiente.
+**Sociedad:** JABEZ S.U.R.L.  
+**Protocolo:** v2.4.6. **Rama:** `audit/estatutos-articulos-01-09-protocolo-v2.4.6`  
+**Estado:** investigación jurídica ampliada; validación final pendiente.
 
 ## 1. Texto limpio examinado
-El texto limpio examinado es el archivo docs/estatutos/articulos/texto-limpio/articulo-07-inicio-operaciones.md de main. Esta ficha no lo sustituye ni lo modifica.
+`docs/estatutos/articulos/texto-limpio/articulo-07-inicio-operaciones.md` en `main`:
 
-## 2. Hallazgo preliminar específico
-El texto fija inicio desde inscripción en Registro Mercantil y separa el ejercicio de actividades de licencias, permisos o registros que correspondan. Debe distinguirse adquisición de personalidad, inicio estatutario y requisitos sectoriales; la segunda oración no debe parecer una condición universal.
+> **Artículo 7. Inicio de las operaciones.**  
+> 1. La sociedad iniciará sus operaciones a partir de la fecha de su inscripción en el Registro Mercantil. El ejercicio de cada actividad estará sujeto, cuando corresponda, a la obtención previa de las licencias, permisos o registros exigidos por la legislación vigente.
 
-## 3. Trabajo jurídico necesario para cerrar el artículo
-Cotejar DL 88/2024 arts. 14 y 33 y normas modificativas sobre inicio de operaciones; relación con certificación de creación/inscripción y Art. 9. Precisar alcance de «licencias, permisos o registros» sin añadir requisitos inventados.
+El texto limpio no se ha modificado.
 
-## 4. Clasificación jurídica
-La clasificación definitiva registrará separadamente origen de la regla, régimen normativo (imperativo, dispositivo, supletorio u otro fundamentado) y modalidad (obligación, prohibición, facultad, derecho, condición, requisito, procedimiento, competencia o regla aclaratoria). No se asigna clasificación definitiva sin cotejo del precepto aplicable.
+## 2. Marco normativo
+- **DL 88/2024, art. 14:** la personalidad jurídica se adquiere con la inscripción en el Registro Mercantil.
+- **DL 88/2024, art. 33.1, inciso d), según DL 133/2026:** incorpora expresamente el inicio de operaciones como contenido obligatorio de los Estatutos. La modificación desplaza la fecha de cierre del ejercicio social al inciso e).
+- **DL 88/2024, art. 33.1, inciso e), según DL 133/2026:** exige indicar la fecha de cierre del ejercicio social; relevante para armonizar el primer ejercicio con el artículo 9.
+- **Resolución 2/2026, arts. 5, 9, 20–25:** regula la solicitud, certificación de creación, escritura pública e inscripción registral. La certificación de creación en plataforma y la inscripción mercantil son actos diferenciados dentro del proceso.
+- La exigencia de licencias, permisos o registros depende de la actividad concreta y de su legislación sectorial; no puede presentarse como requisito universal para toda operación.
 
-## Aplicación del Protocolo v2.4.6
-**Estado:** reevaluación documental inicial; no es validación técnica final ni aprobación del texto.
+## 3. Hallazgo principal
+La primera oración identifica la inscripción mercantil como momento de inicio de operaciones, lo que armoniza con la adquisición de personalidad jurídica del artículo 14. La segunda oración introduce una salvaguarda útil, pero la expresión «el ejercicio de cada actividad» debe interpretarse de manera condicional: solo se requiere habilitación previa cuando una norma aplicable a esa actividad concreta así lo exija.
 
-### Doce módulos
-1. Investigación jurídica y documental: pendiente de completar con fuentes oficiales conservadas.
-2. Control de vigencia: pendiente de reconstrucción normativa y fecha de corte.
-3. Clasificación jurídica: pendiente en tres ejes (origen, régimen normativo y modalidad).
-4. Diseño jurídico: análisis inicial; cierre tras cotejo normativo.
-5. Técnica de redacción: revisión inicial; requiere segunda pasada crítica.
-6. Coherencia sistemática: parcial; depende de artículos relacionados.
-7. Riesgos y protección societaria: análisis inicial; falta registro completo.
-8. Pruebas de funcionamiento: pendientes de ejecución y evidencia.
-9. Evaluación individual: no puntuada; no asignar nota sin evidencia reproducible.
-10. Revisión crítica: pendiente.
-11. Control documental y trazabilidad: expediente separado en rama de auditoría.
-12. Integración y aprobación: no solicitadas ni autorizadas por esta auditoría.
+La cláusula no debe confundirse con:
+1. la aprobación administrativa de la solicitud de creación;
+2. la autorización notarial de la escritura;
+3. la inscripción registral que atribuye personalidad jurídica; ni
+4. las habilitaciones sectoriales que condicionan actividades determinadas.
 
-### Diez criterios
-| Criterio | Estado inicial |
-|---|---|
-| Fundamento | Parcial; cotejo oficial pendiente |
-| Ubicación | Aparentemente adecuado; validar estructura maestra |
-| Precisión | Requiere revisión conforme a hallazgos |
-| Concisión | Revisión inicial; no equivale a aprobación |
-| Legalidad | No concluida |
-| Coherencia | Parcial; depende de artículos relacionados |
-| Uniformidad terminológica | Pendiente de cotejo integral |
-| Aplicabilidad | Requiere pruebas societarias |
-| Adecuación societaria | Requiere pruebas S.U.R.L. y S.R.L. |
-| Separación documental | Cumplida en esta ficha; texto limpio separado |
+## 4. Clasificación jurídica provisional
+- **Origen:** art. 14 y art. 33.1 d) del DL 88/2024, este último modificado por DL 133/2026; normas sectoriales para las habilitaciones.
+- **Régimen:** obligación legal de incluir el inicio de operaciones; la fecha concreta se fija estatutariamente; las licencias solo son exigibles cuando la legislación de la actividad las establece.
+- **Modalidad:** regla constitutiva/temporal y regla de cumplimiento condicionada a la actividad.
 
-### Matriz individual de 100 puntos
-No se asigna puntuación en esta etapa. Debe aplicarse la matriz y las rúbricas de los apartados 11.5 y 11.5.1. El umbral 95/100 y la ausencia de defectos críticos/mayores son condiciones acumulativas.
+## 5. Riesgos y pruebas
+| ID | Supuesto | Resultado esperado | Estado |
+|---|---|---|---|
+| A7-P01 | Aprobación en plataforma, pero aún sin inscripción mercantil | No afirmar que ya adquirió personalidad jurídica por la sola aprobación | Pendiente |
+| A7-P02 | Escritura autorizada, inscripción aún no practicada | Distinguir formalización de inscripción | Pendiente |
+| A7-P03 | Inscripción mercantil completada | Comienza el momento estatutario previsto | Pendiente |
+| A7-P04 | Actividad que no requiere licencia sectorial específica | No imponer habilitación inexistente | Pendiente |
+| A7-P05 | Actividad sujeta a autorización previa | No comenzar esa actividad antes de obtenerla | Pendiente |
+| A7-P06 | Incorporación posterior de socios | El inicio original no se reinicia por el cambio de composición | Pendiente |
+| A7-P07 | Inscripción en fecha cercana al 31 de diciembre | Aplicar coherentemente el primer ejercicio del art. 9 | Pendiente |
 
-### Segunda pasada crítica
-Pendiente. Si la realiza el mismo analista, se identificará como segunda pasada crítica, no como revisión independiente.
+## 6. Dependencias
+Artículos 3, 5, 8 y 9; disposiciones sobre objeto social, licencias sectoriales, responsabilidad de administradores y obligaciones de inscripción. La actividad concreta no puede evaluarse plenamente mientras el artículo 5 permanezca reservado.
 
-### Estado documental
-Texto limpio localizado en main; expediente en rama separada; aprobación del contenido de esta auditoría no presumida; autorización de integración no otorgada; integración no realizada.
+## 7. Decisión técnica provisional
+La arquitectura de la cláusula es jurídicamente defendible y responde al nuevo contenido obligatorio del art. 33.1 d). No obstante, debe someterse a una precisión de alcance para que «el ejercicio de cada actividad» no parezca someter todas las actividades a una licencia. La fórmula «cuando corresponda» ya mitiga ese riesgo; no se identifica todavía una necesidad concluyente de sustituirla. La decisión definitiva exige revisar el texto completo del objeto social y las normas sectoriales aplicables.
 
-## 5. Pruebas societarias
-Las pruebas aplicables deberán registrar identificador, supuesto, actores, secuencia, fundamento, resultado esperado, resultado obtenido, evidencia, defectos, corrección y estado. Se examinarán los escenarios unipersonal y pluripersonal y las situaciones adversariales pertinentes. No se marca ninguna prueba como superada sin ejecución documentada.
+## 8. Protocolo v2.4.6
+Investigación ampliada; no se han cerrado aún los 18 componentes, los diez criterios, la puntuación ponderada ni la segunda pasada crítica. No se declara validación final ni se asigna nota.
 
-## 6. Dependencias transversales
-Artículos 3, 8 y 9, además de objeto social y requisitos sectoriales aplicables.
-
-## 7. Decisión sobre el texto
-No se propone todavía una redacción sustitutiva. Primero se completará el cotejo normativo y funcional. Toda modificación material se presentará separadamente, con comparación de texto, fundamento, impacto transversal y aprobación expresa vinculada a una versión identificada.
-
-## 8. Conclusión provisional
-Los hallazgos y actuaciones necesarias están identificados, pero la evidencia reunida no permite declarar el artículo técnicamente validado conforme a v2.4.6 ni asignarle puntuación. Esto no significa que el artículo sea inválido; significa que la auditoría no ha completado los controles exigidos.
+## 9. Fuentes y cautela
+- DL 133/2026, GOC-2026-475-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026, [reproducción consultable del Diario Oficial](https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012).
+- Resolución 2/2026, GOC-2026-478-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026, [texto consultable](https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales).
+- Las transcripciones permiten identificar el marco y la Gaceta, pero no sustituyen el cotejo visual del PDF oficial descargado del portal de la Gaceta. Validación documental final pendiente.
