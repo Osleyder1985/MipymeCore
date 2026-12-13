@@ -89,4 +89,32 @@ Se amplió el análisis normativo de los artículos 1 a 4 en sus expedientes ind
 
 **Alcance y cautela:** los cotejos se basan en transcripciones consultables que identifican las Gacetas correspondientes. No se ha incorporado aún al expediente una copia PDF oficial descargada directamente del portal de la Gaceta y cotejada visualmente. Por ello, los hallazgos son conclusiones de trabajo y no validaciones finales.
 
-Los artículos 6, 7, 8 y 9 permanecen en la fase de reevaluación inicial hasta completar el mismo cotejo. Ningún artículo tiene puntuación individual final ni se declara validado.
+Los artículos 6, 7, 8 y 9 cuentan ahora con investigación jurídica ampliada y expedientes actualizados en esta rama. Ningún artículo tiene puntuación individual final ni se declara validado.
+
+## 13. Investigación jurídica ampliada de los artículos 6 a 9 (12/12/2026)
+
+Se actualizaron los cuatro expedientes individuales en esta rama:
+
+- **Artículo 6 — Duración:** la fórmula de duración indeterminada se considera sustancialmente adecuada. No se identifica defecto material en el texto limpio. La duración no excluye causas legales o estatutarias de disolución; se requiere cotejo oficial completo del régimen de disolución y extinción antes del cierre documental.
+- **Artículo 7 — Inicio de operaciones:** la inscripción en el Registro Mercantil es un hito coherente con la adquisición de personalidad jurídica (DL 88, art. 14). El DL 133/2026 incorporó el inicio de operaciones como contenido obligatorio del art. 33.1 d). La cláusula sobre licencias se entiende condicionada a que la actividad concreta las requiera; debe verificarse junto con el objeto social y la normativa sectorial.
+- **Artículo 8 — Ámbito territorial:** el ámbito nacional es admisible dentro del objeto y de las restricciones legales. El art. 9 g) del DL 88, modificado por DL 133/2026, exige autorización previa del MINCEX para exportación/importación directa. Se identifica un defecto de precisión en el apartado 2: no debe agrupar como secuencia uniforme cambio de domicilio y apertura de establecimientos. La Resolución 2/2026, arts. 13 y 30, establece tramitación por plataforma y autoridad municipal; falta cotejar el art. 21 completo para precisar formalización e inscripción según cada supuesto.
+- **Artículo 9 — Ejercicio social:** el 31 de diciembre es fecha cierta de cierre y coincide con el año natural. El primer ejercicio desde inscripción hasta el cierre de ese año es un ejercicio inicial abreviado. La referencia correcta tras DL 133/2026 es art. 33.1 e), pues el inicio de operaciones se añadió como inciso d). Queda pendiente armonización con arts. 68 y 79–86, y cotejo oficial de normas contables y tributarias.
+
+### 13.1 Alcance de la evidencia
+
+La fuente consultada para el DL 133/2026 identifica la Gaceta Oficial Ordinaria No. 71, GOC-2026-475-O71, de 2/9/2026. La Resolución 2/2026 se identifica como GOC-2026-478-O71, publicada en la misma Gaceta. Se utilizaron reproducciones/transcripciones accesibles del contenido de la Gaceta. **No se ha descargado ni cotejado visualmente el PDF oficial directamente desde el portal de la Gaceta**, ni se ha completado el cotejo oficial de todas las disposiciones contables, tributarias y de disolución mencionadas. Por tanto, la investigación es ampliada, pero la validación documental final continúa pendiente.
+
+### 13.2 Estado actualizado
+
+- Investigación ampliada: artículos 1–4 y 6–9.
+- Artículo 5: reservado y fuera del alcance.
+- Defecto material/precisión identificado: artículo 8.2.
+- Artículos sin defecto material identificado en esta fase: 6; artículo 7 requiere confirmar alcance con el objeto y las normas sectoriales; artículo 9 depende de armonización contable y fiscal.
+- Puntuaciones: ninguna asignada.
+- Diez criterios y 18 componentes: no cerrados.
+- Pruebas: diseñadas, no ejecutadas; no marcar como superadas.
+- Segunda pasada crítica: pendiente.
+- Rama `main`: intacta.
+- Textos limpios: intactos.
+- PR: no creado.
+- Aprobación de cambios estatutarios e integración: no solicitadas ni presumidas.
