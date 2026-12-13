@@ -52,41 +52,53 @@ jobs:
               return;
             }
 
+            if (body.includes("[COMPLETAR]")) {
+              core.setFailed("La plantilla conserva campos [COMPLETAR]. Rellena todos los campos antes de solicitar la validación.");
+              return;
+            }
+
             const required = [
-              ["Issue relacionado", /Issue relacionado:\s*#\S+/i],
-              ["identificación del artículo", /Capítulo y artículo:\s*\S+/i],
-              ["archivo de texto limpio", /Archivo del texto estatutario limpio:\s*\S+/i],
-              ["expediente técnico", /Archivo de la ficha\/expediente técnico:\s*\S+/i],
-              ["fuentes oficiales", /Fuentes oficiales examinadas[\s\S]{0,500}\S+/i],
-              ["vigencia normativa", /Fecha de corte de vigencia:\s*\S+/i],
-              ["diseño jurídico", /Naturaleza y clasificación jurídica de la regla:\s*\S+/i],
-              ["riesgos", /Riesgos jurídicos y lectura adversarial:\s*\S+/i],
-              ["coherencia transversal", /Artículos relacionados y coherencia transversal:\s*\S+/i],
-              ["regla 7.11", /Situación actual, decisiones adoptadas, escenarios eventuales y condiciones habilitantes[\s\S]{0,500}\S+/i],
-              ["pruebas societarias", /Pruebas societarias del Módulo 10[\s\S]{0,100}\[x\]/i],
-              ["segunda pasada crítica", /Segunda pasada crítica documentada[\s\S]{0,150}\[x\]/i],
-              ["aprobación expresa", /aprobación expresa del socio fundador[\s\S]{0,150}\[x\]/i],
-              ["autorización específica de integración", /autorización expresa y específica para integrar[\s\S]{0,150}\[x\]/i]
+              ["Issue relacionado", /^- Issue relacionado:\\s*#\\s*\\d+\\s*$/im],
+              ["identificación del artículo", /^- Capítulo y artículo:\\s*\\S.*$/im],
+              ["archivo de texto limpio", /^- Archivo del texto estatutario limpio:\\s*\\S.*$/im],
+              ["expediente técnico", /^- Archivo de la ficha\\/expediente técnico:\\s*\\S.*$/im],
+              ["fuentes oficiales", /^- Normas oficiales examinadas .*:\\s*\\S.*$/im],
+              ["Gaceta Oficial", /^- Gaceta Oficial .*:\\s*\\S.*$/im],
+              ["artículos normativos", /^- Artículos\\/apartados\\/incisos aplicables:\\s*\\S.*$/im],
+              ["modificaciones normativas", /^- Modificaciones, complementos, derogaciones .*:\\s*\\S.*$/im],
+              ["fecha de corte", /^- Fecha de corte de vigencia:\\s*\\S.*$/im],
+              ["fuentes y evidencias", /^- Enlaces\\/rutas a las fuentes oficiales .*:\\s*\\S.*$/im],
+              ["clasificación jurídica", /^- Naturaleza y clasificación jurídica de la regla:\\s*\\S.*$/im],
+              ["materia estatutaria", /^- Materia que corresponde regular estatutariamente:\\s*\\S.*$/im],
+              ["riesgos", /^- Riesgos jurídicos y lectura adversarial:\\s*\\S.*$/im],
+              ["coherencia transversal", /^- Artículos relacionados y coherencia transversal:\\s*\\S.*$/im],
+              ["regla 7.11", /^- Situación actual, decisiones adoptadas, escenarios eventuales y condiciones habilitantes .*:\\s*\\S.*$/im],
+              ["puntuación individual", /^- Puntuación individual:\\s*(?:9[5-9]|100)\\/100/im],
+              ["criterios 11.4", /^- Criterios 11\\.4 .*:\\s*\\S.*$/im],
+              ["conclusión técnica", /^- Conclusión de validación técnica y responsable:\\s*\\S.*$/im]
             ];
 
             const missing = required.filter(([_, pattern]) => !pattern.test(body)).map(([name]) => name);
-            const unchecked = [
+            const checked = [
               "Texto estatutario limpio",
               "Ficha técnica completa",
               "Fuentes oficiales y trazabilidad normativa",
               "Matriz individual",
               "Pruebas societarias del Módulo 10",
               "Coherencia con artículos relacionados",
-              "Segunda pasada crítica documentada"
-            ].filter(label => {
-              const escaped = label.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-              return !new RegExp("- \\[x\\] " + escaped, "i").test(body);
+              "Segunda pasada crítica documentada",
+              "aprobación expresa del socio fundador",
+              "autorización expresa y específica para integrar"
+            ];
+            const unchecked = checked.filter(label => {
+              const escaped = label.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&");
+              return !new RegExp("- \\\\[x\\\\] " + escaped, "i").test(body);
             });
 
             if (missing.length || unchecked.length) {
               core.setFailed(
-                "Faltan datos o evidencias obligatorias del PR.\n" +
-                (missing.length ? "Campos incompletos: " + missing.join("; ") + ".\n" : "") +
+                "Faltan datos o evidencias obligatorias del PR.\\n" +
+                (missing.length ? "Campos incompletos: " + missing.join("; ") + ".\\n" : "") +
                 (unchecked.length ? "Casillas sin marcar: " + unchecked.join("; ") + "." : "")
               );
               return;
