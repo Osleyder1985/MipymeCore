@@ -63,6 +63,15 @@ jobs:
               return;
             }
 
+            const articleChange = changedFiles.some(file =>
+              file.filename.startsWith("docs/estatutos/articulos/") ||
+              file.filename.startsWith("docs/estatutos/expedientes/")
+            );
+            if (!articleChange) {
+              core.notice(`Metadatos del Protocolo verificados: v${version}. Este PR no modifica artículos ni expedientes, por lo que no se aplican los controles documentales específicos de artículos.`);
+              return;
+            }
+
             if (body.includes("[COMPLETAR]")) {
               core.setFailed("La plantilla conserva campos [COMPLETAR]. Rellena todos los campos antes de solicitar la validación.");
               return;
@@ -134,9 +143,6 @@ jobs:
               return;
             }
 
-            const files = await github.paginate(github.rest.pulls.listFiles, {
-              owner, repo, pull_number: pr.number, per_page: 100
-            });
             const hasCleanText = changedFiles.some(f => f.filename.startsWith("docs/estatutos/articulos/texto-limpio/"));
             const hasDossier = changedFiles.some(f => f.filename.startsWith("docs/estatutos/expedientes/"));
             if (!hasCleanText || !hasDossier) {
