@@ -16,7 +16,7 @@
 
 La acción verifica condiciones formales y trazabilidad. No puede determinar por sí sola si una interpretación jurídica es correcta, si una norma está vigente, si una prueba societaria está bien diseñada, si un artículo merece 95/100 o si el texto protege adecuadamente a la sociedad. Esos controles requieren análisis humano documentado conforme al Protocolo. El check no acredita por sí mismo la identidad de quien marca una casilla ni sustituye las declaraciones expresas del socio fundador.
 
-El control se ejecuta para PR que modifican artículos o expedientes. Exige que ambos se actualicen conjuntamente. Los cambios que solo afectan plantillas o documentación de gobernanza no se evalúan como artículos estatutarios.
+El control de Issues compara la versión declarada con la vigente, pero no impide técnicamente que GitHub permita crear el Issue: informa el resultado del workflow. El control de PR se ejecuta para cambios en artículos o expedientes y exige que se actualicen conjuntamente el texto limpio y su expediente técnico. Los PR que solo modifican plantillas, workflows o metadatos del Protocolo verifican la versión/estado canónicos y omiten los campos propios de un artículo.
 
 ## Protección de la rama principal
 
