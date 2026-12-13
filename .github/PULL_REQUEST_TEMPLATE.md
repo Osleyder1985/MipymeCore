@@ -64,11 +64,11 @@
 ## 7. Aprobación e integración — apartado 11.9
 
 - [ ] La validación técnica está documentada y no se confunde con la aprobación del socio fundador.
-- [ ] La aprobación expresa del socio fundador se encuentra documentada para esta versión identificada.
-- [ ] Existe autorización expresa y específica para integrar este cambio en el repositorio.
-- [ ] La integración efectiva se registrará únicamente después de la fusión autorizada.
+- Aprobación expresa del socio fundador (enlace a la declaración o evidencia identificable): [COMPLETAR CUANDO PROCEDA]
+- Autorización específica de integración (evidencia separada, posterior a la aprobación): [COMPLETAR SOLO CUANDO SE OTORGUE]
+- Fecha y versión exacta a las que se refiere cada acto:
 
-**Importante:** abrir, revisar, aprobar técnicamente o solicitar cambios en este PR no equivale a autorización para fusionarlo. La fusión requiere autorización expresa separada.
+**Importante:** estos dos actos no se acreditan marcando una casilla. Deben constar mediante declaraciones expresas, identificables y separadas del socio fundador. La aprobación del texto no implica autorización para integrarlo. La autorización de integración tampoco debe presumirse de la apertura, revisión o aprobación técnica del PR. La fusión requiere autorización expresa y específica.
 
 ## 8. Lista final del autor
 
