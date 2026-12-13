@@ -76,3 +76,17 @@ Pendiente. No se denomina independiente si la realiza el mismo analista. Debe ej
 10. No integrar ni fusionar sin autorización separada.
 
 **Límite de esta rama:** no altera main, los textos limpios ni la reserva del artículo 5.
+
+
+## 12. Avance de la investigación jurídica (12/12/2026)
+
+Se amplió el análisis normativo de los artículos 1 a 4 en sus expedientes individuales:
+
+- **Artículo 1:** contrastados DL 88/2024 arts. 15.2, 16.1 y 57.1–57.2, y la modificación de DL 133/2026. Hallazgo: precisar que el cambio de indicación societaria al pasar a pluralidad debe quedar coordinado con la escritura y constancia registral; no describirlo como automatismo documental.
+- **Artículo 2:** contrastado DL 88/2024 arts. 5.1–5.3 y 14–16. Hallazgo: precisar que la forma legal es sociedad de responsabilidad limitada y describir la unipersonalidad como situación inicial de socio único; ordenar el régimen de fuentes y subordinar reglamentos/acuerdos a normas imperativas.
+- **Artículo 3:** contrastado DL 88/2024 arts. 5.3, 14, 15.1 y 81. Hallazgo: los apartados 1–3 son sustancialmente compatibles con la regla de personalidad y responsabilidad limitada y reproducen la excepción del artículo 81; estudiar una precisión para no excluir otros títulos legales de responsabilidad personal.
+- **Artículo 4:** contrastado DL 88/2024 arts. 21, 32.2 y 33, según DL 133/2026. Hallazgo: añadir al procedimiento de cambio de domicilio la solicitud por Plataforma de Actores Económicos y certificación de la Dirección de Desarrollo Municipal; no confundirlo con el procedimiento específico de apertura de establecimientos.
+
+**Alcance y cautela:** los cotejos se basan en transcripciones consultables que identifican las Gacetas correspondientes. No se ha incorporado aún al expediente una copia PDF oficial descargada directamente del portal de la Gaceta y cotejada visualmente. Por ello, los hallazgos son conclusiones de trabajo y no validaciones finales.
+
+Los artículos 6, 7, 8 y 9 permanecen en la fase de reevaluación inicial hasta completar el mismo cotejo. Ningún artículo tiene puntuación individual final ni se declara validado.
