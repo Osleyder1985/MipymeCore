@@ -184,3 +184,15 @@ Control especial: DL 88/2024 arts. 5.1–5.3 y 14–16. Describir la forma legal
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** la expresión «bajo la forma de Sociedad Unipersonal de Responsabilidad Limitada» puede leerse como si S.U.R.L. fuera una forma jurídica autónoma y distinta de la S.R.L., en vez de describir una sociedad de responsabilidad limitada con un socio único.
+- **Pregunta crítica:** ¿la jerarquía del apartado 2 deja claro que los reglamentos internos y decisiones societarias no pueden modificar, desplazar ni contradecir la ley o los Estatutos?
+- **Riesgo:** confusión conceptual en la modalidad societaria futura y atribución indeterminada de competencias a órganos de dirección/control/administración que pueden no existir en la etapa inicial.
+- **Conclusión adversarial:** requiere ajuste de precisión conceptual y revisión de la lista de órganos; no se propone todavía texto sustitutivo.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
