@@ -6,8 +6,7 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, edited, ready_for_review]
     paths:
-      - "docs/estatutos/articulos/**"
-      - "docs/estatutos/expedientes/**"
+      - "docs/estatutos/**"
       - ".github/**"
       - "docs/estatutos/protocolo-tecnico-redaccion-validacion-estatutaria-v2.4.5-propuesta.md"
 
