@@ -5,7 +5,8 @@
 
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba.  
 **Repositorio de referencia:** MipymeCore.  
-**Versión de referencia:** 2.4.3.  
+**Versión:** 2.4.4.  
+**Versión anterior:** 2.4.3.  
 **Versión base de revisión:** 2.4.2.  
 **Estado de esta versión:** Aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #82, fusionado mediante squash. Su incorporación documental inicial se realizó mediante el Pull Request #77. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
 
@@ -1625,7 +1626,7 @@ La versión consolidada contendrá exclusivamente los textos aprobados. Las prop
 
 # X. DISPOSICIÓN DE APLICACIÓN Y VIGENCIA INTERNA
 
-La versión 2.4.3 fue aprobada expresamente por el socio fundador y se encuentra integrada en `main` mediante el Pull Request #82. La presente propuesta 2.4.4 introduce una delimitación más estricta entre la validación estatutaria interna y las actuaciones reservadas a terceros. Solo adquirirá vigencia metodológica tras su aprobación expresa y posterior integración documental.
+La versión 2.4.3 fue aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #82. La versión 2.4.4 fue aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #84, fusionado mediante squash. Desde esa integración, la versión 2.4.4 constituye la metodología vigente del proyecto.
 
 La aprobación expresa del Protocolo se registra separadamente de su integración en el repositorio. Esta aprobación no modifica retroactivamente las decisiones expresas del socio fundador ni convierte propuestas anteriores en artículos aprobados o integrados.
 
@@ -1638,10 +1639,10 @@ La aprobación e integración del Protocolo no implica la aprobación anticipada
 | Campo | Valor |
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
-| Versión | Propuesta 2.4.4 |
+| Versión | 2.4.4 |
 | Versión vigente de referencia antes de esta actualización | 2.4.3 |
 | Versión base de actualización | 2.4.3 |
-| Estado | Aprobada expresamente por el socio fundador; integración documental autorizada y pendiente de fusión del PR #84 |
+| Estado | Aprobada e integrada documentalmente en `main` mediante el Pull Request #84, fusionado mediante squash |
 | Módulos | 12, sin modificaciones |
 | Ficha técnica | 18 componentes |
 | Instrumentos metodológicos | 4 |
@@ -1694,8 +1695,8 @@ Estas correcciones no alteran la arquitectura de doce módulos ni sustituyen la 
 
 ---
 
-**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, propuesta de actualización versión 2.4.4.**  
-**Estado: versión 2.4.4 aprobada expresamente por el socio fundador; pendiente de integración documental mediante el PR #84.**
+**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, versión 2.4.4.**  
+**Estado: versión 2.4.4 aprobada expresamente e integrada documentalmente en `main` mediante el PR #84.**
 
 ## ANEXO DE CAMBIOS DE LA PROPUESTA 2.4.4
 
