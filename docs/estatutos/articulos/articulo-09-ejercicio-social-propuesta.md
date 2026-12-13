@@ -46,7 +46,7 @@ La regla tributaria del primer año fiscal no debe confundirse automáticamente 
 3. El primer ejercicio social puede ser inferior a doce meses si la sociedad se inscribe después del 1 de enero. Su inicio se fija en la fecha de inscripción, en coherencia con el Artículo 7 y con la adquisición de personalidad jurídica.
 4. La regla estatutaria del primer ejercicio no altera el momento en que se produce cada hecho imponible ni las reglas especiales de cómputo tributario.
 5. El cierre del ejercicio no equivale a la aprobación automática de las cuentas, a la distribución de utilidades ni a la liberación de responsabilidades. Esas materias se someten a la legislación y a las disposiciones estatutarias correspondientes.
-6. El artículo 71.1, inciso a), del Decreto-Ley 88/2024 vincula el ejercicio anual con la reunión ordinaria para examinar, entre otros asuntos, la gestión y las cuentas del ejercicio anterior dentro de los seis primeros meses del ejercicio siguiente.
+6. El artículo 71.1, inciso a), del Decreto-Ley 88/2024, según el texto original localizado, vincula el ejercicio anual con la reunión ordinaria para examinar, entre otros asuntos, la gestión y las cuentas del ejercicio anterior dentro de los seis primeros meses del ejercicio siguiente. Su literalidad en la versión concordada GOC-2026-496-ES12 permanece pendiente de cotejo.
 
 ## 5. Texto estatutario propuesto
 
@@ -58,7 +58,7 @@ La regla tributaria del primer año fiscal no debe confundirse automáticamente 
 
 ## 6. Análisis de legalidad y alcance
 
-**Resultado provisional:** la propuesta satisface la exigencia de establecer una fecha de cierre concreta y adopta como regla el 31 de diciembre, en correspondencia con el año natural previsto como regla general en la legislación tributaria.
+**Resultado provisional:** la propuesta satisface la exigencia del artículo 33.1, inciso e), del DL 88/2024 concordado de consignar una fecha de cierre concreta. La elección del 31 de diciembre es compatible con la regla general de año natural del artículo 5, inciso b), de la Ley 113/2012, sin que esta regla tributaria determine por sí sola el inicio del primer ejercicio social.
 
 La previsión del primer ejercicio social desde la inscripción registral evita atribuir a la sociedad un período social anterior a su existencia jurídica. No obstante, la determinación del período fiscal y de las obligaciones tributarias debe efectuarse conforme a la Ley 113 y sus normas complementarias, atendiendo a los hechos imponibles y a las reglas específicas que correspondan.
 
@@ -88,7 +88,7 @@ La fecha de cierre del 31 de diciembre cumple la exigencia del artículo 33.1, i
 
 La regla del primer ejercicio social desde la inscripción es una solución estatutaria coherente con el Artículo 7. Debe preservarse la distinción con el primer año fiscal, cuyo cómputo se rige por la norma tributaria y los hechos imponibles.
 
-**Reserva:** antes de la escritura pública, cualquier modificación legislativa posterior o disposición tributaria especial que afecte el período de cierre o el primer período deberá comprobarse. Esta evaluación es interna y no constituye dictamen externo ni garantía de aceptación notarial o registral.
+**Reserva:** el artículo 33.1, inciso e), del DL 88/2024 concordado exige consignar la fecha de cierre del ejercicio social; el texto localizado recoge expresamente ese requisito. El artículo 5, inciso b), de la Ley 113/2012 diferencia el año fiscal y su primer período, por lo que la cláusula estatutaria no debe interpretarse como alteración del cómputo tributario. Sigue pendiente comprobar el texto concordado vigente del artículo 71.1.a), así como cualquier regla tributaria especial aplicable. Esta evaluación es documental interna y no constituye dictamen externo ni garantía de aceptación notarial o registral.
 
 ### 9.2. Revisión de técnica estatutaria
 
@@ -147,9 +147,9 @@ La fecha cierta permite organizar el cierre contable anual, la preparación de c
 
 | ID | Cuestión pendiente | Efecto | Actuación necesaria | Estado |
 |---|---|---|---|---|
-| A9-U01 | Cotejo íntegro del artículo 33.1, inciso e), del DL 88/2024, en el texto concordado oficial y de la modificación introducida por el DL 133/2026. | Afecta al fundamento legal expreso de la fecha de cierre y del contenido estatutario exigido. | Incorporar copia oficial, pasaje exacto, fecha de consulta y evidencia conservada. | Abierta |
-| A9-U02 | Cotejo íntegro del artículo 71.1, inciso a), del DL 88/2024 vigente. | Afecta a la referencia sobre reunión ordinaria y examen de cuentas; no determina por sí solo la fecha de cierre. | Verificar el texto concordado oficial y precisar su alcance en el expediente. | Abierta |
-| A9-U03 | Delimitación del primer ejercicio social frente al primer año fiscal regulado por la Ley 113/2012 y sus normas complementarias. | Evita que la regla estatutaria se interprete como modificación de períodos o hechos imponibles. | Cotejar la publicación oficial vigente y las reglas tributarias especiales aplicables; mantener diferenciadas ambas categorías. | Abierta |
+| A9-U01 | Cotejo del artículo 33.1, inciso e), del DL 88/2024 concordado (GOC-2026-496-ES12) y de su modificación por el DL 133/2026. | Afecta al fundamento legal expreso de la fecha de cierre exigida en los Estatutos. | Se localizó la edición concordada identificada como GOC-2026-496-ES12 y el texto reproducido del artículo 33.1 enumera expresamente «la fecha de cierre del ejercicio social» como contenido estatutario. El DL 133/2026, art. 2, es identificado como modificativo del artículo 33. La publicación se pudo consultar mediante reproducciones del contenido de la Gaceta; queda pendiente incorporar al repositorio la copia PDF oficial primaria y conservar el pasaje. | Cotejo sustantivo confirmado; evidencia primaria por archivar |
+| A9-U02 | Cotejo del artículo 71.1, inciso a), del DL 88/2024 en su versión concordada vigente. | Afecta a la referencia sobre reunión ordinaria y examen de cuentas; no determina por sí solo la fecha de cierre. | Se localizó el texto del artículo 71.1.a) en la publicación original de 2024, que establece la reunión ordinaria dentro de los seis primeros meses de cada ejercicio para examinar gestión, cuentas del ejercicio anterior y aplicación del resultado. No se logró cotejar en esta revisión que el texto permanezca literalmente inalterado en la edición concordada GOC-2026-496-ES12. | Abierta |
+| A9-U03 | Delimitación del primer ejercicio social frente al primer año fiscal regulado por la Ley 113/2012 y sus normas complementarias. | Evita que la regla estatutaria se interprete como modificación de períodos o hechos imponibles. | El artículo 5, inciso b), de la Ley 113/2012 concordada (GOC-2026-19-ES1) define el año fiscal ordinario como período de doce meses coincidente con el año natural y dispone que el primer año fiscal comienza cuando el contribuyente incurre en el hecho imponible y termina cuando cese su ocurrencia. Esto confirma que no debe equipararse sin más el primer ejercicio social al primer año fiscal. Falta cotejar normas tributarias especiales aplicables al caso concreto. | Parcialmente cerrada; reglas especiales pendientes |
 | A9-U04 | Coherencia transversal con las disposiciones estatutarias posteriores sobre cuentas, gestión y aplicación del resultado. | Puede afectar la ejecutabilidad y coherencia sistemática del conjunto. | Recuperar y contrastar los artículos correspondientes cuando estén redactados y aprobados. | Abierta |
 
 ## 11. Reservas y actuaciones externas
@@ -160,7 +160,7 @@ La fecha cierta permite organizar el cierre contable anual, la preparación de c
 
 ## 12. Conclusión técnica
 
-La redacción aprobada fija el cierre del ejercicio social el 31 de diciembre de cada año y establece que el primer ejercicio comienza en la fecha de inscripción registral y finaliza el 31 de diciembre de ese año. La solución satisface la exigencia estatutaria, facilita la organización anual de la sociedad y preserva la aplicación independiente de las reglas tributarias.
+La redacción aprobada fija el cierre del ejercicio social el 31 de diciembre de cada año y establece que el primer ejercicio comienza en la fecha de inscripción registral y finaliza el 31 de diciembre de ese año. El requisito legal de consignar una fecha de cierre está confirmado por el artículo 33.1, inciso e), del DL 88/2024 concordado. La distinción entre ejercicio social y año fiscal queda respaldada por el artículo 5, inciso b), de la Ley 113/2012 concordada. La validación jurídica integral continúa pendiente del cotejo del artículo 71.1.a) vigente, de las reglas tributarias especiales y de las pruebas transversales.
 
 ## 13. Auditoría de concisión
 
