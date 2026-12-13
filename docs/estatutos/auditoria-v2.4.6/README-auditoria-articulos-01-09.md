@@ -161,3 +161,21 @@ No se asignaron puntuaciones. No se registraron pruebas como superadas sin evide
 6. Cerrar los diez criterios y las matrices de puntuación únicamente después de las correcciones y repeticiones de pruebas.
 
 **Este avance no altera la rama main, no modifica los artículos limpios, no crea Pull Request y no equivale a validación, aprobación o autorización de integración.**
+
+
+## 18. Segunda pasada crítica adversarial
+
+Se documentó una segunda pasada crítica en los ocho expedientes, realizada por el mismo analista en una etapa separada. No se califica como revisión independiente. La pasada identificó riesgos de interpretación y ejecutabilidad en cada artículo; sus conclusiones son observaciones internas que deberán contrastarse con fuentes normativas completas y, cuando proceda, corregirse en los textos propuestos.
+
+| Artículo | Hallazgo adversarial principal | Estado |
+|---|---|---|
+| 1 | Posible automatismo en el cambio de denominación al incorporarse socios; divergencia con expediente correctivo | Requiere solución normativa y documental |
+| 2 | S.U.R.L. descrita potencialmente como forma autónoma; jerarquía de fuentes y órganos imprecisa | Requiere precisión conceptual |
+| 3 | Posible lectura exhaustiva de la excepción del art. 81; cotejo literal pendiente | Requiere precisión de alcance |
+| 4 | Acuerdo societario no debe confundirse con trámite administrativo, formalización e inscripción | Requiere precisión procedimental |
+| 6 | Duración indeterminada no excluye disolución legal; riesgo bajo en el texto aislado | Mantener y armonizar |
+| 7 | Personalidad, inicio de operaciones y habilitación sectorial son planos distintos | Mantener sujeto a armonización sectorial |
+| 8 | Secuencia procedimental generalizada para establecimientos | Defecto de precisión confirmado; requiere corrección |
+| 9 | Posible confusión entre ejercicio social, período fiscal y obligaciones contables | Requiere cotejo y armonización |
+
+La segunda pasada no cierra las pruebas societarias ni la evaluación numérica. La puntuación de cada artículo permanece sin asignar y los diez criterios no están cerrados.
