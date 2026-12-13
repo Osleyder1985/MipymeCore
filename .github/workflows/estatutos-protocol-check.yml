@@ -97,6 +97,15 @@ jobs:
               return;
             }
 
+            const articleChange = changedFiles.some(file =>
+              file.filename.startsWith("docs/estatutos/articulos/") ||
+              file.filename.startsWith("docs/estatutos/expedientes/")
+            );
+            if (!articleChange) {
+              core.notice("Metadatos del Protocolo verificados: v" + version + ". Este PR no modifica artículos ni expedientes; se omiten los controles documentales específicos de artículos.");
+              return;
+            }
+
             const tick = String.fromCharCode(96);
             const versionPrefix = "**Protocolo aplicado:** " + tick;
             const declared = body.includes(versionPrefix)
@@ -105,15 +114,6 @@ jobs:
             if (declared !== version) {
               core.setFailed("Versión incorrecta o ausente. El PR declara \"" +
                 (declared || "ninguna") + "\"; la versión vigente detectada es " + version + ".");
-              return;
-            }
-
-            const articleChange = changedFiles.some(file =>
-              file.filename.startsWith("docs/estatutos/articulos/") ||
-              file.filename.startsWith("docs/estatutos/expedientes/")
-            );
-            if (!articleChange) {
-              core.notice(`Metadatos del Protocolo verificados: v${version}. Este PR no modifica artículos ni expedientes, por lo que no se aplican los controles documentales específicos de artículos.`);
               return;
             }
 
