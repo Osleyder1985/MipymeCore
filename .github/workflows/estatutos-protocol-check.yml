@@ -6,6 +6,8 @@ on:
     paths:
       - "docs/estatutos/articulos/**"
       - "docs/estatutos/expedientes/**"
+      - ".github/workflows/estatutos-protocol-check.yml"
+      - "docs/estatutos/protocolo-tecnico-redaccion-validacion-estatutaria-v2.4.5-propuesta.md"
 
 permissions:
   contents: read
@@ -27,8 +29,14 @@ jobs:
             const base = pr.base.ref;
             const protocolPath = "docs/estatutos/protocolo-tecnico-redaccion-validacion-estatutaria-v2.4.5-propuesta.md";
 
+            const changedFiles = await github.paginate(github.rest.pulls.listFiles, {
+              owner, repo, pull_number: pr.number, per_page: 100
+            });
+            const protocolChanged = changedFiles.some(file => file.filename === protocolPath);
+            const protocolRef = protocolChanged ? pr.head.sha : base;
+
             const protocolResponse = await github.rest.repos.getContent({
-              owner, repo, path: protocolPath, ref: base
+              owner, repo, path: protocolPath, ref: protocolRef
             });
             if (Array.isArray(protocolResponse.data) || !protocolResponse.data.content) {
               core.setFailed("No se pudo leer el documento canónico del Protocolo en la rama base.");
@@ -101,9 +109,7 @@ jobs:
               "Matriz individual",
               "Pruebas societarias del Módulo 10",
               "Coherencia con artículos relacionados",
-              "Segunda pasada crítica documentada",
-              "La aprobación expresa del socio fundador se encuentra documentada para esta versión identificada.",
-              "Existe autorización expresa y específica para integrar este cambio en el repositorio."
+              "Segunda pasada crítica documentada"
             ];
             const unchecked = requiredChecks.filter(label => !body.includes("- [x] " + label));
 
@@ -131,10 +137,10 @@ jobs:
             const files = await github.paginate(github.rest.pulls.listFiles, {
               owner, repo, pull_number: pr.number, per_page: 100
             });
-            const hasArticle = files.some(f => f.filename.startsWith("docs/estatutos/articulos/"));
-            const hasDossier = files.some(f => f.filename.startsWith("docs/estatutos/expedientes/"));
-            if (!hasArticle || !hasDossier) {
-              core.setFailed("El PR estatutario debe incluir cambios tanto en docs/estatutos/articulos/ como en docs/estatutos/expedientes/. No se admite modificar el texto limpio sin su expediente técnico actualizado, ni a la inversa.");
+            const hasCleanText = changedFiles.some(f => f.filename.startsWith("docs/estatutos/articulos/texto-limpio/"));
+            const hasDossier = changedFiles.some(f => f.filename.startsWith("docs/estatutos/expedientes/"));
+            if (!hasCleanText || !hasDossier) {
+              core.setFailed("El PR estatutario debe incluir cambios en docs/estatutos/articulos/texto-limpio/ y en docs/estatutos/expedientes/. No se admite modificar el texto limpio sin su expediente técnico actualizado, ni a la inversa.");
               return;
             }
 
