@@ -69,3 +69,57 @@ No se propone todavía una redacción sustitutiva. Primero se completará el cot
 
 ## 8. Conclusión provisional
 Los hallazgos y actuaciones necesarias están identificados, pero la evidencia reunida no permite declarar el artículo técnicamente validado conforme a v2.4.6 ni asignarle puntuación. Esto no significa que el artículo sea inválido; significa que la auditoría no ha completado los controles exigidos.
+
+## 9. Cotejo normativo efectuado — personalidad jurídica y responsabilidad patrimonial
+
+**Fecha de consulta:** 12 de diciembre de 2026.  
+**Fuentes:** Decreto-Ley 88/2024, texto anotado y concordado, GOC-2026-496-ES12; Decreto-Ley 133/2026, GOC-2026-475-O71.
+
+### 9.1. Personalidad jurídica
+
+El artículo 14 del Decreto-Ley 88/2024 dispone que la sociedad se constituye mediante escritura pública y se inscribe en el Registro Mercantil, y que adquiere personalidad jurídica con esa inscripción. El apartado 1 del artículo estatutario refleja correctamente ese momento de adquisición de personalidad.
+
+### 9.2. Regla general de responsabilidad
+
+El artículo 15.1 del Decreto-Ley 88/2024 caracteriza la sociedad de responsabilidad limitada por su personalidad jurídica propia, capital dividido en participaciones sociales y aportaciones de los socios, quienes no responden personalmente de las deudas sociales. El artículo 5.3 establece que la sociedad responde con su patrimonio por las obligaciones allí enumeradas y las demás derivadas del ordenamiento.
+
+El apartado 2 del texto estatutario es compatible con esa regla general: atribuye la responsabilidad a la sociedad y a su patrimonio propio.
+
+### 9.3. Excepción legal del artículo 81
+
+El artículo 81 del Decreto-Ley 88/2024 establece literalmente:
+
+«Excepcionalmente, los socios responden con su patrimonio por las deudas de la mipyme cuando en beneficio personal la utilicen para la comisión de fraudes o hechos de los cuales se deriven daños y perjuicios a otros socios, a terceros o al Estado».
+
+El apartado 3 del artículo estatutario reproduce sustancialmente los elementos de esa excepción: carácter excepcional, beneficio personal, utilización de la sociedad, comisión de fraudes o hechos dañosos, y sujetos perjudicados. No se aprecia, en la comparación textual preliminar, que el artículo estatutario amplíe el catálogo de perjudicados ni que elimine el elemento de beneficio personal.
+
+### 9.4. Observación de técnica normativa
+
+La expresión «por su sola condición de socios» no aparece literalmente en el artículo 15.1, pero explica la regla de separación patrimonial y no parece alterar su sentido si se conserva la excepción legal. La remisión expresa al artículo 81 aporta trazabilidad.
+
+Debe evitarse, no obstante, que la frase «en el supuesto excepcional previsto en el artículo 81» se interprete como una enumeración cerrada de todas las posibles responsabilidades personales que puedan derivarse de otras normas imperativas. El artículo 81 contiene la excepción societaria específica a la responsabilidad limitada, pero no desplaza otros regímenes de responsabilidad que resulten aplicables por conductas distintas.
+
+### 9.5. Criterio técnico provisional
+
+**No se identifica, en esta comparación, un defecto sustantivo en los apartados 1 y 2.** El apartado 3 reproduce sustancialmente la excepción del artículo 81. Se recomienda una precisión técnica para dejar claro que la limitación de responsabilidad opera por la condición de socio y sin perjuicio de otras responsabilidades personales que puedan derivarse de la legislación vigente por títulos jurídicos distintos.
+
+No se propone todavía una redacción sustitutiva ni se asigna puntuación. La validación final depende de la comprobación visual del texto oficial concordado y de la coherencia con las cláusulas de responsabilidad de administradores, socios, órganos y liquidadores.
+
+### 9.6. Pruebas específicas
+
+| ID | Escenario | Control | Estado |
+|---|---|---|---|
+| A3-P01 | Constitución aún no inscrita | No atribuir personalidad jurídica antes de la inscripción | Regla legal identificada |
+| A3-P02 | Sociedad inscrita | Personalidad jurídica desde inscripción | Compatible con DL 88 art. 14 |
+| A3-P03 | Deuda contractual ordinaria | Responde la sociedad con su patrimonio | Compatible con DL 88 arts. 5.3 y 15.1 |
+| A3-P04 | Socio no participa en fraude ni obtiene beneficio personal | No extender automáticamente la excepción del art. 81 | Pendiente de prueba interpretativa completa |
+| A3-P05 | Socio utiliza la sociedad en beneficio personal para fraude con daños | Aplicación de excepción legal art. 81 | Texto estatutario sustancialmente coincidente |
+| A3-P06 | Responsabilidad personal de administrador por otro título legal | No excluir regímenes distintos del art. 81 | Requiere armonización con capítulo de administración y responsabilidad |
+
+### 9.7. Fuentes y límites
+
+- GOC-2026-496-ES12, Decreto-Ley 88/2024 anotado y concordado: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
+- Texto reproducido del artículo 81 y artículos 14–15: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-88-de-2024-de-consejo-de-estado
+- Extracto del artículo 81 en reproducción de Gaceta Oficial: https://www.cubasindical.org/wp-content/uploads/2024/09/gaceta-actores-no-estatales-118-2024.pdf
+
+**Limitación:** el cotejo literal se ha efectuado con transcripciones de la Gaceta identificada, pero aún no se ha incorporado al expediente el PDF oficial descargado directamente del portal de la Gaceta ni la comprobación visual de la página correspondiente. La validación formal queda pendiente.
