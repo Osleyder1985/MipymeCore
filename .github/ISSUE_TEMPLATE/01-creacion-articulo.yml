@@ -1,0 +1,88 @@
+name: "Estatutos — creación de artículo"
+description: "Iniciar la elaboración de un artículo estatutario bajo el Protocolo vigente."
+title: "[ESTATUTOS][CREACIÓN] Art. "
+labels: ["estatutos", "creacion-articulo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Regla obligatoria
+        Este Issue no autoriza a redactar al margen del **Protocolo Técnico de Redacción y Validación Estatutaria vigente**. Antes de comenzar, consulta la versión canónica en `docs/estatutos/`. La validación del Issue no equivale a validación jurídica del artículo ni autoriza su integración.
+  - type: input
+    id: protocolo
+    attributes:
+      label: Versión exacta del Protocolo consultado
+      description: "Indica número de versión y confirma que coincide con la versión vigente del documento canónico."
+      placeholder: "2.4.6"
+    validations:
+      required: true
+  - type: input
+    id: articulo
+    attributes:
+      label: Capítulo y número del artículo
+      placeholder: "Capítulo II — Artículo 10"
+    validations:
+      required: true
+  - type: input
+    id: titulo
+    attributes:
+      label: Título o materia del artículo
+    validations:
+      required: true
+  - type: textarea
+    id: finalidad
+    attributes:
+      label: Finalidad y problema jurídico que debe resolver
+      description: "Define qué debe regularse, por qué corresponde a los Estatutos y qué resultado societario se busca."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Investigación normativa inicial
+      description: "Identifica normas, números/años, órganos emisores, Gaceta Oficial, artículos concretos, modificaciones y vigencia. Incluye enlaces o rutas a las fuentes oficiales. No inventes referencias."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: hechos
+    attributes:
+      label: Hechos, decisiones y escenarios
+      description: "Distingue situación actual, decisiones efectivamente adoptadas, posibilidades futuras, condiciones habilitantes y efectos jurídicos. No conviertas hipótesis en hechos ni facultades en obligaciones."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: relaciones
+    attributes:
+      label: Coherencia y dependencias estatutarias
+      description: "Indica artículos relacionados, órganos, sujetos, derechos, obligaciones, procedimientos y posibles efectos transversales. Si no hay dependencias conocidas, justifícalo."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: riesgos
+    attributes:
+      label: Riesgos y lectura adversarial
+      description: "Identifica ambigüedades, vacíos, contradicciones, abusos posibles, bloqueos, conflictos de interés y efectos no deseados."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: ficha
+    attributes:
+      label: Ficha técnica y evidencias previstas
+      description: "Indica dónde se conservará la ficha obligatoria de 18 componentes, la matriz individual de 100 puntos, las pruebas societarias y las fuentes. Adjunta o enlaza los documentos disponibles."
+      render: markdown
+    validations:
+      required: true
+  - type: checkboxes
+    id: compromiso
+    attributes:
+      label: Compromiso de cumplimiento
+      options:
+        - label: "He leído el Protocolo vigente y me comprometo a aplicar sus doce módulos, controles y reglas obligatorias, sin sustituirlos por esta plantilla."
+          required: true
+        - label: "Entiendo que la aprobación del Issue no valida el artículo, no aprueba su texto y no autoriza su integración."
+          required: true
