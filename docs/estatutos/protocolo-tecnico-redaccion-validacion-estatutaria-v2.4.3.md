@@ -5,7 +5,7 @@
 
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba.  
 **Repositorio de referencia:** MipymeCore.  
-**Versión anterior sustituida:** 2.3.  
+**Versión vigente de referencia:** 2.3.  
 **Versión base de revisión:** 2.4.2.  
 **Estado de esta versión:** Integrada documentalmente en `main` mediante el Pull Request #77, fusionado mediante squash. La fusión acredita su incorporación al repositorio, pero no se utiliza por sí sola como prueba de aprobación expresa del socio fundador. Hasta que esa aprobación quede respaldada por una decisión verificable, la versión 2.4.3 se mantiene identificada como documento incorporado cuya vigencia metodológica está pendiente de confirmación. La aprobación e integración del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
 
@@ -1613,7 +1613,7 @@ La versión consolidada contendrá exclusivamente los textos aprobados. Las prop
 
 # X. DISPOSICIÓN DE APLICACIÓN Y VIGENCIA INTERNA
 
-La versión 2.4.3 fue incorporada a `main` mediante el Pull Request #77, fusionado mediante squash. Esta incorporación acredita la integración documental, pero no demuestra por sí sola la aprobación expresa del socio fundador. En consecuencia, la declaración de la versión 2.4.3 como metodología vigente y su sustitución formal de la versión 2.3 quedan pendientes de comprobar mediante una decisión expresa verificable. La versión 2.3 se conserva en todo caso como antecedente documental.
+La versión 2.4.3 fue incorporada documentalmente a `main` mediante el Pull Request #77, fusionado mediante squash. Esta incorporación acredita su presencia en el repositorio, pero no demuestra por sí sola la aprobación expresa del socio fundador. Mientras no exista evidencia verificable de esa aprobación, la versión 2.3 conserva la condición de metodología vigente del proyecto. La versión 2.4.3 permanece como propuesta incorporada, pendiente de aprobación expresa y de la correspondiente decisión sobre su vigencia.
 
 Hasta que se compruebe la aprobación expresa de esta versión, su contenido podrá consultarse como propuesta documental incorporada, pero no se declarará vigente por el solo hecho de su fusión. Esta precisión no modifica retroactivamente las decisiones expresas del socio fundador ni convierte propuestas anteriores en artículos aprobados o integrados.
 
@@ -1627,7 +1627,7 @@ La aprobación e integración del Protocolo no implica la aprobación anticipada
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
 | Versión | 2.4.3 |
-| Versión anterior sustituida | 2.3 |
+| Versión vigente de referencia | 2.3 |
 | Versión base corregida | 2.4.2 |
 | Estado | Integrada documentalmente mediante el Pull Request #77; aprobación expresa y vigencia metodológica pendientes de comprobación documental |
 | Módulos | 12, sin modificaciones |
