@@ -1,71 +1,68 @@
 # EXPEDIENTE DE REEVALUACIÓN TÉCNICA — ARTÍCULO 09. EJERCICIO SOCIAL Y FECHA DE CIERRE
 
-**Sociedad:** JABEZ S.U.R.L.
-**Capítulo:** I. Disposiciones Generales
-**Protocolo:** versión 2.4.6, vigente e integrada en main mediante PR #89.
-**Rama de auditoría:** audit/estatutos-articulos-01-09-protocolo-v2.4.6
-**Estado:** reevaluación inicial; validación final pendiente.
+**Sociedad:** JABEZ S.U.R.L.  
+**Protocolo:** v2.4.6. **Rama:** `audit/estatutos-articulos-01-09-protocolo-v2.4.6`  
+**Estado:** investigación jurídica ampliada; validación final pendiente.
 
 ## 1. Texto limpio examinado
-El texto limpio examinado es el archivo docs/estatutos/articulos/texto-limpio/articulo-09-ejercicio-social.md de main. Esta ficha no lo sustituye ni lo modifica.
+`docs/estatutos/articulos/texto-limpio/articulo-09-ejercicio-social.md` en `main`:
 
-## 2. Hallazgo preliminar específico
-El texto fija cierre anual al 31 de diciembre y primer ejercicio desde inscripción hasta ese cierre. Debe mantenerse la distinción con año fiscal. Expediente anterior identifica P-01 a P-06 y P-07 pendiente; coherencia con arts. 68 y 79–86 aún no disponible como texto aprobado. No declarar superada prueba pluripersonal ni armonización contable integral.
+> **Artículo 9. Ejercicio social y fecha de cierre.**  
+> 1. Los ejercicios sociales posteriores al primero coincidirán con el año natural y cerrarán el 31 de diciembre de cada año.  
+> 2. El primer ejercicio social comenzará en la fecha de inscripción de la sociedad en el Registro Mercantil y finalizará el 31 de diciembre de ese año.
 
-## 3. Trabajo jurídico necesario para cerrar el artículo
-Cotejar DL 88/2024 art. 33 inciso d), art. 14 y art. 71.1.a) vigente; Ley 113/2012 art. 5 b) concordada. Revalidar primer ejercicio, fechas límite, ejercicio ordinario, aprobación de cuentas, separación fiscal y escenario pluripersonal.
+El texto limpio no se ha modificado.
 
-## 4. Clasificación jurídica
-La clasificación definitiva registrará separadamente origen de la regla, régimen normativo (imperativo, dispositivo, supletorio u otro fundamentado) y modalidad (obligación, prohibición, facultad, derecho, condición, requisito, procedimiento, competencia o regla aclaratoria). No se asigna clasificación definitiva sin cotejo del precepto aplicable.
+## 2. Marco normativo y precisión de referencias
+- **DL 88/2024, art. 33.1, inciso e), según DL 133/2026:** exige que los Estatutos expresen la fecha de cierre del ejercicio social. Es importante utilizar la nueva letra e): el DL 133/2026 insertó el inicio de operaciones como inciso d).
+- **DL 88/2024, art. 14:** la inscripción en el Registro Mercantil determina la adquisición de personalidad jurídica; sirve como hito objetivo para el inicio del primer ejercicio, si así se dispone estatutariamente.
+- **DL 88/2024, art. 71.1 a):** debe cotejarse en su versión vigente y concordada antes de afirmar obligaciones concretas sobre formulación o aprobación de estados financieros.
+- **Ley 113/2012, art. 5 b):** referencia tributaria a comprobar en su texto oficial y concordado. No debe confundirse ejercicio social con período fiscal ni atribuir a la norma tributaria un mandato societario sin cotejo.
+- La Resolución 2/2026 regula trámites de creación, pero no determina por sí misma el período contable ordinario de la sociedad.
 
-## Aplicación del Protocolo v2.4.6
-**Estado:** reevaluación documental inicial; no es validación técnica final ni aprobación del texto.
+## 3. Hallazgos
+### 3.1 Cierre anual
+El 31 de diciembre es una fecha cierta y compatible con la coincidencia de los ejercicios posteriores con el año natural. Satisface de manera clara la exigencia de fijar fecha de cierre.
 
-### Doce módulos
-1. Investigación jurídica y documental: pendiente de completar con fuentes oficiales conservadas.
-2. Control de vigencia: pendiente de reconstrucción normativa y fecha de corte.
-3. Clasificación jurídica: pendiente en tres ejes (origen, régimen normativo y modalidad).
-4. Diseño jurídico: análisis inicial; cierre tras cotejo normativo.
-5. Técnica de redacción: revisión inicial; requiere segunda pasada crítica.
-6. Coherencia sistemática: parcial; depende de artículos relacionados.
-7. Riesgos y protección societaria: análisis inicial; falta registro completo.
-8. Pruebas de funcionamiento: pendientes de ejecución y evidencia.
-9. Evaluación individual: no puntuada; no asignar nota sin evidencia reproducible.
-10. Revisión crítica: pendiente.
-11. Control documental y trazabilidad: expediente separado en rama de auditoría.
-12. Integración y aprobación: no solicitadas ni autorizadas por esta auditoría.
+### 3.2 Primer ejercicio
+La regla que inicia el primer ejercicio en la fecha de inscripción mercantil es coherente con el nacimiento de la personalidad jurídica. Su cierre el 31 de diciembre produce un primer período corto cuando la inscripción ocurre durante el año; no debe interpretarse como ejercicio completo de doce meses.
 
-### Diez criterios
-| Criterio | Estado inicial |
-|---|---|
-| Fundamento | Parcial; cotejo oficial pendiente |
-| Ubicación | Aparentemente adecuado; validar estructura maestra |
-| Precisión | Requiere revisión conforme a hallazgos |
-| Concisión | Revisión inicial; no equivale a aprobación |
-| Legalidad | No concluida |
-| Coherencia | Parcial; depende de artículos relacionados |
-| Uniformidad terminológica | Pendiente de cotejo integral |
-| Aplicabilidad | Requiere pruebas societarias |
-| Adecuación societaria | Requiere pruebas S.U.R.L. y S.R.L. |
-| Separación documental | Cumplida en esta ficha; texto limpio separado |
+### 3.3 Ejercicio social y período fiscal
+El artículo regula el ejercicio social. No debe afirmar ni insinuar que la fecha elegida altera períodos, obligaciones, vencimientos o reglas de determinación tributaria que establezca la legislación fiscal.
 
-### Matriz individual de 100 puntos
-No se asigna puntuación en esta etapa. Debe aplicarse la matriz y las rúbricas de los apartados 11.5 y 11.5.1. El umbral 95/100 y la ausencia de defectos críticos/mayores son condiciones acumulativas.
+### 3.4 Dependencia de la contabilidad y cuentas anuales
+La redacción no regula por sí sola formulación, aprobación, presentación, auditoría, reservas, distribución de utilidades ni rendición de cuentas. Esas materias corresponden a otros artículos y normas. La prueba de coherencia queda abierta hasta disponer de los arts. 68 y 79–86 en versión aprobada.
 
-### Segunda pasada crítica
-Pendiente. Si la realiza el mismo analista, se identificará como segunda pasada crítica, no como revisión independiente.
+## 4. Clasificación jurídica provisional
+- **Origen:** art. 33.1 e) DL 88/2024, modificado por DL 133/2026; art. 14 para el hito registral; normas contables y tributarias complementarias.
+- **Régimen:** obligación de fijar fecha de cierre; opción estatutaria de cierre al 31 de diciembre y primer ejercicio desde inscripción, sujeta a las normas contables y fiscales imperativas.
+- **Modalidad:** regla temporal/organizativa y determinación estatutaria.
 
-### Estado documental
-Texto limpio localizado en main; expediente en rama separada; aprobación del contenido de esta auditoría no presumida; autorización de integración no otorgada; integración no realizada.
+## 5. Pruebas funcionales
+| ID | Supuesto | Resultado esperado | Estado |
+|---|---|---|---|
+| A9-P01 | Inscripción el 1 de enero | Primer ejercicio desde inscripción hasta 31 de diciembre | Pendiente |
+| A9-P02 | Inscripción durante el año | Primer ejercicio abreviado, sin fingir doce meses completos | Pendiente |
+| A9-P03 | Inscripción el 31 de diciembre | Primer ejercicio termina en esa fecha; verificar tratamiento contable aplicable | Pendiente |
+| A9-P04 | Ejercicio posterior | Coincide con año natural y cierra el 31 de diciembre | Pendiente |
+| A9-P05 | Obligación fiscal con período propio | Prevalece el período establecido por la legislación tributaria | Pendiente |
+| A9-P06 | Aprobación de cuentas | Se aplica el procedimiento previsto en los artículos correspondientes y la ley | Pendiente |
+| A9-P07 | Incorporación de nuevos socios durante el año | No se reinicia ni altera por sí sola la fecha de cierre | Pendiente |
+| A9-P08 | Pérdidas, reservas y distribución de utilidades | Se aplican las reglas contables y estatutarias sin anticipar resultados | Pendiente |
 
-## 5. Pruebas societarias
-Las pruebas aplicables deberán registrar identificador, supuesto, actores, secuencia, fundamento, resultado esperado, resultado obtenido, evidencia, defectos, corrección y estado. Se examinarán los escenarios unipersonal y pluripersonal y las situaciones adversariales pertinentes. No se marca ninguna prueba como superada sin ejecución documentada.
+## 6. Dependencias
+Artículos 7, 68 y 79–86; normas de contabilidad, información financiera, reservas, utilidades, pérdidas y obligaciones tributarias. La prueba P-07 del expediente histórico no puede cerrarse sin revisar el contenido completo de esos artículos y sus relaciones.
 
-## 6. Dependencias transversales
-Artículos 7, 68 y 79–86, además de normas de contabilidad, cuentas, reservas y aplicación de resultados.
+## 7. Decisión técnica provisional
+La estructura del artículo es clara y, en principio, compatible con el nuevo art. 33.1 e). No se propone cambio de fecha. La decisión final queda condicionada a:
+1. cotejar el art. 71.1 a) del DL 88 y la Ley 113/2012 en fuente oficial vigente;
+2. comprobar el tratamiento contable del primer ejercicio abreviado y del supuesto de inscripción el 31 de diciembre;
+3. armonizar los artículos 68 y 79–86 cuando sus textos estén aprobados.
 
-## 7. Decisión sobre el texto
-No se propone todavía una redacción sustitutiva. Primero se completará el cotejo normativo y funcional. Toda modificación material se presentará separadamente, con comparación de texto, fundamento, impacto transversal y aprobación expresa vinculada a una versión identificada.
+## 8. Protocolo v2.4.6
+Investigación ampliada, pero no están cerrados los 18 componentes, los diez criterios, las pruebas ejecutadas, la puntuación ponderada ni la segunda pasada crítica. No se declara validación final ni se asigna nota.
 
-## 8. Conclusión provisional
-Los hallazgos y actuaciones necesarias están identificados, pero la evidencia reunida no permite declarar el artículo técnicamente validado conforme a v2.4.6 ni asignarle puntuación. Esto no significa que el artículo sea inválido; significa que la auditoría no ha completado los controles exigidos.
+## 9. Fuentes y cautela
+- DL 133/2026, GOC-2026-475-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026, [reproducción consultable del Diario Oficial](https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012).
+- Resolución 2/2026, GOC-2026-478-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026, [texto consultable](https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales).
+- Los textos consultados identifican las Gacetas, pero no sustituyen la copia oficial completa ni el cotejo visual. El análisis de la Ley 113 y del artículo 71.1 a) permanece pendiente de fuente oficial.
