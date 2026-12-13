@@ -69,3 +69,63 @@ No se propone todavía una redacción sustitutiva. Primero se completará el cot
 
 ## 8. Conclusión provisional
 Los hallazgos y actuaciones necesarias están identificados, pero la evidencia reunida no permite declarar el artículo técnicamente validado conforme a v2.4.6 ni asignarle puntuación. Esto no significa que el artículo sea inválido; significa que la auditoría no ha completado los controles exigidos.
+
+## 9. Cotejo normativo efectuado — denominación y pluralidad de socios
+
+**Fecha de consulta:** 12 de diciembre de 2026.  
+**Fuente normativa de referencia:** Decreto-Ley 88/2024, texto anotado y concordado, Gaceta Oficial No. 12, Edición Especial, 7 de septiembre de 2026, identificador GOC-2026-496-ES12; Decreto-Ley 133/2026, Gaceta Oficial No. 71, Edición Ordinaria, 2 de septiembre de 2026, identificador GOC-2026-475-O71.
+
+### 9.1. Reglas comprobadas
+
+1. El artículo 16.1 del Decreto-Ley 88/2024, en su texto concordado, exige que la denominación consigne «Sociedad de Responsabilidad Limitada» o «S.R.L.», o «Sociedad Unipersonal de Responsabilidad Limitada» o «S.U.R.L.», según sea el caso. La norma distingue ambas expresiones en función de la situación societaria.
+2. El artículo 15.2 del Decreto-Ley 88/2024 establece que estas sociedades pueden ser propiedad de uno o más socios. La pluralidad de propietarios está legalmente contemplada.
+3. El artículo 57.1 dispone que la decisión sobre la incorporación de un nuevo socio a una sociedad privada corresponde a la Junta General de Socios. El artículo 57.2 establece que esa incorporación se hace efectiva con la inscripción en el Registro Mercantil de la escritura notarial.
+4. El Decreto-Ley 133/2026 modificó, entre otros, los artículos 16, 17, 18, 19, 21, 22 y 24 del Decreto-Ley 88/2024, pero no incluyó el artículo 57 en la relación de artículos modificados de su artículo 2. Por ello, el texto de los apartados 57.1 y 57.2 de la norma de 2024 debe cotejarse como regla no modificada por ese decreto-ley.
+5. La disposición del artículo 16.1 no autoriza a mantener la expresión S.U.R.L. cuando la sociedad ya tenga más de un socio; tampoco establece, por sí sola, el procedimiento completo para modificar y hacer constar registralmente la denominación en el supuesto de incorporación.
+
+### 9.2. Consecuencia para la redacción actual
+
+El apartado 2 del texto limpio acierta al vincular el cambio de expresión societaria con la inscripción de la incorporación, pues el artículo 57.2 conecta la eficacia de esa incorporación con su inscripción registral. Sin embargo, la frase «su denominación social será» puede leerse como si el cambio de denominación se produjera automáticamente, sin que el acto notarial y registral que corresponda recoja la actualización de la denominación y de los Estatutos.
+
+La norma consultada no permite concluir, sin examinar el procedimiento completo y la práctica registral aplicable, que la sola inscripción de la incorporación actualice automáticamente el asiento de denominación sin que la escritura contenga las modificaciones necesarias. Tampoco permite afirmar que deba tramitarse un procedimiento externo separado de reserva o aprobación de nombre como condición de validación técnica del artículo.
+
+### 9.3. Criterio técnico provisional
+
+La solución estatutaria debe expresar tres cosas, sin confundirlas:
+
+a) Mientras exista un solo socio, la denominación estatutaria es «JABEZ, Sociedad Unipersonal de Responsabilidad Limitada», abreviadamente «JABEZ S.U.R.L.».
+
+b) Cuando se apruebe la incorporación de otro socio y esta se haga efectiva mediante la inscripción registral exigida por el artículo 57.2, la sociedad tendrá pluralidad de socios y deberá utilizar la indicación societaria «Sociedad de Responsabilidad Limitada» o «S.R.L.», conforme al artículo 16.1.
+
+c) La escritura notarial de incorporación y la actualización de los Estatutos/asiento registral deberán coordinarse en el mismo proceso cuando legalmente proceda; no se debe redactar una mutación automática que prescinda de la formalización documental y registral exigible.
+
+**No se recomienda mantener la formulación actual sin una precisión sobre la formalización y constancia registral de la nueva denominación.** La redacción definitiva queda pendiente de cotejar el procedimiento íntegro de la Resolución 2/2026 y las reglas registrales/notariales vigentes, especialmente el contenido de la escritura modificativa y la inscripción del cambio de denominación.
+
+### 9.4. Propuesta de trabajo para la siguiente versión — no aprobada
+
+La futura redacción deberá conservar la denominación actual y prever que, una vez aprobada la incorporación y formalizada e inscrita conforme al artículo 57, la denominación se adecuará a la forma pluripersonal, haciendo constar la nueva denominación en la escritura y en el Registro Mercantil según el procedimiento legal aplicable.
+
+Esta es una directriz de redacción, no un texto estatutario aprobado ni una conclusión sobre la calificación de la denominación concreta «JABEZ».
+
+### 9.5. Pruebas del artículo 1
+
+| ID | Escenario | Resultado jurídico que debe verificarse | Estado |
+|---|---|---|---|
+| A1-P01 | Constitución con socio único | Denominación incluye S.U.R.L. | Superada en el plano textual; falta cotejo final con expediente de constitución |
+| A1-P02 | Permanencia de un solo socio | Se mantiene denominación S.U.R.L. | Compatible con el texto; requiere revisión de coherencia |
+| A1-P03 | Acuerdo de incorporación de un segundo socio | Competencia y documentación del acuerdo conforme a arts. 57 y 78 | Pendiente de análisis de socio único/Junta General |
+| A1-P04 | Otorgamiento e inscripción de escritura de incorporación | La incorporación se hace efectiva con inscripción conforme al art. 57.2 | Regla legal identificada; falta ejecutar revisión documental del procedimiento |
+| A1-P05 | Sociedad con dos o más socios | Denominación emplea S.R.L. y no S.U.R.L. | Regla del art. 16.1 identificada; formalización concreta pendiente |
+| A1-P06 | Escritura de incorporación sin actualización de denominación/Estatutos | Detectar inconsistencia y evitar desajuste registral | Pendiente de cotejo del procedimiento notarial/registral |
+| A1-P07 | Rechazo o reparo externo sobre denominación | No convertir calificación externa en defecto del equipo ni en condición de validación | Regla de Protocolo 2.4.6: no es control interno de validación |
+
+Los estados «superada» y «compatible» de la tabla se limitan al punto textual expresamente indicado; no constituyen validación integral de la prueba ni del artículo.
+
+### 9.6. Fuentes consultadas y alcance de comprobación
+
+- Gaceta Oficial No. 12, Edición Especial, 7 de septiembre de 2026, GOC-2026-496-ES12, Decreto-Ley 88/2024 anotado y concordado: https://cuba.vlex.com/vid/decreto-ley-no-88-1133638689
+- Gaceta Oficial No. 71, Edición Ordinaria, 2 de septiembre de 2026, GOC-2026-475-O71, Decreto-Ley 133/2026: https://cuba.vlex.com/vid/decreto-ley-no-133-1134294013
+- Reproducción del texto del Decreto-Ley 133/2026, incluyendo el artículo 16.1 concordado: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-133-de-2026-de-consejo-de-estado
+- Texto del Decreto-Ley 88/2024 publicado originalmente en Gaceta Oficial No. 78, 19 de agosto de 2024, incluidos artículos 15, 16 y 57: https://www.cibercuba.com/s/gacetaoficial/decreto-ley-88-de-2024-de-consejo-de-estado
+
+**Limitación documental:** la consulta web permitió identificar los textos y datos de publicación, pero no se ha incorporado todavía al expediente una copia PDF oficial descargada directamente del portal de la Gaceta Oficial ni una transcripción cotejada visualmente de las páginas relevantes. Por tanto, el cotejo literal oficial y el cierre de la matriz de trazabilidad permanecen pendientes.
