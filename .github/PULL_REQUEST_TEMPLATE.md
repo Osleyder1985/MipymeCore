@@ -4,39 +4,39 @@
 
 ## 1. Identificación y alcance
 
-- Issue relacionado: #
+- Issue relacionado: # [COMPLETAR]
 - Tipo: [ ] Creación de artículo  [ ] Modificación de artículo  [ ] Corrección documental
-- Capítulo y artículo:
-- Archivo del texto estatutario limpio:
-- Archivo de la ficha/expediente técnico:
+- Capítulo y artículo: [COMPLETAR]
+- Archivo del texto estatutario limpio: [COMPLETAR]
+- Archivo de la ficha/expediente técnico: [COMPLETAR]
 - Versión del artículo de partida (si es modificación):
 
 ## 2. Protocolo aplicable
 
 - **Protocolo aplicado:** `2.4.6`
 - Ruta del documento canónico consultado: `docs/estatutos/protocolo-tecnico-redaccion-validacion-estatutaria-v2.4.5-propuesta.md`
-- Fecha de consulta:
+- Fecha de consulta: [COMPLETAR]
 - Confirmación de que la versión indicada coincide con la vigente en la rama base: [ ] Sí
 
 ## 3. Investigación normativa — Módulos 1 y 2
 
-- Normas oficiales examinadas (denominación, número/año y órgano emisor):
-- Gaceta Oficial (número, edición y fecha):
-- Artículos/apartados/incisos aplicables:
-- Modificaciones, complementos, derogaciones y disposiciones transitorias:
-- Fecha de corte de vigencia:
-- Enlaces/rutas a las fuentes oficiales y evidencia conservada:
+- Normas oficiales examinadas (denominación, número/año y órgano emisor): [COMPLETAR]
+- Gaceta Oficial (número, edición y fecha): [COMPLETAR]
+- Artículos/apartados/incisos aplicables: [COMPLETAR]
+- Modificaciones, complementos, derogaciones y disposiciones transitorias: [COMPLETAR]
+- Fecha de corte de vigencia: [COMPLETAR]
+- Enlaces/rutas a las fuentes oficiales y evidencia conservada: [COMPLETAR]
 
 ## 4. Diseño y análisis — Módulos 3 a 9
 
-- Naturaleza y clasificación jurídica de la regla:
-- Materia que corresponde regular estatutariamente:
-- Sujetos, derechos, obligaciones, competencias y límites:
-- Procedimiento, secuencia, plazos y efectos:
-- Riesgos jurídicos y lectura adversarial:
-- Artículos relacionados y coherencia transversal:
-- Situación actual, decisiones adoptadas, escenarios eventuales y condiciones habilitantes (regla 7.11):
-- Justificación de cada decisión de diseño y de cada frase normativa:
+- Naturaleza y clasificación jurídica de la regla: [COMPLETAR]
+- Materia que corresponde regular estatutariamente: [COMPLETAR]
+- Sujetos, derechos, obligaciones, competencias y límites: [COMPLETAR]
+- Procedimiento, secuencia, plazos y efectos: [COMPLETAR]
+- Riesgos jurídicos y lectura adversarial: [COMPLETAR]
+- Artículos relacionados y coherencia transversal: [COMPLETAR]
+- Situación actual, decisiones adoptadas, escenarios eventuales y condiciones habilitantes (regla 7.11): [COMPLETAR]
+- Justificación de cada decisión de diseño y de cada frase normativa: [COMPLETAR]
 
 ## 5. Documentación obligatoria
 
@@ -51,15 +51,15 @@
 
 ## 6. Validación técnica — Módulo 11
 
-- Puntuación individual: __/100 (mínimo 95/100).
-- Defectos críticos pendientes: 0.
-- Defectos mayores pendientes: 0.
-- Criterios 11.4 (diez criterios): resultado y evidencia:
-- Controles excluyentes, técnicos y sistémicos:
-- Pruebas no superadas: 0.
-- Incertidumbres jurídicas/documentales internas esenciales pendientes: 0.
+- Puntuación individual: [COMPLETAR]/100 (mínimo 95/100).
+- Defectos críticos pendientes: [COMPLETAR].
+- Defectos mayores pendientes: [COMPLETAR].
+- Criterios 11.4 (diez criterios): resultado y evidencia: [COMPLETAR]
+- Controles excluyentes, técnicos y sistémicos: [COMPLETAR]
+- Pruebas no superadas: [COMPLETAR].
+- Incertidumbres jurídicas/documentales internas esenciales pendientes: [COMPLETAR].
 - Confirmación de que no se han convertido actuaciones reservadas a terceros en tareas, reservas o condiciones del equipo: [ ] Sí
-- Conclusión de validación técnica y responsable:
+- Conclusión de validación técnica y responsable: [COMPLETAR]
 
 ## 7. Aprobación e integración — apartado 11.9
 
