@@ -3,10 +3,10 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** I. Disposiciones Generales  
 **Artículo:** 8  
-**Estado:** Texto original aprobado e integrado en `main` mediante el Pull Request #29; texto simplificado y corregido aprobado por el usuario para su integración mediante una actualización controlada.  
+**Estado:** El texto original del Artículo 8 fue aprobado e integrado en `main` mediante el Pull Request #29. La versión simplificada y corregida fue aprobada expresamente por el usuario. La aprobación de contenido no equivale a integración documental; esta versión queda pendiente de integrar mediante el correspondiente cambio controlado en el repositorio.  
 **Issue:** #28  
 **Rama:** `articulo-08-ambito-territorial`  
-**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
+**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.4.3, versión vigente integrada en `main` mediante el Pull Request #77  
 **Documento rector:** Estructura Maestra v2.2 armonizada.
 
 ## 1. Objeto y función
@@ -112,23 +112,13 @@ El artículo contiene una materia única: el ámbito territorial. Los tres apart
 
 La regla permite que la sociedad proyecte operaciones en todo el territorio nacional sin necesidad de modificar el domicilio social por el solo hecho de actuar en otra provincia. La apertura de establecimientos conserva su régimen de solicitud, certificación, formalización e inscripción. Las operaciones de exportación e importación directas quedan sujetas a autorización previa.
 
-## 10. Evaluación conforme a los diez criterios del Protocolo v2.3
+## 10. Evaluación técnica conforme al Protocolo v2.4.3
 
-| Criterio | Resultado | Observación |
-|---|---:|---|
-| Carácter normativo | Cumple | Establece reglas estatutarias directas. |
-| Unidad temática | Cumple | Regula exclusivamente el ámbito territorial. |
-| Precisión jurídica | Cumple | Distingue actuación nacional, establecimientos y comercio exterior directo. |
-| Concisión | Cumple | Tres apartados, sin explicación dentro del texto estatutario. |
-| Legalidad | Cumple con reserva | Fundamento identificado; habilitaciones concretas dependen de cada caso. |
-| Coherencia sistemática | Cumple | No duplica domicilio, objeto ni ejercicio social. |
-| Uniformidad terminológica | Cumple | Utiliza sociedad, objeto social, establecimiento mercantil y territorio nacional. |
-| Aplicabilidad | Cumple | Ofrece una regla operativa y remisiones normativas pertinentes. |
-| Adecuación societaria | Cumple | Es compatible con la S.U.R.L. inicial y con una eventual pluralidad. |
-| Separación documental | Cumple | El texto limpio se separa del fundamento y las reservas. |
+La evaluación de esta versión debe realizarse aplicando íntegramente los criterios, controles y condiciones excluyentes establecidos en el Protocolo Técnico de Redacción y Validación Estatutaria v2.4.3.
 
-**Evaluación técnica interna:** 98/100.  
-La puntuación expresa una evaluación interna del equipo redactor conforme al Protocolo v2.3; no constituye certificación oficial, revisión independiente externa ni garantía de aceptación notarial, registral o administrativa.
+La evaluación anterior de 98/100 correspondía a una versión previa y a la metodología v2.3. Por tanto, no se conserva como puntuación ni como conclusión de validación de la redacción simplificada y corregida actualmente examinada.
+
+**Estado de evaluación:** pendiente de completar la matriz de validación de v2.4.3. Hasta entonces, no se atribuye a esta versión una puntuación global ni una validación final conforme al Protocolo vigente.
 
 ## 11. Reservas y actuaciones externas
 
@@ -145,12 +135,12 @@ Se recomienda la aprobación del texto simplificado y corregido. La cláusula re
 
 **Clasificación:** simplificar y corregir.
 
-**Observaciones sobre el texto anterior:**
-1. El apartado 1 utilizaba la expresión extensa «en todo el territorio de la República de Cuba», que puede sustituirse por «en todo el territorio nacional» sin alterar el alcance.
-2. El apartado 2 repetía la fórmula «la sociedad podrá establecer» y enumeraba requisitos en abstracto. La nueva redacción emplea «Podrá abrir» y remite al procedimiento legal establecido, sin reproducirlo.
-3. El apartado 3 («actividades fuera del territorio nacional») era excesivamente amplio y podía interpretarse como una habilitación extraterritorial general. Se sustituye por la previsión específica de exportación e importación directas y su autorización previa.
+La versión simplificada mantiene la unidad temática del artículo y distingue tres materias: actuación territorial nacional, apertura de establecimientos y operaciones de exportación e importación directas.
 
-**Resultado de la auditoría:** la nueva redacción conserva las reglas necesarias, reduce redundancias y delimita con mayor precisión la materia regulada. La evaluación técnica interna anterior de 98/100 correspondía al texto previo y no se traslada automáticamente a esta versión; la validación final requiere aplicar íntegramente las condiciones excluyentes del Protocolo v2.3.
+La redacción aprobada evita reproducir procedimientos administrativos extensos dentro de los Estatutos y remite a la legislación vigente. La revisión debe considerar los criterios, controles y condiciones de validación establecidos en el Protocolo v2.4.3.
 
-**Estado final:** texto simplificado y corregido aprobado expresamente por el usuario. Integración propuesta en rama de trabajo y Pull Request independiente; no se modifica `main` hasta la correspondiente revisión y autorización de fusión.
+La aprobación del texto por el usuario no equivale a una validación externa, notarial, registral o administrativa.
 
+**Resultado:** el texto limpio aprobado se conserva sin cambios. La presente actualización afecta exclusivamente a la trazabilidad y al expediente técnico; no modifica el contenido estatutario.
+
+**Estado final:** texto simplificado y corregido aprobado expresamente por el usuario; expediente técnico actualizado en rama de trabajo. La integración en `main` queda pendiente de revisión y autorización expresa de fusión.
