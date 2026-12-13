@@ -180,3 +180,15 @@ Control especial: DL 88/2024 arts. 5.3, 14, 15.1 y 81. Cotejar literalmente el s
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** la cláusula podría interpretarse como si el artículo 81 fuera la única fuente posible de responsabilidad personal de socios, aunque otras normas puedan establecer responsabilidades por títulos jurídicos distintos.
+- **Pregunta crítica:** ¿la redacción reproduce exactamente los elementos del artículo 81, sin añadir una exigencia subjetiva, causal o de daño que la norma no contenga?
+- **Riesgo:** una cláusula estatutaria no puede reducir responsabilidades imperativas ni ampliar arbitrariamente la excepción legal.
+- **Conclusión adversarial:** conservar la regla general de responsabilidad limitada, pero evitar presentar la excepción del artículo 81 como catálogo exhaustivo de toda responsabilidad personal prevista en el ordenamiento. Cotejo literal pendiente.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
