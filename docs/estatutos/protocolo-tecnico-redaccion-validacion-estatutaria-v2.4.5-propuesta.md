@@ -1,14 +1,14 @@
 # PROTOCOLO TÉCNICO DE REDACCIÓN Y VALIDACIÓN ESTATUTARIA
-## Versión 2.4.4 — Delimitación de la validación estatutaria y las actuaciones de terceros
+## Versión 2.4.5 — Control de presuposiciones fácticas y escenarios futuros
 
 **Sistema integral de investigación normativa, diseño jurídico, redacción estatutaria, validación y control documental.**
 
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba.  
 **Repositorio de referencia:** MipymeCore.  
-**Versión:** 2.4.4.  
+**Versión:** 2.4.5.  
 **Versión anterior:** 2.4.3.  
 **Versión base de revisión:** 2.4.2.  
-**Estado de esta versión:** Aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #82, fusionado mediante squash. Su incorporación documental inicial se realizó mediante el Pull Request #77. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
+**Estado de esta versión:** Aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #87, fusionado mediante squash el 13 de diciembre de 2026. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
 
 ---
 
@@ -1690,7 +1690,7 @@ El resultado no sustituye la calificación de las autoridades competentes ni gar
 | 2.4.2 | Revisión de perfeccionamiento operativo: rúbricas objetivas de puntuación individual y global; diferenciación de controles individuales, transversales y condicionados; matriz de transición de estados con responsables y evidencias; mapa operativo de los seis elementos documentales y sus reglas de sincronización; y catálogo mínimo de pruebas societarias con criterios de aceptación y registro de resultados. |
 | 2.4.3 | Revisión de armonización y cierre de consistencia: unificación de los estados de resultados de pruebas; distinción expresa entre cuatro instrumentos metodológicos y seis elementos documentales; aclaración de los umbrales individual y global; sustitución de la matriz duplicada en la ficha por un registro individual de transiciones; y retorno obligatorio a revisión después de corregir antes de validar. |
 | 2.4.4 | Delimitación estricta del objeto estatutario y de la responsabilidad del equipo: exclusión de actuaciones y decisiones de terceros; eliminación de su seguimiento como pendientes del trabajo estatutario; restricción del Registro de Incertidumbres a cuestiones jurídicas y documentales internas; y precisión de que los trámites, certificaciones, comprobaciones y calificaciones externas no condicionan la validación ni la puntuación de los Estatutos. |
-| 2.4.5 (propuesta) | Control obligatorio de presuposiciones fácticas y escenarios futuros: distinción entre situación actual, decisión adoptada, posibilidad eventual, condición habilitante y efecto jurídico; prevención de automatismos no fundados; prueba adversarial y evidencia obligatoria en la ficha técnica. |
+| 2.4.5 | Control obligatorio de presuposiciones fácticas y escenarios futuros: distinción entre situación actual, decisión adoptada, posibilidad eventual, condición habilitante y efecto jurídico; prevención de automatismos no fundados; prueba adversarial y evidencia obligatoria en la ficha técnica. |
 
 Cada artículo tendrá su propio historial de revisión.
 
@@ -1708,15 +1708,15 @@ La aprobación e integración del Protocolo no implica la aprobación anticipada
 
 ---
 
-# XI. CONTROL DOCUMENTAL DE LA VERSIÓN 2.4.4
+# XI. CONTROL DOCUMENTAL DE LA VERSIÓN 2.4.5
 
 | Campo | Valor |
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
-| Versión | 2.4.4 |
+| Versión | 2.4.5 |
 | Versión vigente de referencia antes de esta actualización | 2.4.3 |
 | Versión base de actualización | 2.4.3 |
-| Estado | Aprobada e integrada documentalmente en `main` mediante el Pull Request #84, fusionado mediante squash |
+| Estado | Aprobada e integrada documentalmente en `main` mediante el Pull Request #87, fusionado mediante squash |
 | Módulos | 12, sin modificaciones |
 | Ficha técnica | 18 componentes |
 | Instrumentos metodológicos | 4 |
@@ -1740,7 +1740,7 @@ La validación técnica no equivale a aprobación del usuario ni a calificación
 
 ---
 
-## Registro sintético de correcciones y perfeccionamientos incorporados en la versión 2.4.4 y propuesta de versión 2.4.5
+## Registro sintético de correcciones y perfeccionamientos incorporados en la versión 2.4.5
 
 La propuesta 2.4.4 conserva la arquitectura de doce módulos y las mejoras operativas de la versión 2.4.3, e incorpora además las siguientes medidas:
 
@@ -1769,11 +1769,8 @@ Estas correcciones no alteran la arquitectura de doce módulos ni sustituyen la 
 
 ---
 
-**Fin del texto base — Protocolo Técnico de Redacción y Validación Estatutaria, versión 2.4.4.**  
-**Estado del texto base: versión 2.4.4 aprobada expresamente e integrada documentalmente en `main` mediante el PR #84.**
-
-**Propuesta de actualización: versión 2.4.5.**  
-**Estado de la propuesta: pendiente de revisión y aprobación expresa; no vigente ni integrada en `main`.**
+**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, versión 2.4.5.**  
+**Estado: aprobada expresamente e integrada documentalmente en `main` mediante el PR #87, fusionado mediante squash.**
 
 ## ANEXO DE CAMBIOS DE LA PROPUESTA 2.4.4
 
@@ -1782,12 +1779,12 @@ La propuesta 2.4.4 introduce una regla transversal: los Estatutos Sociales y su 
 
 ---
 
-## ANEXO DE CAMBIOS PROPUESTOS — VERSIÓN 2.4.5
+## ANEXO DE CAMBIOS INCORPORADOS — VERSIÓN 2.4.5
 
-La propuesta 2.4.5 conserva íntegramente la arquitectura, los doce módulos, las matrices, los umbrales y las salvaguardas de la versión 2.4.4. Añade un control obligatorio para impedir que los artículos estatutarios presenten como hechos ciertos, decisiones adoptadas o consecuencias automáticas aquellos acontecimientos que solo constituyen posibilidades futuras, opciones o escenarios sujetos a condiciones.
+La versión 2.4.5 conserva íntegramente la arquitectura, los doce módulos, las matrices, los umbrales y las salvaguardas de la versión 2.4.4. Añade un control obligatorio para impedir que los artículos estatutarios presenten como hechos ciertos, decisiones adoptadas o consecuencias automáticas aquellos acontecimientos que solo constituyen posibilidades futuras, opciones o escenarios sujetos a condiciones.
 
 El control obliga a distinguir la situación actual, la voluntad societaria efectivamente expresada, el supuesto eventual, las condiciones habilitantes y los efectos jurídicos reales. Incorpora una prueba de lectura adversarial, evidencia en la ficha técnica, una causa específica de devolución y una condición acumulativa adicional para la validación.
 
-La propuesta no prohíbe mecánicamente palabras como «cuando»; exige examinar su función semántica y jurídica en el contexto concreto. Su finalidad es impedir que la gramática sustituya la voluntad del socio fundador o cree automatismos que no resulten de la ley.
+La regla no prohíbe mecánicamente palabras como «cuando»; exige examinar su función semántica y jurídica en el contexto concreto. Su finalidad es impedir que la gramática sustituya la voluntad del socio fundador o cree automatismos que no resulten de la ley.
 
-La aplicación del nuevo control a artículos ya redactados requerirá su reevaluación conforme a la versión que finalmente sea aprobada. La propuesta no modifica por sí sola artículos limpios, aprobaciones históricas ni expedientes ya integrados.
+La aplicación del nuevo control a artículos ya redactados requiere su reevaluación conforme a la versión 2.4.5. La integración del Protocolo no modifica por sí sola los artículos limpios, las aprobaciones históricas ni los expedientes ya integrados.
