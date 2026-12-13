@@ -8,7 +8,7 @@ on:
     paths:
       - "docs/estatutos/articulos/**"
       - "docs/estatutos/expedientes/**"
-      - ".github/workflows/estatutos-protocol-check.yml"
+      - ".github/**"
       - "docs/estatutos/protocolo-tecnico-redaccion-validacion-estatutaria-v2.4.5-propuesta.md"
 
 permissions:
