@@ -68,3 +68,60 @@ Investigación ampliada y defecto de precisión identificado. Faltan ficha de 18
 - DL 133/2026, GOC-2026-475-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026: [texto de la edición](https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012).
 - Resolución 2/2026, GOC-2026-478-O71, Gaceta Oficial Ordinaria No. 71, 2/9/2026: [texto íntegro transcrito](https://www.cibercuba.com/s/gacetaoficial/resolucion-2-de-2026-de-instituto-nacional-de-actores-economicos-no-estatales) y [copia PDF alojada en FAOLEX](https://faolex.fao.org/docs/pdf/cub247654.pdf#page=3), donde se reproduce el art. 13.
 - Estas fuentes reproducen o identifican la edición oficial y permiten cotejar el texto normativo, pero no se ha verificado el PDF directamente desde el dominio oficial de la Gaceta. Se mantiene esa limitación de procedencia/archivo; no se afirma haber descargado el original del portal oficial.
+
+
+---
+
+## 5. Ficha técnica de 18 componentes — control de integridad
+
+**Artículo 08: Ámbito territorial de actuación.** Esta matriz documenta la aplicación del formato exigido por el apartado IV del Protocolo v2.4.6. No convierte los campos pendientes en cumplidos ni sustituye la evidencia primaria.
+
+1. **Identificación (capítulo, número y denominación):** Parcial: existe identificación/antecedente en este expediente; requiere completar y verificar evidencia.
+2. **Objeto de regulación (materia, finalidad y función):** Parcial: existe identificación/antecedente en este expediente; requiere completar y verificar evidencia.
+3. **Clasificación (origen, régimen normativo, modalidad y tipo funcional):** Pendiente de cierre documental y evidencia específica.
+4. **Fundamento jurídico (norma, número/año, precepto, Gaceta, versión, vigencia y fecha de corte):** Pendiente de cierre documental y evidencia específica.
+5. **Análisis jurídico (interpretación, límites, autonomía, incertidumbres y efecto):** Pendiente de cierre documental y evidencia específica.
+6. **Diseño de la disposición (sujetos, derechos, obligaciones, competencias, requisitos, procedimientos y efectos):** Pendiente de cierre documental y evidencia específica.
+7. **Análisis de riesgos (riesgos propios/acumulados, medidas y proporcionalidad):** Pendiente de cierre documental y evidencia específica.
+8. **Texto estatutario propuesto (texto íntegro y limpio):** Identificado el archivo limpio de main; no se reproduce aquí ni se propone modificación en esta ficha.
+9. **Control de coherencia (artículos relacionados, dependencias, remisiones e impacto):** Parcial: existe identificación/antecedente en este expediente; requiere completar y verificar evidencia.
+10. **Validación de efectos (ejecutabilidad, consecuencias y prueba de resistencia):** Pendiente de cierre documental y evidencia específica.
+11. **Pruebas societarias (S.U.R.L., S.R.L., transición y situaciones especiales):** Pendiente de cierre documental y evidencia específica.
+12. **Evaluación (puntuación, defectos, clasificación y resultado):** Pendiente de cierre documental y evidencia específica.
+13. **Lista de diez criterios (Cumple/No cumple/No aplica y justificación):** Pendiente de cierre documental y evidencia específica.
+14. **Revisión crítica (primera y segunda pasada, observaciones y correcciones):** Pendiente de cierre documental y evidencia específica.
+15. **Separación documental (texto limpio, expediente y referencias):** Parcial: existe identificación/antecedente en este expediente; requiere completar y verificar evidencia.
+16. **Estado (estado actual y transiciones con evidencia):** Reevaluación inicial; no validado, no aprobado ni integrado.
+17. **Aprobación e integración (versión, decisión, fecha, evidencia, PR y estado):** Pendiente de cierre documental y evidencia específica.
+18. **Registro individual de transiciones y control de estados:** Pendiente de cierre documental y evidencia específica.
+
+### Controles sustantivos específicos
+
+Control especial: DL 88/2024 art. 9 g), art. 21 en texto concordado; Resolución 2/2026 arts. 13 y 30.1 b). El apartado 2 del texto limpio presenta defecto de precisión al agrupar procedimientos de cambio de domicilio y apertura de establecimientos. El apartado 3 debe conservar la exigencia de autorización previa MINCEX para importación/exportación directa.
+
+### Lista de diez criterios — estado preliminar
+
+1. **Fundamento:** No cerrado: requiere evaluación formal y evidencia.
+2. **Ubicación:** No cerrado: requiere evaluación formal y evidencia.
+3. **Precisión:** No cumple provisionalmente: defecto de precisión procedimental identificado en el apartado 2.
+4. **Concisión:** No cerrado: requiere evaluación formal y evidencia.
+5. **Legalidad:** No cerrado: requiere evaluación formal y evidencia.
+6. **Coherencia:** No cerrado: requiere evaluación formal y evidencia.
+7. **Uniformidad terminológica:** No cerrado: requiere evaluación formal y evidencia.
+8. **Aplicabilidad:** No cerrado: requiere evaluación formal y evidencia.
+9. **Adecuación societaria:** No cerrado: requiere evaluación formal y evidencia.
+10. **Separación documental:** No cerrado: requiere evaluación formal y evidencia.
+
+**Resultado de la lista:** no se declara ningún artículo validado en esta etapa. «No cerrado» no equivale automáticamente a «No cumple»; solo el defecto concreto identificado se marca provisionalmente como incumplimiento sujeto a confirmación y corrección.
+
+### Evaluación numérica
+
+**Puntuación individual: no asignada.** La matriz de 100 puntos y sus rúbricas requieren completar evidencia y controles; no se estiman puntuaciones para aparentar cumplimiento del umbral de 95/100.
+
+### Segunda pasada crítica y pruebas
+
+**Segunda pasada crítica:** pendiente. **Pruebas societarias:** diseñadas o identificadas, pero no registradas como ejecutadas y superadas en esta fase. Cada prueba deberá conservar supuesto, criterio de aceptación, evidencia, resultado, corrección y repetición, cuando proceda.
+
+### Estado de cierre
+
+**Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
