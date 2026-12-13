@@ -114,3 +114,15 @@ Control especial: DL 88/2024 arts. 14 y 33.1 d), según DL 133/2026; Resolución
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** podría entenderse que la sociedad está habilitada para iniciar cualquier actividad inmediatamente tras la inscripción, aunque alguna actividad requiera autorización previa; la segunda oración busca limitar esa lectura.
+- **Pregunta crítica:** ¿«cuando corresponda» remite con suficiente claridad a las actividades que legalmente requieren licencia, permiso o registro previo, sin sugerir que todas las actividades están sometidas a un régimen idéntico?
+- **Riesgo:** confundir adquisición de personalidad, inicio estatutario de operaciones y habilitación sectorial para una actividad concreta.
+- **Conclusión adversarial:** la cláusula es defendible como regla general, pero debe armonizarse con el objeto social y con las normas sectoriales aplicables. No constituye autorización para ejercer actividades prohibidas o no habilitadas.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
