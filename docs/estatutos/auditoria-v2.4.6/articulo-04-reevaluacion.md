@@ -181,3 +181,15 @@ Control especial: DL 88/2024 arts. 21, 32.2 y 33, según DL 133/2026; Resolució
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** el apartado 3 atribuye la decisión al socio único o Junta General, pero puede leerse como si el acuerdo interno bastara para hacer eficaz el cambio de domicilio, sin reflejar el trámite administrativo específico ni distinguir la formalización e inscripción que correspondan.
+- **Pregunta crítica:** ¿la Junta General tiene competencia exclusiva en todos los casos de cambio de domicilio o existe una regla legal/procedimental específica que deba incorporarse sin confundir decisión societaria y autorización/certificación administrativa?
+- **Riesgo:** que la sociedad ejecute el cambio antes de completar los actos administrativos y societarios exigidos; que se confunda apertura de establecimiento con cambio de domicilio.
+- **Conclusión adversarial:** separar con claridad acuerdo societario, solicitud en plataforma, certificación de DDM y formalización/inscripción según la norma aplicable. No afirmar derecho de uso del inmueble por el solo hecho de fijar la dirección.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
