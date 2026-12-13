@@ -5,9 +5,9 @@
 
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba.  
 **Repositorio de referencia:** MipymeCore.  
-**Versión vigente anterior:** 2.3.  
+**Versión anterior sustituida:** 2.3.  
 **Versión base de revisión:** 2.4.2.  
-**Estado de esta versión:** Propuesta de armonización y cierre de consistencia basada en la versión 2.4.2; sometida a revisión documental y presentada para aprobación expresa. No sustituye la versión 2.3 vigente en `main` hasta que sea aprobada y posteriormente integrada mediante el procedimiento autorizado.
+**Estado de esta versión:** Aprobada por el socio fundador e integrada en `main` mediante el Pull Request #77, fusionado mediante squash. Constituye la versión vigente del Protocolo Técnico del proyecto. La aprobación e integración del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
 
 ---
 
@@ -1613,18 +1613,11 @@ La versión consolidada contendrá exclusivamente los textos aprobados. Las prop
 
 # X. DISPOSICIÓN DE APLICACIÓN Y VIGENCIA INTERNA
 
-La versión 2.3 fue aprobada e incorporada a `main` y constituye la metodología vigente del proyecto hasta la integración autorizada de una versión posterior.
+La versión 2.4.3 fue aprobada por el socio fundador e integrada en `main` mediante el Pull Request #77, fusionado mediante squash. Desde su integración constituye la metodología vigente del proyecto y sustituye, a estos efectos, la versión 2.3, que se conserva como antecedente documental.
 
-La presente versión 2.4.3 es una revisión de armonización y cierre de consistencia basada en la versión 2.4.2. No sustituirá la versión vigente hasta que concurran:
+La aplicación de esta versión rige la elaboración, revisión y validación metodológica de los artículos y documentos de trabajo a partir de su integración. No modifica retroactivamente las decisiones expresas del socio fundador ni convierte propuestas anteriores en artículos aprobados o integrados.
 
-1. Auditoría crítica final.
-2. Corrección de observaciones.
-3. Presentación del texto consolidado.
-4. Aprobación expresa del usuario.
-5. Autorización de integración documental.
-6. Incorporación mediante el procedimiento de control de versiones aprobado.
-
-La aprobación del Protocolo no implica la aprobación anticipada de los artículos estatutarios elaborados mediante su aplicación.
+La aprobación e integración del Protocolo no implica la aprobación anticipada de los artículos estatutarios elaborados mediante su aplicación. Cada artículo conserva su estado individual y solo podrá considerarse aprobado e integrado cuando exista evidencia de la decisión expresa y de su incorporación documental correspondiente.
 
 ---
 
@@ -1634,9 +1627,9 @@ La aprobación del Protocolo no implica la aprobación anticipada de los artícu
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
 | Versión | 2.4.3 |
-| Versión vigente anterior | 2.3 |
+| Versión anterior sustituida | 2.3 |
 | Versión base corregida | 2.4.2 |
-| Estado | Propuesta de armonización y cierre de consistencia, presentada para aprobación expresa; no integrada |
+| Estado | Aprobada por el socio fundador e integrada en `main` mediante el Pull Request #77 (squash) |
 | Módulos | 12, sin modificaciones |
 | Ficha técnica | 18 componentes |
 | Instrumentos metodológicos | 4 |
@@ -1690,4 +1683,4 @@ Estas correcciones no alteran la arquitectura de doce módulos ni sustituyen la 
 ---
 
 **Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, versión 2.4.3.**  
-**Estado: propuesta de perfeccionamiento operativo consolidada para auditoría y revisión documental.**
+**Estado: aprobada e integrada en `main`; versión vigente del Protocolo Técnico del proyecto.**
