@@ -114,8 +114,8 @@ jobs:
             }
 
             for (const label of ["Defectos críticos pendientes", "Defectos mayores pendientes", "Pruebas no superadas", "Incertidumbres jurídicas/documentales internas esenciales pendientes"]) {
-              const line = body.split("\\n").find(item => item.startsWith("- " + label + ":"));
-              const value = line ? line.slice(line.indexOf(":") + 1).trim().replace(/\\.$/, "") : "";
+              const line = body.split("\n").find(item => item.startsWith("- " + label + ":"));
+              const value = line ? line.slice(line.indexOf(":") + 1).trim().replace(/\.$/, "") : "";
               if (value !== "0") missingLines.push(label + " debe ser 0 para validar");
             }
 
