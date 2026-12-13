@@ -186,3 +186,15 @@ Control especial: DL 88/2024 arts. 15.2, 16.1 y 57.1–57.2, según texto concor
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** un tercero podría interpretar el apartado 2 como cambio automático de denominación por el solo hecho registral de incorporar socios, sin que el artículo identifique si la actualización del texto estatutario y del asiento registral se produce por mandato legal o exige acuerdo, escritura o acto adicional.
+- **Pregunta crítica:** ¿la incorporación inscrita altera por sí sola la denominación y su forma abreviada, o requiere que el acuerdo y la escritura que documentan la incorporación incluyan la modificación estatutaria correspondiente?
+- **Riesgo:** discordancia entre Estatutos, escritura, certificación y Registro; además existe una versión correctiva histórica con una fórmula diferente.
+- **Conclusión adversarial:** no debe mantenerse la consecuencia automática sin identificar la norma que la produce. Requiere solución normativa y documental expresa. La aceptación externa del nombre queda fuera de esta revisión.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
