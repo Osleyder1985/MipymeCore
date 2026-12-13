@@ -1,6 +1,8 @@
 name: Control del Protocolo Estatutario
 
 on:
+  issues:
+    types: [opened, edited]
   pull_request:
     types: [opened, synchronize, reopened, edited, ready_for_review]
     paths:
@@ -12,9 +14,50 @@ on:
 permissions:
   contents: read
   pull-requests: read
+  issues: read
 
 jobs:
+  control-issue-protocolo:
+    name: Versión del Protocolo en Issue
+    if: github.event_name == 'issues'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Contrastar versión declarada con Protocolo vigente
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const issueBody = context.payload.issue.body || "";
+            const owner = context.repo.owner;
+            const repo = context.repo.repo;
+            const defaultBranch = context.payload.repository.default_branch;
+            const protocolPath = "docs/estatutos/protocolo-tecnico-redaccion-validacion-estatutaria-v2.4.5-propuesta.md";
+            const response = await github.rest.repos.getContent({
+              owner, repo, path: protocolPath, ref: defaultBranch
+            });
+            if (Array.isArray(response.data) || !response.data.content) {
+              core.setFailed("No se pudo leer el Protocolo canónico de la rama principal.");
+              return;
+            }
+            const protocolText = Buffer.from(response.data.content, "base64").toString("utf8");
+            const versionLine = protocolText.split("\\n").find(line => line.includes("protocol_version:"));
+            const statusLine = protocolText.split("\\n").find(line => line.includes("protocol_status:"));
+            const version = versionLine?.split("protocol_version:")[1]?.replace("-->", "").trim();
+            const status = statusLine?.split("protocol_status:")[1]?.replace("-->", "").trim();
+            if (!version || status !== "vigente") {
+              core.setFailed("El Protocolo de la rama principal no declara una versión vigente.");
+              return;
+            }
+            const lines = issueBody.split("\\n");
+            const headingIndex = lines.findIndex(line => line.trim() === "### Versión exacta del Protocolo consultado");
+            const declared = headingIndex >= 0 ? (lines.slice(headingIndex + 1).find(line => line.trim()) || "").trim() : "";
+            if (declared !== version) {
+              core.setFailed("El Issue debe indicar la versión vigente del Protocolo (" + version + "). Versión declarada: " + (declared || "ausente") + ".");
+              return;
+            }
+            core.notice("El Issue identifica correctamente el Protocolo vigente v" + version + ".");
+
   protocolo-estatutario:
+    if: github.event_name == 'pull_request'
     name: Cumplimiento formal del Protocolo
     runs-on: ubuntu-latest
     steps:
