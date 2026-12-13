@@ -179,3 +179,14 @@ Se documentó una segunda pasada crítica en los ocho expedientes, realizada por
 | 9 | Posible confusión entre ejercicio social, período fiscal y obligaciones contables | Requiere cotejo y armonización |
 
 La segunda pasada no cierra las pruebas societarias ni la evaluación numérica. La puntuación de cada artículo permanece sin asignar y los diez criterios no están cerrados.
+
+
+## 19. Cierre de investigación normativa del artículo 1 — actualización 13/12/2026
+
+Se amplió el cotejo con DL 133/2026, DL 226/2001, Resolución 230/2002 y Ley 175/2024. Se rectificó expresamente el error previo: el DL 133/2026 sí modificó el artículo 57 del DL 88/2024. La nueva redacción conserva la competencia de la Junta General para decidir la incorporación y la eficacia de esta mediante inscripción de la escritura notarial.
+
+El expediente individual del artículo 1 ahora contiene la base legal actualizada, una propuesta de redacción para discusión y pruebas revisadas. La propuesta vincula la indicación S.R.L. a la eficacia registral de la incorporación y exige coordinación del instrumento notarial y del asiento registral, sin inventar un trámite separado. También distingue la denominación inscrita de la abreviatura, a la luz del artículo 195 de la Resolución 230/2002.
+
+**Estado del artículo 1:** fundamento sustantivo de la transición identificado; texto actual requiere corrección; propuesta aún no aprobada; puntuación no asignada; validación integral pendiente. La aceptación/calificación externa del nombre no se convierte en defecto técnico interno.
+
+**Fuentes de este cierre:** DL 133/2026, GOC-2026-475-O71, art. 2; DL 88/2024 concordado, GOC-2026-496-ES12, arts. 15–16 y 57; DL 226/2001, arts. 4, 7, 12 y 20; Resolución 230/2002, arts. 194–199; Ley 175/2024, GOC-2025-281-O62, arts. 178–180. Se mantiene la limitación de no haber cotejado visualmente los PDF descargados directamente del portal oficial de la Gaceta.
