@@ -125,3 +125,15 @@ Control especial: DL 88/2024 art. 9 g), art. 21 en texto concordado; Resolución
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** el apartado 2 sugiere una única secuencia procedimental para abrir establecimientos, pero las normas distinguen solicitud/aprobación administrativa y los actos societarios, notariales o registrales que procedan. La redacción no permite saber cuáles son obligatorios en cada supuesto.
+- **Pregunta crítica:** ¿la apertura de cada establecimiento requiere siempre formalización e inscripción registral, o el artículo está generalizando trámites propios de la constitución/modificación estatutaria?
+- **Riesgo:** crear una obligación procedimental inexistente o describir incorrectamente el procedimiento aplicable.
+- **Conclusión adversarial:** defecto de precisión confirmado a nivel de redacción; corregir el apartado 2. El apartado 3 debe mantener la autorización previa MINCEX para importación/exportación directa, sin sugerir que el ámbito territorial por sí solo habilita esas operaciones.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
