@@ -106,3 +106,15 @@ Control especial: DL 88/2024 art. 33.1 c), según DL 133/2026. La fórmula de du
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** un lector podría interpretar «duración indeterminada» como exclusión de toda terminación o como una promesa de perpetuidad.
+- **Pregunta crítica:** ¿la cláusula desplaza alguna causa legal de disolución o solo evita fijar un plazo de vencimiento?
+- **Riesgo:** bajo en el texto aislado; el riesgo surge únicamente si otros artículos conectan duración con disolución, liquidación o extinción de forma contradictoria.
+- **Conclusión adversarial:** la frase es concisa y no contiene por sí sola un automatismo indebido. Mantenerla, sujeto a coherencia con las disposiciones posteriores de disolución y extinción.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
