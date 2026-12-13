@@ -47,30 +47,35 @@ f) Revisión de coherencia entre artículos.
 g) Auditoría jurídica integral del documento.  
 h) Control de versiones y consolidación documental.
 
-## 4. Delimitación de las actuaciones propias y de terceros
+## 4. Delimitación del objeto de trabajo y exclusión de actuaciones de terceros
 
-El trabajo comprende la investigación jurídica documental, el análisis normativo, el diseño y la redacción estatutaria, así como su revisión técnica y de coherencia.
+El objeto del equipo redactor se limita a investigar el ordenamiento jurídico aplicable y diseñar, redactar, revisar y validar técnicamente los Estatutos Sociales como instrumento normativo interno destinado a regir la organización, administración, funcionamiento, relaciones societarias y continuidad de la sociedad.
 
-No comprende ejecutar, contratar, gestionar ni realizar trámites o comprobaciones operativas que correspondan a terceros, entidades especializadas, organismos públicos, autoridades administrativas, notarías, registros u otras instituciones.
+El equipo responde exclusivamente por la calidad jurídica y técnica del trabajo que le corresponde: fundamento normativo, legalidad del contenido estatutario, respeto a la autonomía societaria, precisión, coherencia, suficiencia, protección de los intereses legítimos de la sociedad y ejecutabilidad interna de sus disposiciones.
 
-En particular, no corresponde al equipo redactor:
+Quedan fuera del objeto, responsabilidad, obligaciones y seguimiento del equipo todas las actuaciones cuya realización, comprobación, certificación, autorización, calificación o decisión corresponda legalmente a organismos, autoridades, registros, notarías, profesionales, entidades especializadas, interesados u otros terceros. El equipo no las ejecutará, contratará, gestionará, solicitará, perseguirá ni asumirá como tareas propias.
 
-a) Solicitar certificaciones, reservas, informes o autorizaciones ante registros u organismos.  
-b) Presentar solicitudes de marcas, nombres comerciales u otros derechos de propiedad industrial ante la OCPI.  
-c) Efectuar consultas institucionales o gestionar criterios administrativos particulares.  
-d) Realizar trámites notariales, registrales, bancarios, tributarios, laborales o municipales.  
-e) Obtener licencias, permisos, constancias o certificaciones que deban emitir terceros.
+En particular, no corresponde al equipo:
 
-Cuando una cuestión dependa de una actuación externa, deberá:
+a) Solicitar ni obtener certificaciones, reservas, informes, constancias o autorizaciones externas.  
+b) Realizar búsquedas, comprobaciones o calificaciones que la ley atribuya a registros u organismos.  
+c) Presentar solicitudes o gestionar derechos de propiedad industrial ante la OCPI.  
+d) Efectuar consultas institucionales para obtener decisiones o criterios particulares.  
+e) Realizar trámites notariales, registrales, bancarios, tributarios, laborales, municipales o de cualquier otra naturaleza administrativa.  
+f) Obtener licencias, permisos o autorizaciones para el ejercicio de actividades empresariales.  
+g) Sustituir, anticipar, garantizar ni cuestionar como si fueran propias las decisiones reservadas a terceros competentes.
 
-1. Identificar la exigencia normativa.
-2. Determinar la entidad o profesional que, según la información disponible, pudiera resultar competente.
-3. Explicar qué comprobación externa podría ser necesaria y por qué.
-4. Distinguir las conclusiones documentales de los extremos que requieren confirmación externa.
-5. Registrar la actuación como pendiente de gestión por el interesado o el tercero competente.
-6. Evitar presentar como comprobado aquello que no se haya comprobado.
+La exclusión anterior no autoriza a redactar disposiciones contrarias a la ley. El equipo deberá conocer e interpretar las normas pertinentes en la medida necesaria para determinar qué puede y qué no puede regularse en los Estatutos, identificar los límites de la autonomía estatutaria y evitar invadir competencias ajenas. Ese análisis jurídico interno no convierte la actuación externa en responsabilidad del equipo.
 
-La falta de una respuesta externa no paralizará automáticamente la investigación o redacción. Solo impedirá cerrar una conclusión cuando el contenido jurídico dependa necesariamente de ese acto o dato.
+Ninguna actuación externa, respuesta pendiente, certificación no obtenida, comprobación institucional no realizada o decisión reservada a un tercero podrá:
+
+1. Incorporarse al Registro de Incertidumbres del trabajo estatutario como asunto pendiente del equipo.
+2. Constituir un defecto, observación impeditiva o incumplimiento de un artículo.
+3. Reducir la puntuación individual o global de los Estatutos.
+4. Suspender, impedir o condicionar la validación técnica interna.
+5. Mantener un artículo en estado pendiente cuando los controles jurídicos y técnicos que corresponden al equipo estén concluidos.
+
+Los Estatutos y sus expedientes técnicos no llevarán un registro de gestiones externas ni asumirán su seguimiento. Cuando una materia esté legalmente reservada a un tercero, el equipo se limitará a no atribuirse esa competencia y a redactar el contenido interno que resulte jurídicamente procedente. La decisión externa, si se produce, pertenece a su propio procedimiento y no al proceso de elaboración estatutaria.
 
 ## 5. Supremacía normativa
 
@@ -231,26 +236,32 @@ Cuando concurran disposiciones potencialmente incompatibles, se documentarán:
 
 No se declarará una derogación tácita ni se resolverá un conflicto únicamente por intuición.
 
-### 2.5. Registro obligatorio de incertidumbres
+### 2.5. Registro de incertidumbres jurídicas y documentales internas
 
-Toda incertidumbre jurídica o documental relevante se incorporará a un registro específico con los siguientes campos:
+El Registro de Incertidumbres comprenderá exclusivamente cuestiones jurídicas o documentales que pertenezcan al ámbito de investigación y responsabilidad del equipo redactor y cuya resolución sea necesaria para fundamentar, diseñar o validar el contenido estatutario.
 
-- Identificador de la incertidumbre.
+Podrán registrarse, entre otras, dudas sobre la autenticidad, vigencia, modificación, derogación, jerarquía, alcance o interpretación de una norma; ausencia de una fuente jurídica indispensable; contradicciones normativas; insuficiencia de antecedentes documentales internos; o indeterminación de una regla estatutaria cuya solución corresponda al diseño jurídico.
+
+No se incorporarán al Registro de Incertidumbres las actuaciones, comprobaciones, certificaciones, autorizaciones, calificaciones ni decisiones atribuidas a terceros. Tampoco se registrarán como incertidumbres del equipo las cuestiones cuya resolución dependa exclusivamente de una decisión administrativa, registral, notarial, profesional o institucional externa. Su exclusión no requiere seguimiento ni cierre por el equipo.
+
+Para cada incertidumbre interna se consignará:
+
+- Identificador.
 - Artículo, materia y decisión afectados.
-- Cuestión concreta que permanece sin resolver.
-- Norma, documento o dato que falta, o cuya autenticidad, vigencia o alcance no se ha podido comprobar.
-- Motivo por el que no puede cerrarse la cuestión.
+- Cuestión jurídica o documental concreta.
+- Norma o documento interno que falta o cuyo contenido, autenticidad, vigencia o alcance no se ha podido comprobar.
+- Motivo por el que la cuestión no puede resolverse con la evidencia disponible.
 - Interpretaciones posibles y fuentes que las sustentan.
-- Efecto sobre la legalidad, validez, eficacia o ejecutabilidad del artículo.
+- Efecto sobre la legalidad, validez, eficacia o ejecutabilidad estatutaria.
 - Clasificación: crítica, relevante o no determinante.
 - Indicación expresa de si impide la validación.
-- Comprobación o actuación necesaria para resolverla.
-- Entidad, profesional o persona que, en su caso, deba realizar la actuación externa.
-- Responsable interno del seguimiento.
-- Fecha de apertura, estado y fecha de cierre.
-- Conclusión documentada y evidencia que permite cerrarla.
+- Investigación o corrección interna necesaria.
+- Responsable interno de su resolución.
+- Fecha de apertura, estado, fecha de cierre y evidencia de la conclusión.
 
-Una incertidumbre será **crítica** cuando impida determinar la legalidad, competencia, validez o efecto esencial de la disposición; impedirá su validación. Una incertidumbre relevante que no sea determinante deberá permanecer visible en el expediente y ser evaluada por sus efectos. No se marcará como resuelta por una mera suposición ni por el transcurso del tiempo.
+Una incertidumbre interna será **crítica** cuando impida determinar la legalidad, competencia, validez o efecto esencial de la disposición; impedirá su validación mientras no se resuelva mediante investigación o corrección que corresponda al equipo. Una incertidumbre relevante no determinante deberá evaluarse por sus efectos y no impedirá automáticamente la validación. Ninguna incertidumbre se cerrará mediante suposición ni por el mero transcurso del tiempo.
+
+La falta de una certificación, respuesta o decisión externa no constituye incertidumbre interna ni puede impedir el cierre del expediente estatutario.
 
 ### 2.6. Cambios legislativos durante el proyecto
 
@@ -357,12 +368,12 @@ El artículo se clasificará como:
 
 1. Conforme a Derecho.
 2. Conforme a Derecho con ajustes.
-3. Pendiente de verificación normativa.
+3. Pendiente de verificación normativa interna.
 4. No conforme a Derecho.
 
 Un artículo no conforme a Derecho no podrá aprobarse en esa redacción.
 
-Una incertidumbre esencial que impida determinar su legalidad suspenderá la validación.
+Una incertidumbre jurídica o documental interna, esencial y no resuelta, que impida determinar la legalidad de la disposición suspenderá su validación. La falta de una actuación o decisión externa queda excluida de esta categoría.
 
 ### 4.3. Control de autonomía estatutaria
 
@@ -832,12 +843,12 @@ El resultado se clasificará como:
 1. **Superada:** el escenario produce el resultado esperado y no revela defectos relevantes.
 2. **Superada con observaciones:** el funcionamiento es jurídicamente viable, pero requiere ajustes que no impiden la validación una vez corregidos.
 3. **No superada:** existe una contradicción, vacío, defecto o imposibilidad de ejecución que impide aceptar la solución.
-4. **Pendiente de verificación:** falta información normativa o documental necesaria para alcanzar una conclusión.
+4. **Pendiente de verificación:** falta información normativa o documental interna, necesaria para alcanzar una conclusión que corresponde obtener al equipo.
 5. **No aplicable:** el escenario no guarda relación con la materia examinada, circunstancia que deberá justificarse.
 
 Una prueba no superada impedirá la validación del artículo o del conjunto afectado mientras no se corrija la deficiencia.
 
-Una prueba pendiente de verificación impedirá cerrar la validación cuando la información faltante sea esencial para determinar la legalidad, validez o ejecutabilidad de la disposición.
+Una prueba pendiente de verificación impedirá cerrar la validación únicamente cuando falte información normativa o documental interna, necesaria y esencial para determinar la legalidad, validez o ejecutabilidad de la disposición. No se utilizará este estado por trámites, certificaciones, comprobaciones o decisiones atribuidas a terceros.
 
 Las correcciones deberán someterse nuevamente a la prueba afectada y a las pruebas relacionadas que puedan haber sufrido impacto.
 
@@ -936,7 +947,7 @@ Se mantiene la matriz de evaluación de la versión 2.3:
 
 El umbral mínimo de aceptación de esta matriz será de **95/100 para cada artículo evaluado individualmente**. Este umbral se aplica exclusivamente a la puntuación individual del artículo y no se confundirá con la evaluación global de los Estatutos, que se calcula de forma independiente conforme al apartado VIII.3.
 
-La puntuación no podrá compensar defectos críticos o mayores, incumplimientos de criterios aplicables ni incertidumbres esenciales pendientes.
+La puntuación no podrá compensar defectos críticos o mayores, incumplimientos de criterios aplicables ni incertidumbres jurídicas o documentales internas esenciales pendientes. Las actuaciones externas excluidas por el apartado I.4 no se computarán.
 
 Un defecto menor podrá quedar anotado como pendiente editorial únicamente si no afecta ningún criterio aplicable ni altera el contenido o la ejecución jurídica. Deberá corregirse antes de la integración definitiva. Un mismo defecto no deberá penalizarse artificialmente varias veces: se identificará su causa principal y sus efectos relacionados.
 
@@ -958,7 +969,7 @@ Cada criterio se calificará atendiendo a los siguientes niveles:
 
 La puntuación se calculará aplicando el porcentaje correspondiente al máximo asignado a cada criterio. Cuando el resultado incluya decimales, se conservarán dos cifras decimales durante el cálculo y se redondeará únicamente el total final.
 
-La aplicación de estas rúbricas no sustituye los controles excluyentes del apartado 11.6. La existencia de un defecto crítico o mayor, un incumplimiento de un criterio aplicable o una incertidumbre esencial pendiente impedirá la validación, aunque la suma aritmética alcance 95 puntos.
+La aplicación de estas rúbricas no sustituye los controles excluyentes del apartado 11.6. La existencia de un defecto crítico o mayor, un incumplimiento de un criterio aplicable o una incertidumbre jurídica o documental interna esencial pendiente impedirá la validación, aunque la suma aritmética alcance 95 puntos. Ninguna actuación externa podrá producir ese efecto.
 
 Cada puntuación deberá acompañarse de:
 
@@ -1004,7 +1015,7 @@ El artículo se devolverá a redacción cuando:
 - Introduzca restricciones no examinadas jurídicamente.
 - Confunda los regímenes unipersonal y pluripersonal.
 - Contenga remisiones incorrectas o contradicciones relevantes.
-- Mantenga incertidumbres jurídicas críticas.
+- Mantenga incertidumbres jurídicas o documentales internas críticas.
 - No supere los controles de validación establecidos.
 
 La devolución identificará el defecto, su efecto, la corrección necesaria y el resultado de la nueva revisión.
@@ -1515,7 +1526,7 @@ La auditoría utilizará una matriz que permita verificar cada materia estatutar
 - Artículo o artículos estatutarios que la desarrollan.
 - Nivel de cobertura: total, parcial, inexistente o no aplicable.
 - Justificación de «no aplicable».
-- Incertidumbres y reservas pendientes.
+- Incertidumbres jurídicas o documentales internas pendientes.
 - Efecto de la omisión o cobertura parcial.
 - Estado de verificación y fecha de última revisión.
 
@@ -1604,6 +1615,7 @@ El resultado no sustituye la calificación de las autoridades competentes ni gar
 | 2.4.1 | Revisión correctiva: clasificación jurídica en tres ejes; armonización de criterios y defectos; revisión crítica diferenciada; matriz global de 100 puntos; autoridad y contenido mínimo de instrumentos; estados de aprobación e integración; registro de incertidumbres; transición societaria por actos diferenciados; y matriz verificable de cobertura normativa. |
 | 2.4.2 | Revisión de perfeccionamiento operativo: rúbricas objetivas de puntuación individual y global; diferenciación de controles individuales, transversales y condicionados; matriz de transición de estados con responsables y evidencias; mapa operativo de los seis elementos documentales y sus reglas de sincronización; y catálogo mínimo de pruebas societarias con criterios de aceptación y registro de resultados. |
 | 2.4.3 | Revisión de armonización y cierre de consistencia: unificación de los estados de resultados de pruebas; distinción expresa entre cuatro instrumentos metodológicos y seis elementos documentales; aclaración de los umbrales individual y global; sustitución de la matriz duplicada en la ficha por un registro individual de transiciones; y retorno obligatorio a revisión después de corregir antes de validar. |
+| 2.4.4 | Delimitación estricta del objeto estatutario y de la responsabilidad del equipo: exclusión de actuaciones y decisiones de terceros; eliminación de su seguimiento como pendientes del trabajo estatutario; restricción del Registro de Incertidumbres a cuestiones jurídicas y documentales internas; y precisión de que los trámites, certificaciones, comprobaciones y calificaciones externas no condicionan la validación ni la puntuación de los Estatutos. |
 
 Cada artículo tendrá su propio historial de revisión.
 
@@ -1613,7 +1625,7 @@ La versión consolidada contendrá exclusivamente los textos aprobados. Las prop
 
 # X. DISPOSICIÓN DE APLICACIÓN Y VIGENCIA INTERNA
 
-La versión 2.4.3 fue aprobada expresamente por el socio fundador en esta conversación. Su incorporación documental inicial a `main` se realizó mediante el Pull Request #77, fusionado mediante squash. Con la aprobación expresa ahora documentada y la fusión de la presente armonización, la versión 2.4.3 sustituye a la versión 2.3 como metodología vigente del proyecto.
+La versión 2.4.3 fue aprobada expresamente por el socio fundador y se encuentra integrada en `main` mediante el Pull Request #82. La presente propuesta 2.4.4 introduce una delimitación más estricta entre la validación estatutaria interna y las actuaciones reservadas a terceros. Solo adquirirá vigencia metodológica tras su aprobación expresa y posterior integración documental.
 
 La aprobación expresa del Protocolo se registra separadamente de su integración en el repositorio. Esta aprobación no modifica retroactivamente las decisiones expresas del socio fundador ni convierte propuestas anteriores en artículos aprobados o integrados.
 
@@ -1626,10 +1638,10 @@ La aprobación e integración del Protocolo no implica la aprobación anticipada
 | Campo | Valor |
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
-| Versión | 2.4.3 |
+| Versión | Propuesta 2.4.4 |
 | Versión vigente de referencia | 2.3 |
 | Versión base corregida | 2.4.2 |
-| Estado | Integrada documentalmente mediante el Pull Request #77; aprobación expresa y vigencia metodológica pendientes de comprobación documental |
+| Estado | Propuesta de actualización; no integrada ni vigente hasta aprobación expresa y fusión autorizada |
 | Módulos | 12, sin modificaciones |
 | Ficha técnica | 18 componentes |
 | Instrumentos metodológicos | 4 |
@@ -1655,7 +1667,7 @@ La validación técnica no equivale a aprobación del usuario ni a calificación
 
 ## Registro sintético de correcciones y perfeccionamientos incorporados en la versión 2.4.3
 
-La versión 2.4.3 conserva la arquitectura de doce módulos, consolida las mejoras operativas de la versión 2.4.2 e incorpora las siguientes medidas:
+La propuesta 2.4.4 conserva la arquitectura de doce módulos y las mejoras operativas de la versión 2.4.3, e incorpora además las siguientes medidas:
 
 1. Sustituye la clasificación jurídica en dos ejes por tres ejes diferenciados: origen, régimen normativo y modalidad de la regla.
 2. Armoniza la lista de diez criterios, la clasificación de defectos y las condiciones de validación, distinguiendo defectos menores editoriales de incumplimientos sustantivos.
@@ -1682,5 +1694,9 @@ Estas correcciones no alteran la arquitectura de doce módulos ni sustituyen la 
 
 ---
 
-**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, versión 2.4.3.**  
-**Estado: integrada documentalmente en `main`; aprobación expresa y vigencia metodológica pendientes de comprobación documental.**
+**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, propuesta de actualización versión 2.4.4.**  
+**Estado: propuesta de actualización 2.4.4; pendiente de revisión y aprobación expresa antes de su integración.**
+
+## ANEXO DE CAMBIOS DE LA PROPUESTA 2.4.4
+
+La propuesta 2.4.4 introduce una regla transversal: los Estatutos Sociales y su proceso de validación interna tienen por objeto regular y evaluar la organización y funcionamiento de la sociedad, no gestionar actuaciones de terceros. Las actuaciones externas no constituyen obligaciones del equipo, no se registran como pendientes estatutarios, no generan defectos ni incertidumbres internas y no condicionan puntuaciones, validación o cierre. El equipo conserva únicamente el deber de investigar e interpretar el marco jurídico en la medida necesaria para redactar disposiciones lícitas y respetar las competencias ajenas.
