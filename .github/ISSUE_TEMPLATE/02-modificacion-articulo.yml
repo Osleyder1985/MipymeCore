@@ -1,0 +1,87 @@
+name: "Estatutos — modificación de artículo"
+description: "Proponer la revisión o modificación de un artículo existente."
+title: "[ESTATUTOS][MODIFICACIÓN] Art. "
+labels: ["estatutos", "modificacion-articulo"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Regla obligatoria
+        Toda modificación debe partir del texto vigente y su expediente técnico, aplicar el **Protocolo Técnico de Redacción y Validación Estatutaria vigente** y evaluar sus efectos individuales y transversales. No se debe sobrescribir ni eliminar el historial aprobado.
+  - type: input
+    id: protocolo
+    attributes:
+      label: Versión exacta del Protocolo consultado
+      placeholder: "2.4.6"
+    validations:
+      required: true
+  - type: input
+    id: articulo
+    attributes:
+      label: Capítulo, número y título del artículo
+    validations:
+      required: true
+  - type: input
+    id: texto_vigente
+    attributes:
+      label: Ruta y versión del texto vigente
+      description: "Enlaza el archivo exacto y, si existe, el commit o PR que lo integró."
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: Motivo jurídico y técnico de la modificación
+      description: "Explica el defecto, cambio normativo, incoherencia o necesidad concreta. Identifica la evidencia."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: fuentes
+    attributes:
+      label: Investigación normativa actualizada
+      description: "Normas oficiales, artículos, Gaceta, vigencia, modificaciones y relación con el texto vigente."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: diferencias
+    attributes:
+      label: Comparación antes/después
+      description: "Incluye texto vigente, texto propuesto y justificación individual de cada cambio, supresión o adición."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: impacto
+    attributes:
+      label: Impacto sistémico y regla de presuposiciones
+      description: "Examina artículos relacionados, competencias, derechos, obligaciones, procedimientos, escenarios futuros y automatismos. Aplica expresamente la regla 7.11 cuando corresponda."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: pruebas
+    attributes:
+      label: Pruebas societarias y reevaluación
+      description: "Enumera pruebas afectadas, resultados, correcciones y repetición de pruebas. Identifica controles individuales, transversales y condicionados."
+      render: markdown
+    validations:
+      required: true
+  - type: textarea
+    id: expediente
+    attributes:
+      label: Ficha técnica revisada y trazabilidad
+      description: "Enlaza la ficha de 18 componentes actualizada, fuentes, matriz de diez criterios, puntuación sobre 100 y segunda pasada crítica."
+      render: markdown
+    validations:
+      required: true
+  - type: checkboxes
+    id: compromiso
+    attributes:
+      label: Compromiso de cumplimiento
+      options:
+        - label: "He consultado el Protocolo vigente y aplicaré íntegramente sus controles."
+          required: true
+        - label: "No presentaré la modificación como aprobada ni integrada antes de las decisiones expresas correspondientes."
+          required: true
