@@ -198,3 +198,94 @@ Control especial: DL 88/2024 arts. 15.2, 16.1 y 57.1–57.2, según texto concor
 - **Conclusión adversarial:** no debe mantenerse la consecuencia automática sin identificar la norma que la produce. Requiere solución normativa y documental expresa. La aceptación externa del nombre queda fuera de esta revisión.
 
 **Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
+
+
+---
+
+## 7. Cotejo jurídico ampliado y rectificación de una referencia anterior
+
+**Fecha de esta ampliación:** 13 de diciembre de 2026.  
+**Fecha de corte de la consulta:** 13 de diciembre de 2026.  
+**Objeto:** determinar cómo debe coordinarse la denominación unipersonal/pluripersonal con la incorporación futura de socios y con la publicidad registral.
+
+### 7.1. Rectificación expresa del expediente
+
+Se rectifica la afirmación contenida en el apartado 9.1, numeral 4, de este expediente y repetida en la revisión preliminar: **el artículo 57 del Decreto-Ley 88/2024 sí fue incluido entre los preceptos modificados por el artículo 2 del Decreto-Ley 133/2026**. El texto actualizado aparece en el propio Decreto-Ley 133/2026, GOC-2026-475-O71, y conserva la regla de que la incorporación de un nuevo socio a una sociedad privada corresponde a la Junta General de Socios y se hace efectiva con la inscripción registral de la escritura notarial. No debe citarse el artículo 57 como «no modificado»; la referencia correcta es artículo 57 en la redacción dada por el DL 133/2026.
+
+### 7.2. Normas y reglas relevantes cotejadas
+
+1. **DL 88/2024, artículo 16.1, en la redacción del DL 133/2026:** obliga a consignar en la denominación la indicación «Sociedad de Responsabilidad Limitada» o «S.R.L.», o «Sociedad Unipersonal de Responsabilidad Limitada» o «S.U.R.L.», según el caso. El artículo 16.2 establece límites adicionales a la denominación, entre ellos que no sea idéntica ni similar a la de otro sujeto preexistente y que no incurra en los supuestos prohibidos que enumera.
+2. **DL 88/2024, artículo 15.2:** permite que la sociedad sea propiedad de uno o más socios. El tránsito de socio único a pluralidad es compatible con el régimen legal.
+3. **DL 88/2024, artículo 57, texto modificado por DL 133/2026, artículo 2:** la decisión de incorporación de nuevo socio corresponde a la Junta General de Socios en las privadas y mixtas; la incorporación se hace efectiva con la inscripción en el Registro Mercantil de la escritura notarial.
+4. **DL 226/2001, artículo 4.1–4.3:** prohíbe inscribir denominaciones idénticas o similares a otras previamente inscritas; prevé abstención por coincidencia notoria y la posibilidad de certificación a solicitud del interesado.
+5. **DL 226/2001, artículo 7.1:** las inscripciones se practican en virtud de documento público, salvo excepción legal.
+6. **DL 226/2001, artículo 12.1–12.3:** obliga a inscribir los acuerdos o actos que modifiquen o alteren asientos practicados, o cuya inscripción disponga la ley o el reglamento; los actos afectan a terceros desde el asiento registral y la norma reglamentaria determina cuáles requieren formalización notarial.
+7. **DL 226/2001, artículo 20.2, incisos b), c) y m):** para sociedades mercantiles contempla el asiento de la denominación y domicilio, de la escritura de constitución y sus modificaciones, y de cualquier acto o circunstancia que deba asentarse por decisión de los sujetos o por disposición legal o reglamentaria.
+8. **Resolución 230/2002, artículos 194–199:** regula la sección registral de denominaciones, la unicidad de denominación, el tratamiento de siglas/denominaciones abreviadas, la certificación y los impedimentos registrales. Su artículo 195 dispone que cada sujeto inscribible solo puede tener una denominación y que las siglas o denominaciones abreviadas no forman parte de ella.
+9. **Ley 175/2024, artículo 178.1:** contempla la autorización notarial de escrituras públicas relativas a acuerdos o decisiones de órganos sociales, modificaciones estatutarias, cesiones de participaciones y otros actos mercantiles.
+10. **Ley 175/2024, artículo 179:** exige que en las escrituras en las que se incorporen nuevos socios conste la declaración sobre la condición de beneficiarios finales de las participaciones que se desembolsan y adjudican.
+11. **Ley 175/2024, artículo 180.1–180.2:** regula determinadas modificaciones estatutarias y estructurales que se formalizan en escritura pública y precisa que la elevación a público de acuerdos o decisiones sociales solo se inscribe cuando lo exija la legislación o lo requiera el interesado. Debe leerse junto con la regla especial del artículo 57 del DL 88/2024 para la incorporación de socios.
+
+### 7.3. Consecuencia jurídica para JABEZ
+
+La regla de denominación no es discrecional en cuanto al sufijo legal: el artículo 16.1 impone S.U.R.L. cuando corresponda la condición unipersonal y S.R.L. cuando corresponda la condición pluripersonal. El artículo 57 fija cuándo la incorporación de un nuevo socio se hace efectiva: con la inscripción registral de la escritura notarial.
+
+El DL 226/2001 exige que el Registro refleje la denominación y los actos que modifiquen los asientos. Por ello, el artículo 1 no debe limitarse a declarar un cambio automático en abstracto, desconectado de la escritura y de la actualización registral. Sin embargo, tampoco debe afirmar, sin una norma expresa, que necesariamente existe un trámite de cambio de denominación separado del expediente notarial de incorporación.
+
+**Conclusión jurídica más precisa:** el artículo 1 debe vincular el uso de la denominación S.R.L. a la eficacia de la incorporación inscrita, y exigir que el acto notarial y la actuación registral correspondientes dejen debidamente actualizadas la denominación y las disposiciones estatutarias afectadas, en la forma legalmente procedente. No debe imponer un procedimiento separado ni presumir que la mera decisión interna de admitir al socio produce el cambio.
+
+### 7.4. Tratamiento de la abreviatura
+
+La Resolución 230/2002, artículo 195, distingue la denominación inscrita de las siglas o denominaciones abreviadas, que no forman parte de aquella. En consecuencia, la técnica estatutaria debe evitar presentar la forma abreviada como una segunda denominación registral. Puede identificarse como abreviatura de uso, siempre que no se contradiga la regla registral ni la forma legal obligatoria del artículo 16.1 del DL 88/2024. La compatibilidad práctica de la forma concreta «JABEZ S.U.R.L.» / «JABEZ S.R.L.» con el asiento de denominación deberá comprobarse en el trámite registral, pero esa comprobación externa no constituye una puntuación interna sobre la calidad jurídica del artículo.
+
+### 7.5. Propuesta de redacción técnica para discusión — no aprobada
+
+**Artículo 1. Denominación social.**
+
+1. La sociedad se denomina **«JABEZ, Sociedad Unipersonal de Responsabilidad Limitada»**, con la indicación abreviada **«JABEZ S.U.R.L.»**, mientras pertenezca a un solo socio.
+
+2. Cuando se apruebe la incorporación de uno o más socios y esta se haga efectiva mediante la inscripción en el Registro Mercantil de la escritura notarial correspondiente, la sociedad utilizará la indicación legal **«Sociedad de Responsabilidad Limitada»** o **«S.R.L.»**. La denominación y las disposiciones estatutarias afectadas se harán constar y actualizarán en el instrumento notarial y en el Registro Mercantil, según corresponda, de conformidad con la legislación vigente.
+
+**Naturaleza de la propuesta:** texto de trabajo para discusión jurídica; no aprobado por el socio fundador, no incorporado al texto limpio y no autorizado para integración.
+
+### 7.6. Razones de la propuesta y límites
+
+- Conserva la denominación completa prevista para la etapa inicial de socio único.
+- Evita presentar la sola decisión interna de admitir un socio como hecho que transforma automáticamente la denominación.
+- Vincula la pluralidad y el uso de S.R.L. al hito de eficacia previsto en el artículo 57.
+- Obliga a coordinar la documentación notarial y registral, sin inventar un trámite separado.
+- Evita calificar la abreviatura como una segunda denominación registral.
+- No resuelve ni presume la calificación registral concreta de «JABEZ».
+
+**Reserva:** antes de cerrar el texto debe comprobarse con la notaría y el Registro Mercantil competente el modo en que se instrumentará, en un mismo expediente, la incorporación y la actualización de la denominación/Estatutos. Esa verificación práctica no reemplaza el fundamento legal ni se convierte en una condición de aprobación técnica del contenido.
+
+### 7.7. Pruebas revisadas del artículo 1
+
+| ID | Supuesto | Criterio de aceptación revisado | Estado |
+|---|---|---|---|
+| A1-P01 | Constitución con un socio | Se utiliza la indicación S.U.R.L. conforme al artículo 16.1 | Norma identificada; verificación documental de expediente pendiente |
+| A1-P02 | La sociedad mantiene un solo socio | Se mantiene la denominación correspondiente a S.U.R.L. | Compatible con el diseño; prueba integral pendiente |
+| A1-P03 | Se adopta la decisión de incorporar a una persona | La decisión corresponde al órgano legalmente competente y se documenta | Regla del artículo 57 identificada; armonizar con estatutos y régimen del socio único |
+| A1-P04 | Se otorga e inscribe la escritura notarial | La incorporación solo se considera efectiva al producirse la inscripción | Regla expresa identificada; ejecución documental pendiente |
+| A1-P05 | Tras la inscripción hay pluralidad de socios | La indicación legal pasa a ser S.R.L. | Consecuencia del artículo 16.1 y 57; verificar asiento actualizado |
+| A1-P06 | La escritura de incorporación no refleja la actualización estatutaria/denominativa necesaria | Detectar el riesgo de discordancia y exigir que se subsane por la vía legal pertinente | Control de coherencia necesario; procedimiento registral concreto pendiente |
+| A1-P07 | Se plantea reparo externo sobre la denominación | No convertir la calificación externa en defecto de redacción ni en puntuación del equipo | Fuera de la puntuación técnica interna |
+
+### 7.8. Fuentes consultadas y limitación documental
+
+- DL 133/2026, GOC-2026-475-O71, artículo 2 y nueva redacción de los artículos 16 y 57 del DL 88/2024.
+- DL 88/2024, texto anotado y concordado, GOC-2026-496-ES12.
+- DL 226/2001, texto concordado y republicado en Gaceta Oficial No. 4, Edición Especial, 20 de julio de 2021; artículos 4, 7, 12 y 20.
+- Resolución 230/2002, Gaceta Oficial No. 58, Edición Ordinaria, 4 de noviembre de 2002; artículos 194–199.
+- Ley 175/2024, GOC-2025-281-O62, Gaceta Oficial No. 62, Edición Ordinaria, 7 de julio de 2025; artículos 178–180.
+
+Las fuentes consultadas son reproducciones digitales que identifican los datos de Gaceta y el texto normativo. No se afirma que se haya cotejado visualmente una copia descargada directamente del portal oficial de la Gaceta. Se mantiene pendiente la conservación de los PDF oficiales y la comprobación de las páginas concretas.
+
+### 7.9. Clasificación jurídica provisional del artículo 1
+
+- **Origen:** norma imperativa en cuanto a la indicación legal correspondiente al tipo de composición societaria; determinación estatutaria en cuanto al nombre propio «JABEZ».
+- **Régimen:** imperativo para la indicación S.U.R.L./S.R.L.; sujeto a control registral para la denominación concreta; estatutario para la previsión de transición, dentro de los límites legales.
+- **Modalidad:** regla de identificación obligatoria, regla condicionada a la composición societaria y previsión de actualización documental/registral.
+- **Tipo funcional:** disposición identificativa y de continuidad de la denominación durante la transición de socio único a pluralidad.
+
+**Resultado de cierre:** el fundamento sustantivo de la transición está identificado; la técnica del texto actual requiere corrección. La propuesta del apartado 7.5 queda pendiente de decisión del socio fundador. No se asigna puntuación ni se declara validación técnica integral.
