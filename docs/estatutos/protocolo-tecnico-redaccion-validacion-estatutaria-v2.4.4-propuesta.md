@@ -1,11 +1,11 @@
 # PROTOCOLO TÉCNICO DE REDACCIÓN Y VALIDACIÓN ESTATUTARIA
-## Versión 2.4.3 — Revisión de armonización y cierre de consistencia
+## Versión 2.4.4 — Delimitación de la validación estatutaria y las actuaciones de terceros
 
 **Sistema integral de investigación normativa, diseño jurídico, redacción estatutaria, validación y control documental.**
 
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba.  
 **Repositorio de referencia:** MipymeCore.  
-**Versión vigente:** 2.4.3.  
+**Versión de referencia:** 2.4.3.  
 **Versión base de revisión:** 2.4.2.  
 **Estado de esta versión:** Aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #82, fusionado mediante squash. Su incorporación documental inicial se realizó mediante el Pull Request #77. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
 
@@ -1633,15 +1633,15 @@ La aprobación e integración del Protocolo no implica la aprobación anticipada
 
 ---
 
-# XI. CONTROL DOCUMENTAL DE LA VERSIÓN 2.4.3
+# XI. CONTROL DOCUMENTAL DE LA VERSIÓN 2.4.4
 
 | Campo | Valor |
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
 | Versión | Propuesta 2.4.4 |
-| Versión vigente de referencia | 2.3 |
-| Versión base corregida | 2.4.2 |
-| Estado | Propuesta de actualización; no integrada ni vigente hasta aprobación expresa y fusión autorizada |
+| Versión vigente de referencia antes de esta actualización | 2.4.3 |
+| Versión base de actualización | 2.4.3 |
+| Estado | Aprobada expresamente por el socio fundador; integración documental autorizada y pendiente de fusión del PR #84 |
 | Módulos | 12, sin modificaciones |
 | Ficha técnica | 18 componentes |
 | Instrumentos metodológicos | 4 |
@@ -1665,7 +1665,7 @@ La validación técnica no equivale a aprobación del usuario ni a calificación
 
 ---
 
-## Registro sintético de correcciones y perfeccionamientos incorporados en la versión 2.4.3
+## Registro sintético de correcciones y perfeccionamientos incorporados en la versión 2.4.4
 
 La propuesta 2.4.4 conserva la arquitectura de doce módulos y las mejoras operativas de la versión 2.4.3, e incorpora además las siguientes medidas:
 
@@ -1695,7 +1695,7 @@ Estas correcciones no alteran la arquitectura de doce módulos ni sustituyen la 
 ---
 
 **Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, propuesta de actualización versión 2.4.4.**  
-**Estado: propuesta de actualización 2.4.4; pendiente de revisión y aprobación expresa antes de su integración.**
+**Estado: versión 2.4.4 aprobada expresamente por el socio fundador; pendiente de integración documental mediante el PR #84.**
 
 ## ANEXO DE CAMBIOS DE LA PROPUESTA 2.4.4
 
