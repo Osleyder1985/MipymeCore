@@ -1,0 +1,78 @@
+# AUDITORÍA COORDINADA DE LOS ARTÍCULOS 1 A 9 — PROTOCOLO v2.4.6
+
+**Sociedad:** JABEZ S.U.R.L.  
+**Rama:** audit/estatutos-articulos-01-09-protocolo-v2.4.6  
+**Base:** main en 651cc36d43b8cbd4e7768b54a413c88987d88fd2.  
+**Protocolo aplicable:** v2.4.6, vigente e integrada en main mediante PR #89.  
+**Alcance:** artículos 1–4 y 6–9. El artículo 5 permanece reservado por decisión del socio fundador.
+
+## 1. Regla de auditoría
+
+Esta rama mantiene separados textos limpios y expedientes. No modifica main, no sustituye textos aprobados y no presume aprobación ni autorización de integración. Las aprobaciones históricas no equivalen a validación conforme a v2.4.6.
+
+## 2. Inventario
+
+| Artículo | Materia | Expediente |
+|---|---|---|
+| 1 | Denominación social | [Reevaluación](articulo-01-reevaluacion.md) |
+| 2 | Naturaleza jurídica y régimen legal | [Reevaluación](articulo-02-reevaluacion.md) |
+| 3 | Personalidad jurídica y responsabilidad patrimonial | [Reevaluación](articulo-03-reevaluacion.md) |
+| 4 | Domicilio social | [Reevaluación](articulo-04-reevaluacion.md) |
+| 5 | Objeto social | Reservado; fuera del alcance |
+| 6 | Duración | [Reevaluación](articulo-06-reevaluacion.md) |
+| 7 | Inicio de operaciones | [Reevaluación](articulo-07-reevaluacion.md) |
+| 8 | Ámbito territorial | [Reevaluación](articulo-08-reevaluacion.md) |
+| 9 | Ejercicio social y cierre | [Reevaluación](articulo-09-reevaluacion.md) |
+
+## 3. Hallazgos transversales iniciales
+
+- **S.U.R.L. inicial y pluralidad futura:** debe probarse la secuencia jurídica completa de incorporación de socios, acuerdos, eventual modificación estatutaria, cambios de órganos y formalización/inscripción. No presumir conversión automática.
+- **Denominación:** el artículo 1 y su expediente histórico presentan formulaciones distintas. Debe resolverse la discrepancia. La calificación externa de la denominación no es defecto, incertidumbre ni condición de validación del equipo conforme al apartado 4.1 de v2.4.6.
+- **Domicilio y establecimientos:** separar domicilio, establecimientos y sus respectivos procedimientos.
+- **Personalidad y responsabilidad:** cotejar literalmente la regla general y la excepción del artículo 81.
+- **Inicio y ejercicio:** probar conjuntamente artículos 7 y 9, incluidos los supuestos de inscripción en fechas límite.
+- **Objeto social:** artículo 5 reservado; no anticipar ni insertar actividades.
+- **Cuentas y cierre:** la coherencia con los artículos 68 y 79–86 solo podrá cerrarse cuando esos textos estén disponibles y aprobados.
+
+## 4. Matriz de cobertura normativa
+
+No se declara cobertura total de una exigencia legal sin identificar norma, Gaceta, versión, fecha de corte, artículo/inciso, origen, régimen normativo, modalidad, artículo estatutario, nivel de cobertura y evidencia. Las fichas identifican las disposiciones que deben cotejarse; la matriz de fuentes oficiales debe completarse con los documentos originales y metadatos verificables.
+
+## 5. Diez criterios de validación
+
+Se aplicarán individualmente los criterios del apartado 11.4 de v2.4.6: fundamento, ubicación, precisión, concisión, legalidad, coherencia, uniformidad terminológica, aplicabilidad, adecuación societaria y separación documental. Cada uno requiere Cumple/No cumple/No aplica, con justificación. En esta fase ningún artículo se declara validado.
+
+## 6. Evaluación individual
+
+Cada artículo requiere matriz de 100 puntos con las ponderaciones y rúbricas de los apartados 11.5 y 11.5.1. No se asignan notas provisionales. El umbral de 95/100 no compensa defectos críticos o mayores, incumplimientos de criterios aplicables ni incertidumbres jurídicas/documentales internas esenciales pendientes.
+
+## 7. Doce módulos y ficha técnica
+
+Los expedientes individuales registran el estado de aplicación de los doce módulos. Los 18 componentes de la ficha técnica deben completarse conforme al formato íntegro del Protocolo; no se simula su cumplimiento mediante una lista genérica.
+
+## 8. Pruebas societarias
+
+El catálogo se desarrollará por artículo y dependencias. Como mínimo, cuando resulten pertinentes, se cubrirán constitución e inscripción; funcionamiento unipersonal; incorporación de socios; pluralidad y Junta General; cambio de domicilio; apertura de establecimientos; inicio de actividades sujetas a habilitación; escenarios temporales del primer ejercicio; aprobación de cuentas; continuidad y escenarios adversariales. Cada prueba exige resultado y evidencia real.
+
+## 9. Segunda pasada crítica
+
+Pendiente. No se denomina independiente si la realiza el mismo analista. Debe ejecutarse en etapa separada, cuestionar la solución inicial e identificar interpretaciones alternativas, escenarios adversos y efectos no previstos.
+
+## 10. Estado global
+
+**Resultado: auditoría inicial documentada; no validación final.** No existe puntuación individual ni global. La evaluación global de los Estatutos completos no corresponde a este alcance parcial y no puede inferirse de la evaluación de estos artículos. El artículo 5 permanece reservado y los artículos posteriores no permiten cerrar todas las dependencias.
+
+## 11. Secuencia de cierre
+
+1. Completar cotejo de fuentes oficiales y fecha de corte.
+2. Completar fichas técnicas de 18 componentes por artículo.
+3. Completar clasificación jurídica en tres ejes y matriz de trazabilidad.
+4. Ejecutar pruebas societarias individuales y transversales.
+5. Preparar propuestas de corrección solo cuando exista fundamento suficiente.
+6. Repetir revisión después de cada corrección material.
+7. Realizar segunda pasada crítica.
+8. Puntuar con rúbricas y verificar los diez criterios.
+9. Someter cada texto corregido a aprobación expresa del socio fundador, vinculada a la versión exacta.
+10. No integrar ni fusionar sin autorización separada.
+
+**Límite de esta rama:** no altera main, los textos limpios ni la reserva del artículo 5.
