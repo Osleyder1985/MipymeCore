@@ -166,12 +166,13 @@ La denominación «JABEZ S.U.R.L.» identifica la configuración unipersonal ini
 | P-02. No se adopta decisión de incorporar socios | Superada: la cláusula no obliga ni presupone incorporación. |
 | P-03. Se propone una incorporación, pero no se inscribe | Superada: no se activa el supuesto de denominación plural. |
 | P-04. Se inscribe la incorporación de un socio adicional y el socio único conserva su participación | Superada: la sociedad pasa a tener más de un socio y se activa la denominación S.R.L. |
-| P-05. El socio único transmite todas sus participaciones y es sustituido por una sola persona | Superada: la sociedad sigue teniendo un único socio y no se activa la denominación S.R.L. |\n| P-06. Se inscribe la incorporación de varios socios y la sociedad queda con pluralidad | Superada: se activa la denominación S.R.L. |
+| P-05. El socio único transmite todas sus participaciones y es sustituido por una sola persona | Superada: la sociedad sigue teniendo un único socio y no se activa la denominación S.R.L. |
+| P-06. Se inscribe la incorporación de varios socios y la sociedad queda con pluralidad | Superada: se activa la denominación S.R.L. |
 | P-07. Incorporación por adquisición de participaciones existentes | Superada en relación con el hecho desencadenante; el procedimiento se regula en los artículos 23–25 y concordantes. |
 | P-08. Incorporación por suscripción de nuevas participaciones | Superada en relación con el hecho desencadenante; el procedimiento se regula en los artículos 17–19 y 23–24. |
 | P-09. Lectura adversarial: ¿presupone un futuro cierto? | No. |
 | P-10. Lectura adversarial: ¿afirma una transformación automática? | No. |
-| P-11. Lectura adversarial: ¿confunde acuerdo, formalización e inscripción? | No; el desencadenante es la inscripción de la incorporación. |
+| P-11. Lectura adversarial: ¿confunde acuerdo, formalización e inscripción? | No; el supuesto exige inscripción y pluralidad efectiva de socios. |
 
 Las pruebas verifican el funcionamiento de la cláusula dentro de los escenarios examinados. No sustituyen las actuaciones que la legislación reserva a terceros ni constituyen garantía de inscripción.
 
