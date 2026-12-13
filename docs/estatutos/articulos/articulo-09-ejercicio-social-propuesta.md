@@ -27,6 +27,7 @@ Esta configuración armoniza la fecha estatutaria de cierre con la regla general
 
 - **Artículo 33, inciso d):** exige que los Estatutos Sociales consignen la fecha de cierre del ejercicio social. Esta redacción corresponde al texto modificado por el Decreto-Ley 133/2026.
 - **Artículo 71.1, inciso a):** establece que la Junta General de Socios ordinaria se reúne necesariamente dentro de los seis primeros meses de cada ejercicio para, en su caso, aprobar la gestión social, las cuentas del ejercicio anterior y resolver sobre la aplicación del resultado.
+- **Artículos 94.1 y 99.1:** regulan, respectivamente, la reserva obligatoria calculada sobre utilidades al cierre del ejercicio fiscal y la obligación de llevar contabilidad conforme a las Normas Cubanas de Información Financiera. Se consideran para distinguir la fecha de cierre social de las reglas fiscales y contables.
 
 ### 3.2. Decreto-Ley 133/2026, GOC-2026-475-O71
 
@@ -45,6 +46,7 @@ La regla tributaria del primer año fiscal no debe confundirse automáticamente 
 2. **Decreto-Ley 133/2026, GOC-2026-475-O71, Gaceta Oficial No. 71, Edición Ordinaria, 2 de septiembre de 2026, artículo 2.** Su relación de preceptos modificados incluye el artículo 33 y no incluye el artículo 71. Consulta: [GOC-2026-475-O71 — texto de la edición](https://cuba.vlex.com/vid/diario-oficial-republica-cuba-1134294012).
 3. **Decreto-Ley 88/2024, publicación original, GOC-2024-440-O78, Gaceta Oficial No. 78, Edición Ordinaria, 19 de agosto de 2024.** El artículo 14 vincula la adquisición de personalidad jurídica a la inscripción registral; el artículo 71.1.a) contiene la regla de la reunión ordinaria dentro de los seis primeros meses de cada ejercicio. Esos artículos no aparecen entre los preceptos modificados por el artículo 2 del DL 133/2026. Consulta: [PDF de la Gaceta Oficial No. 78 de 2024](https://www.cibercuba.com/s/gacetaoficial/pdf/goc-2024-o78_0.pdf).
 4. **Ley 113/2012, del Sistema Tributario, texto concordado, GOC-2026-19-ES1, Gaceta Oficial No. 1, Edición Especial, 12 de enero de 2026, artículo 5, inciso b).** Define el año fiscal ordinario y la regla de cómputo del primer año fiscal. Consulta: [PDF de la Gaceta Oficial GOC-2026-19-ES1](https://www.directoriocubano.info/wp-content/uploads/2026/01/goc-2026-es1.pdf).
+5. **DL 88/2024, artículos 94.1 y 99.1, texto concordado GOC-2026-496-ES12.** El primero regula la reserva obligatoria sobre utilidades al cierre del ejercicio fiscal; el segundo establece la obligación de llevar contabilidad conforme a las Normas Cubanas de Información Financiera. Consulta: [reproducción del texto concordado](https://www.cibercuba.com/s/gacetaoficial/decreto-ley-88-de-2024-de-consejo-de-estado).
 
 **Nota de autenticidad documental:** las referencias identifican las ediciones y sus códigos oficiales. Los enlaces de consulta disponibles en esta revisión son reproducciones digitales de esas publicaciones; no se afirma que el PDF primario de GOC-2026-496-ES12 haya sido incorporado como archivo binario al repositorio.
 
@@ -56,6 +58,7 @@ La regla tributaria del primer año fiscal no debe confundirse automáticamente 
 4. La regla estatutaria del primer ejercicio no altera el momento en que se produce cada hecho imponible ni las reglas especiales de cómputo tributario.
 5. El cierre del ejercicio no equivale a la aprobación automática de las cuentas, a la distribución de utilidades ni a la liberación de responsabilidades. Esas materias se someten a la legislación y a las disposiciones estatutarias correspondientes.
 6. El artículo 71.1, inciso a), del Decreto-Ley 88/2024 establece que la Junta General de Socios ordinaria se reúne dentro de los seis primeros meses de cada ejercicio para, en su caso, aprobar la gestión social, las cuentas del ejercicio anterior y resolver sobre la aplicación del resultado. El artículo 2 del Decreto-Ley 133/2026 enumera los preceptos del Decreto-Ley 88 que modifica y no incluye el artículo 71; además, la reproducción consultada de la edición concordada GOC-2026-496-ES12 conserva esa regla. Por tanto, no subsiste la incertidumbre sobre la literalidad del artículo 71.1.a).
+7. Los artículos 94.1 y 99.1 del DL 88/2024, que no aparecen entre los preceptos modificados por el DL 133/2026, emplean el concepto de ejercicio fiscal para la reserva obligatoria y regulan la contabilidad de la sociedad. El artículo 9 no debe interpretarse como una modificación de esas reglas ni como una definición del período fiscal.
 
 ## 5. Texto estatutario propuesto
 
@@ -87,7 +90,8 @@ La previsión del primer ejercicio social desde la inscripción registral evita 
 - **Artículo 7. Inicio de las operaciones:** establece que la sociedad inicia operaciones desde su inscripción registral. El Artículo 9 utiliza esa misma fecha únicamente para determinar el comienzo del primer ejercicio social.
 - **Artículo 8. Ámbito territorial:** no existe relación material que requiera modificación.
 - **Artículo 5. Objeto social:** permanece reservado para el final y no se altera.
-- **Capítulos sobre órganos sociales y contabilidad:** deberán regular la aprobación de cuentas, la evaluación de la gestión, la aplicación del resultado y los deberes de administración, sin contradecir la fecha de cierre aquí fijada.
+- **DL 88/2024, artículos 71.1.a), 94.1 y 99.1:** coordinan, respectivamente, la reunión ordinaria para aprobar las cuentas del ejercicio anterior, la reserva obligatoria al cierre del ejercicio fiscal y la obligación de llevar contabilidad conforme a las normas financieras. No convierten el ejercicio social en período fiscal.
+- **Estructura estatutaria futura:** los artículos 68 y 79–86 de la Estructura Maestra v2.2 deberán regular rendición de cuentas, organización contable, estados financieros, reservas, resultados y aprobación de cuentas, sin contradecir la fecha de cierre aquí fijada.
 
 ## 9. Revisión crítica diferenciada
 
@@ -144,14 +148,14 @@ Se examinaron especialmente los siguientes escenarios adversos:
 
 | Componente de la matriz de 100 puntos (apartado 11.5) | Máximo | Estado probatorio actual | Evidencia o actuación necesaria para puntuar |
 |---|---:|---|---|
-| Fundamento y trazabilidad jurídica | 20 | Pendiente | Copias oficiales primarias cotejadas; ficha de fuente completa; reconstrucción de vigencia; trazabilidad entre precepto, regla y cada apartado del artículo. |
-| Legalidad | 20 | Pendiente | Cotejo íntegro de los preceptos vigentes y de las disposiciones modificativas; análisis documentado de compatibilidad y de cualquier regla especial aplicable. |
-| Precisión jurídica | 15 | Parcialmente examinada | Texto limpio de dos apartados y análisis de los conceptos utilizados; falta cerrar la comprobación normativa del primer ejercicio. |
-| Técnica de redacción | 10 | Parcialmente examinada | Texto limpio y revisión de unidad temática, concisión y carácter exclusivamente normativo. |
+| Fundamento y trazabilidad jurídica | 20 | Sustantivamente cotejado; reserva de archivo | Ediciones GOC-2026-496-ES12, GOC-2026-475-O71, GOC-2024-440-O78 y GOC-2026-19-ES1; artículos 14, 33.d), 71.1.a), 94.1 y 99.1; enlaces y pasajes identificados. Falta incorporar el PDF de GOC-2026-496-ES12 al repositorio. |
+| Legalidad | 20 | Cotejo individual realizado | No se detecta contradicción del texto limpio con los preceptos cotejados. La reserva abierta es de coherencia transversal con disposiciones estatutarias aún no redactadas, no un defecto legal identificado del artículo 9. |
+| Precisión jurídica | 15 | Examinada en el ámbito individual | Se distingue ejercicio social, año fiscal, fecha de inscripción y cierre; se corrigió la cita errónea del artículo 33 al inciso d), sin apartado 1. |
+| Técnica de redacción | 10 | Examinada | Texto limpio de dos apartados, una materia única y sin incorporar explicaciones, procedimientos contables o reglas tributarias. |
 | Coherencia sistemática | 10 | Parcialmente examinada | Texto del Artículo 7 y estructura disponible; falta comprobar las disposiciones posteriores sobre cuentas, aprobación de gestión y aplicación del resultado. |
-| Seguridad y ejecutabilidad | 10 | Pendiente de prueba | Registros de escenarios, supuestos, secuencia, resultado y evidencia conforme al apartado 10.6 del Protocolo. |
-| Protección societaria | 10 | Pendiente de análisis completo | Análisis de efectos, riesgos y ausencia de consecuencias no previstas sobre cuentas, resultados y responsabilidades; contraste con los artículos relacionados. |
-| Adaptabilidad S.U.R.L./S.R.L. | 5 | Pendiente de prueba transversal | Comprobación documentada de que la regla permanece operativa con socio único y con pluralidad de socios, sin presumir cambios automáticos de modalidad. |
+| Seguridad y ejecutabilidad | 10 | Parcialmente examinada | Se documentaron P-01 a P-06 con supuestos, actores, secuencia, fundamento, resultados, riesgos y fecha; P-07 y la prueba transversal permanecen pendientes. |
+| Protección societaria | 10 | Examinada en alcance limitado | El artículo no atribuye por sí mismo facultades de disposición, reparto de utilidades ni liberación de responsabilidad. La protección derivada de la aprobación de cuentas y resultados queda para los artículos 68 y 79–86. |
+| Adaptabilidad S.U.R.L./S.R.L. | 5 | Parcialmente examinada | La regla de cierre es neutral respecto del número de socios; la prueba P-07 del conjunto estatutario sigue pendiente. |
 
 **Puntuación:** no asignada. No se dispone todavía de evidencia suficiente para aplicar de forma reproducible las rúbricas del apartado 11.5.1. No procede calcular una nota provisional ni redistribuir ponderaciones: ninguno de los ocho componentes se ha declarado «No aplica» y la falta de evidencia no equivale a una puntuación de cero ni autoriza a estimarla.
 
@@ -305,4 +309,4 @@ No se incorporaron reglas tributarias, contables, de aprobación de cuentas ni d
 
 **Resultado de la auditoría:** la propuesta conserva el contenido jurídico necesario y mejora ligeramente la concisión. La evaluación técnica interna de 98/100 consignada en una versión anterior de esta ficha corresponde a una evaluación realizada conforme al Protocolo v2.3 y no se traslada automáticamente a la redacción simplificada ni acredita el cumplimiento del Protocolo v2.4.3. La validación técnica definitiva requiere aplicar íntegramente los doce módulos, los diez criterios, la matriz individual de 100 puntos y sus rúbricas, los controles excluyentes y la revisión crítica establecidos en el Protocolo v2.4.3. La puntuación no podrá asignarse sin evidencia.
 
-**Estado documental actualizado:** texto limpio aprobado expresamente por el usuario y localizado en `main`; el expediente técnico queda armonizado en cuanto a versión metodológica y trazabilidad de estado. La evaluación individual cuantitativa conforme a la matriz y rúbricas del Protocolo v2.4.3 permanece sin puntuación; el cotejo documental final de las referencias normativas, las pruebas funcionales completas y la revisión transversal de los artículos relacionados continúan pendientes. No se declara validación técnica definitiva ni aceptación notarial o registral.
+**Estado documental actualizado:** texto limpio aprobado expresamente por el usuario y localizado en `main`; esta rama contiene una revisión del expediente técnico y no modifica el texto limpio. El cotejo jurídico individual y las pruebas P-01 a P-06 están documentados; P-07 y la coherencia transversal con los artículos estatutarios 68 y 79–86 permanecen pendientes. La evaluación individual cuantitativa no se asigna. Además, el archivo del Protocolo v2.4.3 en `main` continúa declarando que la versión 2.3 es la vigente hasta la aprobación e integración de la 2.4.3; esa discrepancia documental no se resuelve en esta ficha. No se declara validación técnica definitiva ni aceptación notarial o registral.
