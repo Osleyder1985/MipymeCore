@@ -100,20 +100,57 @@ La fecha cierta permite organizar el cierre contable anual, la preparación de c
 
 ## 10. Control técnico conforme al Protocolo v2.4.3
 
-| Criterio | Resultado | Observación |
+| Criterio obligatorio del apartado 11.4 | Estado de comprobación | Evidencia disponible y límite |
 |---|---|---|
-| Carácter normativo | Cumple | Fija período y cierre de manera directa. |
-| Unidad temática | Cumple | Regula ejercicio social y fecha de cierre. |
-| Precisión jurídica | Cumple con reserva | Distingue ejercicio social y año fiscal. |
-| Concisión | Cumple | Dos apartados, sin reglas contables accesorias. |
-| Legalidad | Cumple con reserva | Se apoya en DL 88 y Ley 113 concordados. |
-| Coherencia sistemática | Cumple | Se armoniza con el Artículo 7 y evita invadir capítulos posteriores. |
-| Uniformidad terminológica | Cumple | Mantiene uso consistente de ejercicio social, primer ejercicio e inscripción registral. |
-| Aplicabilidad | Cumple | Fecha de cierre determinada y regla para el primer período. |
-| Adecuación societaria | Cumple | Funciona para S.U.R.L. y eventual pluralidad de socios. |
-| Separación documental | Cumple | Texto limpio separado del expediente técnico. |
+| Fundamento | Pendiente de cierre | El expediente identifica DL 88/2024, DL 133/2026 y Ley 113/2012. Falta incorporar al expediente la copia oficial primaria cotejada, con identificación de los pasajes exactos y evidencia conservada. |
+| Ubicación | Cumple provisionalmente | La materia «ejercicio social y fecha de cierre» se ubica en las Disposiciones Generales y no invade la regulación de órganos, cuentas o distribución de resultados. |
+| Precisión | Cumple con reserva | Se identifica el período ordinario, el día de cierre y el comienzo y final del primer ejercicio. La relación entre ejercicio social y primer período fiscal queda expresamente diferenciada en el expediente, no en el texto estatutario. |
+| Concisión | Cumple provisionalmente | Dos apartados y una materia única; no se incorporan reglas tributarias, contables ni de aprobación de cuentas. |
+| Legalidad | Pendiente de cierre | No se ha completado en esta actualización el cotejo íntegro de los preceptos vigentes en sus publicaciones oficiales primarias. No se marca como cumplido por la sola cita del expediente. |
+| Coherencia | Cumple provisionalmente | La fecha de inscripción se corresponde con el inicio de operaciones previsto en el Artículo 7. La revisión transversal se limita a los artículos y documentos efectivamente recuperados. |
+| Uniformidad terminológica | Cumple provisionalmente | El texto emplea de forma consistente «ejercicio social», «primer ejercicio social» e «inscripción»; no se detecta variación terminológica interna en los dos apartados. |
+| Aplicabilidad | Pendiente de prueba completa | La regla permite identificar el cierre anual y el primer período; queda pendiente completar y conservar la evidencia de las pruebas funcionales y el cotejo de las reglas tributarias especiales. |
+| Adecuación societaria | Pendiente de prueba transversal | La regla parece neutral respecto de la unipersonalidad o pluralidad, pero no se ha documentado una prueba completa del conjunto estatutario para ambos escenarios. |
+| Separación documental | Cumple | El texto estatutario limpio está separado del fundamento, análisis, riesgos y pruebas contenidos en este expediente. |
+
+**Advertencia de clasificación:** los estados anteriores son resultados de comprobación documental de esta revisión, no una declaración de validación. El Protocolo v2.4.3 exige que cada criterio aplicable termine clasificado como «Cumple», «No cumple» o «No aplica», con justificación; no se asigna esa clasificación definitiva mientras permanezcan pendientes los cotejos y pruebas indicados.
 
 **Resultado de la revisión:** no se conserva la puntuación de 98/100. Esta fue asignada bajo el Protocolo v2.3 a una versión anterior y no acredita el cumplimiento de la matriz individual, las rúbricas y los controles establecidos en la versión 2.4.3. La evaluación cuantitativa deberá realizarse nuevamente sobre la redacción limpia vigente y con evidencia documentada. No constituye certificación oficial, revisión independiente externa ni garantía de aceptación notarial, registral o administrativa.
+
+### 10.1. Matriz de evidencia para la evaluación individual
+
+| Componente de la matriz de 100 puntos (apartado 11.5) | Máximo | Estado probatorio actual | Evidencia o actuación necesaria para puntuar |
+|---|---:|---|---|
+| Fundamento y trazabilidad jurídica | 20 | Pendiente | Copias oficiales primarias cotejadas; ficha de fuente completa; reconstrucción de vigencia; trazabilidad entre precepto, regla y cada apartado del artículo. |
+| Legalidad | 20 | Pendiente | Cotejo íntegro de los preceptos vigentes y de las disposiciones modificativas; análisis documentado de compatibilidad y de cualquier regla especial aplicable. |
+| Precisión jurídica | 15 | Parcialmente examinada | Texto limpio de dos apartados y análisis de los conceptos utilizados; falta cerrar la comprobación normativa del primer ejercicio. |
+| Técnica de redacción | 10 | Parcialmente examinada | Texto limpio y revisión de unidad temática, concisión y carácter exclusivamente normativo. |
+| Coherencia sistemática | 10 | Parcialmente examinada | Texto del Artículo 7 y estructura disponible; falta comprobar las disposiciones posteriores sobre cuentas, aprobación de gestión y aplicación del resultado. |
+| Seguridad y ejecutabilidad | 10 | Pendiente de prueba | Registros de escenarios, supuestos, secuencia, resultado y evidencia conforme al apartado 10.6 del Protocolo. |
+| Protección societaria | 10 | Pendiente de análisis completo | Análisis de efectos, riesgos y ausencia de consecuencias no previstas sobre cuentas, resultados y responsabilidades; contraste con los artículos relacionados. |
+| Adaptabilidad S.U.R.L./S.R.L. | 5 | Pendiente de prueba transversal | Comprobación documentada de que la regla permanece operativa con socio único y con pluralidad de socios, sin presumir cambios automáticos de modalidad. |
+
+**Puntuación:** no asignada. No se dispone todavía de evidencia suficiente para aplicar de forma reproducible las rúbricas del apartado 11.5.1. No procede calcular una nota provisional ni redistribuir ponderaciones: ninguno de los ocho componentes se ha declarado «No aplica» y la falta de evidencia no equivale a una puntuación de cero ni autoriza a estimarla.
+
+### 10.2. Registro de pruebas funcionales del Artículo 9
+
+| Código y escenario | Supuesto utilizado | Resultado esperado | Resultado de la comprobación | Estado |
+|---|---|---|---|---|
+| P-01 — Constitución inicial | La sociedad se inscribe el 17 de mayo de un año natural. | El primer ejercicio social comienza en la fecha de inscripción y termina el 31 de diciembre de ese año. | El texto limpio permite obtener ese resultado sin atribuir un período social anterior a la inscripción. La conclusión jurídica final depende del cotejo oficial de los preceptos societarios y de la coordinación con las reglas tributarias del primer período. | Pendiente de verificación |
+| P-01 — Constitución inicial | La sociedad se inscribe el 1 de enero. | El primer ejercicio comienza el día de inscripción y cierra el 31 de diciembre del mismo año. | La regla del apartado 2 produce un período coincidente con el año natural. No se detecta contradicción textual en el supuesto. La prueba jurídica queda sujeta al mismo cotejo normativo pendiente. | Pendiente de verificación |
+| P-01 — Ejercicio posterior | La sociedad ya está inscrita y comienza un nuevo año natural. | El ejercicio ordinario coincide con el año natural y cierra el 31 de diciembre. | El apartado 1 determina el período y la fecha de cierre de forma directa. Falta documentar la validación normativa final. | Pendiente de verificación |
+| P-07 — Funcionamiento pluripersonal | Tras la incorporación válida de otros socios, la sociedad mantiene la regla de cierre anual. | La fecha de cierre no debe variar por el solo hecho de existir uno o varios socios. | El Artículo 9 no atribuye derechos de voto ni competencias a órganos y no distingue según el número de socios. La prueba de funcionamiento pluripersonal corresponde al conjunto de los Estatutos; no puede darse por superada examinando aisladamente este artículo. | Pendiente de prueba transversal |
+
+**Límites y pruebas no ejecutadas:** estos son escenarios documentales de escritorio aplicados al texto recuperado; no son pruebas de funcionamiento real de la sociedad, simulaciones registrales ni confirmaciones de la Administración Tributaria. No se ha marcado ningún escenario como «Superada» porque el Protocolo exige evidencia y fundamento suficientes. Tampoco se declara «No aplicable» para escenarios del catálogo sin justificarlo en relación con el artículo y su contexto.
+
+### 10.3. Registro de incertidumbres y actuaciones pendientes
+
+| ID | Cuestión pendiente | Efecto | Actuación necesaria | Estado |
+|---|---|---|---|---|
+| A9-U01 | Cotejo íntegro del artículo 33.1, inciso e), del DL 88/2024, en el texto concordado oficial y de la modificación introducida por el DL 133/2026. | Afecta al fundamento legal expreso de la fecha de cierre y del contenido estatutario exigido. | Incorporar copia oficial, pasaje exacto, fecha de consulta y evidencia conservada. | Abierta |
+| A9-U02 | Cotejo íntegro del artículo 71.1, inciso a), del DL 88/2024 vigente. | Afecta a la referencia sobre reunión ordinaria y examen de cuentas; no determina por sí solo la fecha de cierre. | Verificar el texto concordado oficial y precisar su alcance en el expediente. | Abierta |
+| A9-U03 | Delimitación del primer ejercicio social frente al primer año fiscal regulado por la Ley 113/2012 y sus normas complementarias. | Evita que la regla estatutaria se interprete como modificación de períodos o hechos imponibles. | Cotejar la publicación oficial vigente y las reglas tributarias especiales aplicables; mantener diferenciadas ambas categorías. | Abierta |
+| A9-U04 | Coherencia transversal con las disposiciones estatutarias posteriores sobre cuentas, gestión y aplicación del resultado. | Puede afectar la ejecutabilidad y coherencia sistemática del conjunto. | Recuperar y contrastar los artículos correspondientes cuando estén redactados y aprobados. | Abierta |
 
 ## 11. Reservas y actuaciones externas
 
@@ -139,4 +176,4 @@ No se incorporaron reglas tributarias, contables, de aprobación de cuentas ni d
 
 **Resultado de la auditoría:** la propuesta conserva el contenido jurídico necesario y mejora ligeramente la concisión. La evaluación técnica interna de 98/100 que figura en esta ficha corresponde a la versión anterior y no se traslada automáticamente a la redacción simplificada. La validación técnica definitiva requiere aplicar íntegramente los doce módulos, los diez criterios, la matriz individual de 100 puntos y sus rúbricas, los controles excluyentes y la revisión crítica establecidos en el Protocolo v2.4.3. La puntuación no podrá asignarse sin evidencia.
 
-**Estado documental actualizado:** texto limpio aprobado expresamente por el usuario y localizado en `main`; el expediente técnico queda armonizado en cuanto a versión metodológica y trazabilidad de estado. La evaluación cuantitativa integral conforme al Protocolo v2.4.3 y el cotejo documental final de las referencias normativas permanecen pendientes. No se declara validación técnica definitiva ni aceptación notarial o registral.
+**Estado documental actualizado:** texto limpio aprobado expresamente por el usuario y localizado en `main`; el expediente técnico queda armonizado en cuanto a versión metodológica y trazabilidad de estado. La evaluación individual cuantitativa conforme a la matriz y rúbricas del Protocolo v2.4.3 permanece sin puntuación; el cotejo documental final de las referencias normativas, las pruebas funcionales completas y la revisión transversal de los artículos relacionados continúan pendientes. No se declara validación técnica definitiva ni aceptación notarial o registral.
