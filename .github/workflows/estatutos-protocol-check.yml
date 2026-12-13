@@ -39,15 +39,15 @@ jobs:
               return;
             }
             const protocolText = Buffer.from(response.data.content, "base64").toString("utf8");
-            const versionLine = protocolText.split("\\n").find(line => line.includes("protocol_version:"));
-            const statusLine = protocolText.split("\\n").find(line => line.includes("protocol_status:"));
+            const versionLine = protocolText.split("\n").find(line => line.includes("protocol_version:"));
+            const statusLine = protocolText.split("\n").find(line => line.includes("protocol_status:"));
             const version = versionLine?.split("protocol_version:")[1]?.replace("-->", "").trim();
             const status = statusLine?.split("protocol_status:")[1]?.replace("-->", "").trim();
             if (!version || status !== "vigente") {
               core.setFailed("El Protocolo de la rama principal no declara una versión vigente.");
               return;
             }
-            const lines = issueBody.split("\\n");
+            const lines = issueBody.split("\n");
             const headingIndex = lines.findIndex(line => line.trim() === "### Versión exacta del Protocolo consultado");
             const declared = headingIndex >= 0 ? (lines.slice(headingIndex + 1).find(line => line.trim()) || "").trim() : "";
             if (declared !== version) {
