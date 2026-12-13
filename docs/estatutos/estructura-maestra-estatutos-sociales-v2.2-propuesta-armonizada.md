@@ -431,7 +431,7 @@ La aprobación individual de los artículos no sustituye la auditoría conjunta 
 
 **Estado de aprobación:** la versión 2.2 fue aprobada expresamente e incorporada a `main` mediante el Pull Request #8, tras el control documental correspondiente. Sustituye a la Estructura Maestra v2.1 armonizada como estructura maestra de trabajo vigente. La Estructura Maestra original y la versión 2.1 se conservan como antecedentes históricos.
 
-**Relación con el Protocolo:** la versión 2.2 del Protocolo Técnico fue aprobada e incorporada a `main` mediante el Pull Request #8 y constituye la metodología vigente del proyecto. La Estructura Maestra v2.2 armonizada fue aprobada e incorporada mediante el mismo Pull Request y constituye la estructura de trabajo vigente. Las versiones 2.1 se conservan como antecedentes documentales.
+**Relación con el Protocolo:** la versión 2.4.3 del Protocolo Técnico fue aprobada e incorporada a `main` mediante el Pull Request #77, fusionado mediante squash, y constituye la metodología vigente del proyecto. La versión 2.2 del Protocolo, incorporada históricamente mediante el Pull Request #8, se conserva como antecedente documental. La Estructura Maestra v2.2 armonizada fue aprobada e incorporada mediante el Pull Request #8 y continúa siendo la estructura de trabajo vigente. Las versiones anteriores se conservan como antecedentes documentales.
 
 ## 13. Registro de observaciones incorporadas
 
