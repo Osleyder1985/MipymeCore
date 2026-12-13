@@ -1,14 +1,14 @@
 # PROTOCOLO TÉCNICO DE REDACCIÓN Y VALIDACIÓN ESTATUTARIA
-## Versión 2.4.5 — Control de presuposiciones fácticas y escenarios futuros
+## Versión 2.4.6 — Delimitación reforzada de competencias externas y control de presuposiciones fácticas
 
 **Sistema integral de investigación normativa, diseño jurídico, redacción estatutaria, validación y control documental.**
 
 **Ámbito:** Elaboración de Estatutos Sociales de MiPymes privadas en la República de Cuba.  
 **Repositorio de referencia:** MipymeCore.  
-**Versión:** 2.4.5.  
-**Versión anterior:** 2.4.3.  
-**Versión base de revisión:** 2.4.2.  
-**Estado de esta versión:** Aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #87, fusionado mediante squash el 13 de diciembre de 2026. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
+**Versión:** 2.4.6.  
+**Versión anterior vigente:** 2.4.5.  
+**Versión base de revisión:** 2.4.5.  
+**Estado de esta versión:** Propuesta de perfeccionamiento pendiente de revisión y aprobación expresa del socio fundador. No está integrada en `main` ni sustituye todavía la versión 2.4.5. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
 
 ---
 
@@ -77,6 +77,32 @@ Ninguna actuación externa, respuesta pendiente, certificación no obtenida, com
 5. Mantener un artículo en estado pendiente cuando los controles jurídicos y técnicos que corresponden al equipo estén concluidos.
 
 Los Estatutos y sus expedientes técnicos no llevarán un registro de gestiones externas ni asumirán su seguimiento. Cuando una materia esté legalmente reservada a un tercero, el equipo se limitará a no atribuirse esa competencia y a redactar el contenido interno que resulte jurídicamente procedente. La decisión externa, si se produce, pertenece a su propio procedimiento y no al proceso de elaboración estatutaria.
+
+## 4.1. Delimitación específica de competencias en materia de denominaciones sociales
+
+La elección de la denominación es una decisión de los fundadores dentro de los límites legales. El equipo redactor puede examinar el marco normativo aplicable para redactar correctamente los Estatutos y explicar, cuando sea necesario para el diseño jurídico, qué materias regula la ley. Sin embargo, no tiene competencia para aprobar, autorizar, reservar, certificar, calificar registralmente ni garantizar la inscripción de una denominación concreta.
+
+A efectos de delimitar correctamente las competencias, se tendrá en cuenta lo siguiente:
+
+a) El artículo 16 del Decreto-Ley 88/2024, en la redacción dada por el Decreto-Ley 133/2026, establece los requisitos y prohibiciones legales de las denominaciones. Es una norma que debe ser conocida para no redactar cláusulas estatutarias contrarias al ordenamiento, pero no atribuye al equipo redactor la potestad de emitir la aprobación administrativa o registral de una denominación individual.
+
+b) Conforme a los artículos 18 y 19 del Decreto-Ley 88/2024, modificados por el Decreto-Ley 133/2026, la solicitud de constitución se presenta ante la Dirección de Desarrollo subordinada al Consejo de la Administración Municipal correspondiente al domicilio social, y dicha Dirección verifica el cumplimiento de los requisitos del procedimiento y emite el documento que certifica la creación. La comprobación administrativa de los requisitos de constitución corresponde a esa autoridad en el marco del procedimiento legal.
+
+c) Conforme al artículo 1 del Decreto-Ley 226/2001, el Registro Mercantil está a cargo del Ministerio de Justicia. Su Registro Mercantil Central tiene competencia nacional. Los artículos 3 y 4 regulan el libro de denominaciones y los límites de inscripción por identidad o similitud. El artículo 9 atribuye al Registrador Mercantil la calificación de la legalidad de los documentos y de su contenido. Los artículos 194 a 199 de la Resolución 230/2002 del Ministerio de Justicia desarrollan las funciones registrales relativas a revisión, inscripción y certificación de denominaciones, incluida la posible exigencia de certificación de la Oficina Cubana de la Propiedad Industrial cuando el Registrador lo considere pertinente.
+
+d) La Oficina Cubana de la Propiedad Industrial interviene en el ámbito de sus competencias sobre propiedad industrial. La eventual certificación prevista en el artículo 199 de la Resolución 230/2002 no la convierte en autoridad general de aprobación de denominaciones sociales ni traslada al equipo redactor la calificación que corresponde a las autoridades competentes.
+
+Reglas obligatorias para el equipo:
+
+1. No emitir una conclusión que presente como aprobada, rechazada, admisible, inadmisible, inscribible o no inscribible una denominación concreta cuando esa conclusión implique sustituir la decisión de la autoridad administrativa o la calificación del Registrador Mercantil.
+2. No presentar la eventual calificación externa de una denominación como «reserva jurídica», «incertidumbre pendiente», «defecto», «riesgo pendiente del equipo» o «condición para validar» el artículo estatutario.
+3. No reducir la puntuación del artículo ni suspender su validación técnica por no existir certificación, reserva, aprobación, consulta o pronunciamiento externo sobre la denominación.
+4. No incluir en la ficha técnica del artículo ni en el Registro de Incertidumbres un seguimiento de la aprobación o inscripción de la denominación.
+5. No reiterar advertencias sobre la posible aceptación o rechazo de la denominación elegida por los fundadores como si fueran conclusiones del análisis estatutario.
+6. Limitar el trabajo interno a comprobar que el texto estatutario identifica la denominación decidida por los fundadores y contiene la forma societaria exigida por la legislación, así como a evitar que el propio artículo establezca reglas contrarias a normas imperativas.
+7. Cuando resulte indispensable explicar el reparto de competencias, hacerlo una sola vez y de forma descriptiva: la decisión administrativa y la calificación registral pertenecen a las autoridades correspondientes y quedan fuera de la validación técnica interna.
+
+La aplicación de esta regla no impide investigar e interpretar el artículo 16 del Decreto-Ley 88/2024 para comprender sus exigencias. Impide convertir esa investigación en una calificación oficial de la denominación o en una tarea externa atribuida al equipo. La competencia administrativa o registral no se transfiere al equipo por el hecho de que la norma sea objeto de estudio jurídico.
 
 ## 5. Supremacía normativa
 
@@ -1691,6 +1717,7 @@ El resultado no sustituye la calificación de las autoridades competentes ni gar
 | 2.4.3 | Revisión de armonización y cierre de consistencia: unificación de los estados de resultados de pruebas; distinción expresa entre cuatro instrumentos metodológicos y seis elementos documentales; aclaración de los umbrales individual y global; sustitución de la matriz duplicada en la ficha por un registro individual de transiciones; y retorno obligatorio a revisión después de corregir antes de validar. |
 | 2.4.4 | Delimitación estricta del objeto estatutario y de la responsabilidad del equipo: exclusión de actuaciones y decisiones de terceros; eliminación de su seguimiento como pendientes del trabajo estatutario; restricción del Registro de Incertidumbres a cuestiones jurídicas y documentales internas; y precisión de que los trámites, certificaciones, comprobaciones y calificaciones externas no condicionan la validación ni la puntuación de los Estatutos. |
 | 2.4.5 | Control obligatorio de presuposiciones fácticas y escenarios futuros: distinción entre situación actual, decisión adoptada, posibilidad eventual, condición habilitante y efecto jurídico; prevención de automatismos no fundados; prueba adversarial y evidencia obligatoria en la ficha técnica. |
+| 2.4.6 | Delimitación reforzada de competencias en materia de denominaciones sociales; identificación de la Dirección de Desarrollo Municipal como autoridad que verifica los requisitos del procedimiento de constitución y del Registro Mercantil/Registrador Mercantil en sus funciones de revisión, inscripción y calificación; prohibición de presentar la aprobación externa de una denominación como reserva, incertidumbre, defecto, tarea o penalización del equipo redactor. |
 
 Cada artículo tendrá su propio historial de revisión.
 
@@ -1713,10 +1740,10 @@ La aprobación e integración del Protocolo no implica la aprobación anticipada
 | Campo | Valor |
 |---|---|
 | Documento | Protocolo Técnico de Redacción y Validación Estatutaria |
-| Versión | 2.4.5 |
-| Versión vigente de referencia antes de esta actualización | 2.4.3 |
-| Versión base de actualización | 2.4.3 |
-| Estado | Aprobada e integrada documentalmente en `main` mediante el Pull Request #87, fusionado mediante squash |
+| Versión | 2.4.6 |
+| Versión vigente de referencia antes de esta propuesta | 2.4.5 |
+| Versión base de actualización | 2.4.5 |
+| Estado | Propuesta pendiente de aprobación; no integrada en `main` |
 | Módulos | 12, sin modificaciones |
 | Ficha técnica | 18 componentes |
 | Instrumentos metodológicos | 4 |
@@ -1769,8 +1796,8 @@ Estas correcciones no alteran la arquitectura de doce módulos ni sustituyen la 
 
 ---
 
-**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, versión 2.4.5.**  
-**Estado: aprobada expresamente e integrada documentalmente en `main` mediante el PR #87, fusionado mediante squash.**
+**Fin del documento — Protocolo Técnico de Redacción y Validación Estatutaria, propuesta de versión 2.4.6.**  
+**Estado: pendiente de aprobación expresa e integración; la versión 2.4.5 continúa vigente en `main`.**
 
 ## ANEXO DE CAMBIOS DE LA PROPUESTA 2.4.4
 
