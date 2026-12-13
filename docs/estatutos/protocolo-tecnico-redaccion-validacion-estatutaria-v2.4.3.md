@@ -7,7 +7,7 @@
 **Repositorio de referencia:** MipymeCore.  
 **Versión vigente:** 2.4.3.  
 **Versión base de revisión:** 2.4.2.  
-**Estado de esta versión:** Aprobada expresamente por el socio fundador en esta conversación y pendiente de integración definitiva de esta armonización en `main`. Su incorporación documental inicial se realizó mediante el Pull Request #77, fusionado mediante squash. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
+**Estado de esta versión:** Aprobada expresamente por el socio fundador e integrada en `main` mediante el Pull Request #82, fusionado mediante squash. Su incorporación documental inicial se realizó mediante el Pull Request #77. La aprobación del Protocolo no implica la aprobación de los artículos estatutarios elaborados conforme a su metodología.
 
 ---
 
