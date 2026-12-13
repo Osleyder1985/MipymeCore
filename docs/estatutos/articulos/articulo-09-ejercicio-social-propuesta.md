@@ -3,10 +3,10 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** I. Disposiciones Generales  
 **Artículo:** 9  
-**Estado:** Texto simplificado aprobado expresamente por el usuario; pendiente de integración en main mediante Pull Request.  
+**Estado:** Texto limpio aprobado expresamente por el usuario y existente en `main`; expediente técnico en proceso de armonización y validación conforme al Protocolo v2.4.3. Esta actualización documental no modifica el texto estatutario limpio.  
 **Issue:** #31  
 **Rama:** `articulo-09-ejercicio-social`  
-**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
+**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.4.3  
 **Documento rector:** Estructura Maestra v2.2 armonizada.
 
 ## 1. Objeto y función
@@ -98,7 +98,7 @@ El artículo regula una materia única: ejercicio social y cierre. Sus dos apart
 
 La fecha cierta permite organizar el cierre contable anual, la preparación de cuentas y la evaluación de la gestión. La regla del primer ejercicio evita períodos ficticios anteriores a la inscripción. La aprobación de cuentas y la aplicación del resultado permanecen sometidas a los órganos y procedimientos que se regulen en los capítulos posteriores.
 
-## 10. Evaluación conforme a los diez criterios del Protocolo v2.3
+## 10. Control técnico conforme al Protocolo v2.4.3
 
 | Criterio | Resultado | Observación |
 |---|---|---|
@@ -113,8 +113,7 @@ La fecha cierta permite organizar el cierre contable anual, la preparación de c
 | Adecuación societaria | Cumple | Funciona para S.U.R.L. y eventual pluralidad de socios. |
 | Separación documental | Cumple | Texto limpio separado del expediente técnico. |
 
-**Evaluación técnica interna:** 98/100.  
-La puntuación es una evaluación interna conforme al Protocolo v2.3; no constituye certificación oficial, revisión independiente externa ni garantía de aceptación notarial, registral o administrativa.
+**Resultado de la revisión:** no se conserva la puntuación de 98/100. Esta fue asignada bajo el Protocolo v2.3 a una versión anterior y no acredita el cumplimiento de la matriz individual, las rúbricas y los controles establecidos en la versión 2.4.3. La evaluación cuantitativa deberá realizarse nuevamente sobre la redacción limpia vigente y con evidencia documentada. No constituye certificación oficial, revisión independiente externa ni garantía de aceptación notarial, registral o administrativa.
 
 ## 11. Reservas y actuaciones externas
 
@@ -138,6 +137,6 @@ La auditoría determinó que el artículo vigente era jurídicamente correcto y 
 
 No se incorporaron reglas tributarias, contables, de aprobación de cuentas ni de distribución de utilidades, por corresponder a otras disposiciones normativas o estatutarias.
 
-**Resultado de la auditoría:** la propuesta conserva el contenido jurídico necesario y mejora ligeramente la concisión. La evaluación técnica interna de 98/100 que figura en esta ficha corresponde a la versión anterior y no se traslada automáticamente a la redacción simplificada. La validación definitiva requiere aplicar íntegramente las condiciones excluyentes del Protocolo v2.3.
+**Resultado de la auditoría:** la propuesta conserva el contenido jurídico necesario y mejora ligeramente la concisión. La evaluación técnica interna de 98/100 que figura en esta ficha corresponde a la versión anterior y no se traslada automáticamente a la redacción simplificada. La validación técnica definitiva requiere aplicar íntegramente los doce módulos, los diez criterios, la matriz individual de 100 puntos y sus rúbricas, los controles excluyentes y la revisión crítica establecidos en el Protocolo v2.4.3. La puntuación no podrá asignarse sin evidencia.
 
-**Estado final:** texto simplificado aprobado expresamente por el usuario. Integración propuesta en rama de trabajo y Pull Request independiente; no se modifica `main` hasta la revisión y autorización de fusión.
+**Estado documental actualizado:** texto limpio aprobado expresamente por el usuario y localizado en `main`; el expediente técnico queda armonizado en cuanto a versión metodológica y trazabilidad de estado. La evaluación cuantitativa integral conforme al Protocolo v2.4.3 y el cotejo documental final de las referencias normativas permanecen pendientes. No se declara validación técnica definitiva ni aceptación notarial o registral.
