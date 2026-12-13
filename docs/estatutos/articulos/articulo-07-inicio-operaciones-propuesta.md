@@ -3,10 +3,10 @@
 **Sociedad:** JABEZ S.U.R.L.  
 **Capítulo:** I. Disposiciones Generales  
 **Artículo:** 7  
-**Estado:** Texto aprobado expresamente por el usuario; integración en `main` pendiente de revisión y fusión autorizada.  
+**Estado:** Texto aprobado expresamente por el usuario; corrección documental preparada en esta rama y pendiente de revisión del Pull Request.  
 **Issue:** #27  
 **Rama:** `audit-concision-articulo-07`  
-**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.3  
+**Protocolo aplicable:** Protocolo Técnico de Redacción y Validación Estatutaria v2.4.3  
 **Documento rector:** Estructura Maestra v2.2 armonizada.
 
 ## 1. Objeto y función
@@ -54,7 +54,7 @@ Regula el procedimiento de creación y su tramitación mediante la Plataforma de
 
 **Artículo 7. Inicio de las operaciones.**
 
-1. La sociedad iniciará sus operaciones a partir de la fecha de su inscripción en el Registro Mercantil. El inicio y ejercicio de cada actividad estarán sujetos, cuando corresponda, a la obtención previa de las licencias, permisos o registros exigidos por la legislación vigente.
+1. La sociedad iniciará sus operaciones a partir de la fecha de su inscripción en el Registro Mercantil. El ejercicio de cada actividad estará sujeto, cuando corresponda, a la obtención previa de las licencias, permisos o registros exigidos por la legislación vigente.
 
 ## 6. Análisis de legalidad y alcance
 
@@ -114,7 +114,7 @@ La pluralidad de socios no altera por sí misma la fecha de inicio de operacione
 
 Estas revisiones son controles internos del proceso de elaboración; no constituyen dictamen externo, revisión formal independiente ni garantía de aceptación notarial, registral o administrativa.
 
-## 11. Lista de verificación del Protocolo v2.3
+## 11. Lista de verificación del Protocolo v2.4.3
 
 | Criterio | Resultado | Justificación |
 |---|---|---|
@@ -138,9 +138,9 @@ La puntuación valora la técnica y coherencia de la propuesta con los preceptos
 ## 13. Estado, aprobación e integración
 
 - **Texto:** aprobado expresamente por el usuario.
-- **Aprobación del usuario:** recibida.
+- **Aprobación del usuario:** recibida para la sustitución puntual de la frase relativa al ejercicio de las actividades.
 - **Integración en `main`:** pendiente de revisión del Pull Request y autorización expresa de fusión.
-- **PR:** en preparación.
+- **PR:** preparado en la rama `correccion-articulo-07-inicio-operaciones`.
 - **Fusión:** no autorizada.
 - **Gestiones externas:** la inscripción registral y la obtención de licencias, permisos, registros o habilitaciones que correspondan quedan fuera del trabajo de redacción y a cargo de quienes legalmente deban tramitarlos.
 
