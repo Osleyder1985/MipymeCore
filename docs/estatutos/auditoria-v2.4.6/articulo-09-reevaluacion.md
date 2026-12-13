@@ -123,3 +123,15 @@ Control especial: DL 88/2024 art. 33.1 e), según DL 133/2026; art. 14; art. 71.
 ### Estado de cierre
 
 **Estado:** investigación ampliada / ficha en completamiento. No técnicamente validado. No presentado para aprobación. No autorizado para integración. El texto limpio de `main` permanece intacto.
+
+
+## 6. Segunda pasada crítica adversarial
+
+**Identificación de la revisión:** segunda pasada realizada en una etapa separada por el mismo analista que efectuó la primera revisión. Conforme al apartado 11.2 del Protocolo v2.4.6, se denomina exclusivamente «segunda pasada crítica»; no es una revisión independiente.
+
+- **Lectura adversarial:** un lector podría confundir el ejercicio social con el período fiscal o inferir que todas las obligaciones contables y tributarias comienzan y terminan exactamente en los mismos términos.
+- **Pregunta crítica:** ¿el primer ejercicio abreviado desde la inscripción es compatible con las reglas contables y fiscales vigentes y con las fechas de presentación/aprobación de estados financieros?
+- **Riesgo:** desajuste entre cierre estatutario, cierre contable, período fiscal y obligaciones de información.
+- **Conclusión adversarial:** fecha 31 de diciembre clara; no cerrar el artículo hasta cotejar reglas contables/tributarias y armonizar con artículos 68 y 79–86.
+
+**Resultado de esta pasada:** los riesgos señalados se incorporan como observaciones de revisión y, cuando corresponda, como causas de corrección. Esta pasada no sustituye el cotejo de fuentes oficiales, las pruebas de funcionamiento ni la repetición de controles después de corregir. No se asigna puntuación ni se declara validación técnica.
