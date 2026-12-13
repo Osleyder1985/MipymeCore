@@ -118,3 +118,46 @@ La fuente consultada para el DL 133/2026 identifica la Gaceta Oficial Ordinaria 
 - Textos limpios: intactos.
 - PR: no creado.
 - Aprobación de cambios estatutarios e integración: no solicitadas ni presumidas.
+
+
+## 14. Aplicación estructurada de la ficha técnica (18 componentes)
+
+Se incorporó a cada expediente individual de los artículos 1–4 y 6–9 una matriz de integridad que recorre los 18 componentes exactos del apartado IV del Protocolo v2.4.6. La matriz diferencia los campos identificados, los parcialmente documentados y los pendientes de evidencia. **La inclusión de los 18 renglones no significa que los 18 componentes estén completados ni que el artículo esté validado.**
+
+Se incorporó asimismo la lista de diez criterios para cada artículo. Los estados «No cerrado» expresan que aún no existe evidencia suficiente para declarar «Cumple» o «No cumple». Se identifica provisionalmente un incumplimiento de precisión en el artículo 8.2 y una divergencia documental en el artículo 1 que debe resolverse antes de su cierre.
+
+No se asignaron puntuaciones. No se registraron pruebas como superadas sin evidencia de ejecución. La segunda pasada crítica sigue pendiente.
+
+## 15. Estado por artículo tras completar la estructura de control
+
+| Artículo | Ficha de 18 componentes | Diez criterios | Puntuación | Segunda pasada crítica |
+|---|---|---|---|---|
+| 1 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+| 2 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+| 3 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+| 4 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+| 6 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+| 7 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+| 8 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+| 9 | Estructurada; evidencia incompleta | Incorporada; no cerrada | No asignada | Pendiente |
+
+## 16. Controles transversales pendientes de cierre
+
+1. **Transición S.U.R.L./S.R.L.:** Art. 1 con arts. 2, 15, 16, 32 y 57 del DL 88/2024, según texto vigente; decisiones, modificación estatutaria, escritura e inscripción, sin automatismos.
+2. **Fuentes y jerarquía normativa:** Art. 2 con todos los artículos y reglamentos posteriores.
+3. **Personalidad y responsabilidad:** Art. 3 con el régimen general, excepciones legales y eventual pluralidad.
+4. **Domicilio y establecimientos:** Art. 4 con Art. 8 y procedimientos de la Resolución 2/2026.
+5. **Inicio de operaciones y primer ejercicio:** Arts. 7 y 9, con fecha de inscripción y cierre del ejercicio.
+6. **Cierre, cuentas y documentación:** Art. 9 con Art. 68 y arts. 79–86, aún no disponibles para cierre integral.
+7. **Objeto y habilitaciones:** Arts. 7 y 8 con Art. 5, reservado. No se anticipan actividades ni se presume el contenido futuro del objeto.
+
+## 17. Próxima secuencia de trabajo
+
+1. Cotejar las normas citadas con copias oficiales completas y registrar metadatos de Gaceta y fecha de corte.
+2. Completar las clasificaciones jurídicas en tres ejes y la trazabilidad de cada regla.
+3. Completar las pruebas individuales y transversales, con evidencia y criterios de aceptación.
+4. Preparar y someter a discusión las correcciones concretas de los artículos 1, 2, 3, 4 y 8, sin alterar los textos limpios.
+5. Realizar segunda pasada crítica separada.
+6. Cerrar los diez criterios y las matrices de puntuación únicamente después de las correcciones y repeticiones de pruebas.
+
+**Este avance no altera la rama main, no modifica los artículos limpios, no crea Pull Request y no equivale a validación, aprobación o autorización de integración.**
